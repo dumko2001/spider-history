@@ -1,0 +1,40 @@
+id: covid-india-2020
+type: event
+label: COVID-19 in India
+summary: The pandemic stress-tested public health, migrant labor systems,
+  digital governance, and executive power.
+time:
+  start: 2020
+  end: 2022
+  display: 2020-2022
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: digital-public-infrastructure
+    relation: accelerated
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2020
+    relation: preceded
+  - to: year-2022
+    relation: preceded
+sources:
+  - title: COVID-19 in India - Wikipedia
+    url: https://en.wikipedia.org/wiki/COVID-19_in_India
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: COVID-19 in India - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=COVID-19%20in%20India
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - COVID in India
+tags:
+  - event
+  - recent
+  - crisis
+updated_at: 2026-05-08
+confidence: 0.92

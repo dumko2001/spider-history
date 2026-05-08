@@ -1,0 +1,12 @@
+id: vault/countries/india/concepts/digital-public-infrastructure
+label: digital public infrastructure
+summary: Manifest for digital public infrastructure, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/concepts/digital-public-infrastructure
+childIds:
+  - digital-public-infrastructure
+typeCounts:
+  concept: 1
+yearRange:
+  - 2009
+  - 2009

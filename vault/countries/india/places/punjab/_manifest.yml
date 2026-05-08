@@ -1,0 +1,11 @@
+id: vault/countries/india/places/punjab
+label: punjab
+summary: Manifest for punjab, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/punjab
+childIds:
+  - punjab
+typeCounts:
+  place: 1
+yearRange:
+  - 1849
+  - 1849

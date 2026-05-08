@@ -1,0 +1,11 @@
+id: vault/countries/india/places/delhi
+label: delhi
+summary: Manifest for delhi, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/delhi
+childIds:
+  - delhi
+typeCounts:
+  place: 1
+yearRange:
+  - 1803
+  - 1803

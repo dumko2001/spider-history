@@ -1,0 +1,39 @@
+id: aadhaar-ecosystem
+type: org
+label: Aadhaar Ecosystem
+summary: A state identity and authentication infrastructure that became a core
+  layer of service delivery, verification, and digital public infrastructure.
+time:
+  start: 2009
+  display: 2009-present
+  ongoing: true
+parents:
+  - india
+  - platform-state-2004-2014
+links:
+  - to: aadhaar-launch-2009
+    relation: organized
+  - to: nandan-nilekani
+    relation: led_by
+  - to: digital-public-infrastructure
+    relation: accelerated
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: year-2009
+    relation: preceded
+sources:
+  - title: Aadhaar Ecosystem - Wikipedia
+    url: https://en.wikipedia.org/wiki/Aadhaar_Ecosystem
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Aadhaar Ecosystem - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Aadhaar%20Ecosystem
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Aadhaar
+tags:
+  - digital
+  - identity
+updated_at: 2026-05-08
+confidence: 0.9

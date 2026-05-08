@@ -1,0 +1,12 @@
+id: vault/countries/india/events/janata-victory-1977
+label: janata victory 1977
+summary: Manifest for janata victory 1977, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/janata-victory-1977
+childIds:
+  - janata-victory-1977
+typeCounts:
+  event: 1
+yearRange:
+  - 1977
+  - 1977

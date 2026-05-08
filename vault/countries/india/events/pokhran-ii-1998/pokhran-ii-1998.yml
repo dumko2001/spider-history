@@ -1,0 +1,37 @@
+id: pokhran-ii-1998
+type: event
+label: Pokhran-II
+summary: The 1998 nuclear tests openly declared India a nuclear weapons state
+  and reframed its global strategic posture.
+time:
+  start: 1998
+  display: "1998"
+parents:
+  - india
+  - liberalization-1991-2004
+links:
+  - to: atal-bihari-vajpayee
+    relation: centered_on
+  - to: apj-abdul-kalam
+    relation: centered_on
+  - to: nuclear-deterrence
+    relation: implemented
+  - to: liberalization-1991-2004
+    relation: member_of
+  - to: year-1998
+    relation: preceded
+sources:
+  - title: Pokhran-II - Wikipedia
+    url: https://en.wikipedia.org/wiki/Pokhran-II
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Pokhran-II - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Pokhran-II
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - security
+updated_at: 2026-05-08
+confidence: 0.96

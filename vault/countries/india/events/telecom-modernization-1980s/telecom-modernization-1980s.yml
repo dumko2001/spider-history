@@ -1,0 +1,38 @@
+id: telecom-modernization-1980s
+type: event
+label: Telecom Modernization
+summary: The late twentieth-century push in telecom and computing seeded the
+  service economy and later digital-state layers.
+time:
+  start: 1985
+  end: 1990
+  display: 1985-1990
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: rajiv-gandhi
+    relation: centered_on
+  - to: digital-public-infrastructure
+    relation: preceded
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1985
+    relation: preceded
+  - to: year-1990
+    relation: preceded
+sources:
+  - title: Telecom Modernization - Wikipedia
+    url: https://en.wikipedia.org/wiki/Telecom_Modernization
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Telecom Modernization - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Telecom%20Modernization
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - technology
+updated_at: 2026-05-08
+confidence: 0.86

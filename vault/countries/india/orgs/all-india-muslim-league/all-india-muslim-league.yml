@@ -1,0 +1,41 @@
+id: all-india-muslim-league
+type: org
+label: All-India Muslim League
+summary: A central political organization in late colonial constitutional
+  bargaining and the demand that led to Pakistan.
+time:
+  start: 1906
+  end: 1947
+  display: 1906-1947
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: muhammad-ali-jinnah
+    relation: led_by
+  - to: partition-1947
+    relation: caused
+  - to: lucknow-pact-1916
+    relation: organized
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1906
+    relation: preceded
+  - to: year-1947
+    relation: preceded
+sources:
+  - title: All-India Muslim League - Wikipedia
+    url: https://en.wikipedia.org/wiki/All-India_Muslim_League
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: All-India Muslim League - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=All-India%20Muslim%20League
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Muslim League
+tags:
+  - party
+  - partition
+updated_at: 2026-05-08
+confidence: 0.96

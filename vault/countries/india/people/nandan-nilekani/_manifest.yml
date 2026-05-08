@@ -1,0 +1,11 @@
+id: vault/countries/india/people/nandan-nilekani
+label: nandan nilekani
+summary: Manifest for nandan nilekani, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/nandan-nilekani
+childIds:
+  - nandan-nilekani
+typeCounts:
+  person: 1
+yearRange:
+  - 1955
+  - 1955

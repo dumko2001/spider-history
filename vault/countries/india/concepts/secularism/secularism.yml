@@ -1,0 +1,32 @@
+id: secularism
+type: concept
+label: Secularism
+summary: A constitutional and political commitment to managing religious
+  difference within a democratic republic.
+time:
+  start: 1947
+  display: 1947-present
+  ongoing: true
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1947
+    relation: preceded
+sources:
+  - title: Secularism - Wikipedia
+    url: https://en.wikipedia.org/wiki/Secularism
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Secularism - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Secularism
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - concept
+  - constitution
+updated_at: 2026-05-08
+confidence: 0.92

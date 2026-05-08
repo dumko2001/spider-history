@@ -1,0 +1,27 @@
+id: year-2020
+type: year
+label: "2020"
+summary: A recent anchor year in the India 1857-2025 graph, used to orient
+  ongoing and volatile developments.
+time:
+  start: 2020
+  display: "2020"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 2020 - Wikipedia
+    url: https://en.wikipedia.org/wiki/2020
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 2020 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=2020
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - recent
+updated_at: 2026-05-08
+confidence: 1

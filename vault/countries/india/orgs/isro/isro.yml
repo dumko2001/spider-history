@@ -1,0 +1,39 @@
+id: isro
+type: org
+label: Indian Space Research Organisation
+summary: A technology institution that converted developmental ambition into a
+  visible story of scientific sovereignty and national confidence.
+time:
+  start: 1969
+  display: 1969-present
+  ongoing: true
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: vikram-sarabhai
+    relation: led_by
+  - to: chandrayaan-3-2023
+    relation: organized
+  - to: digital-public-infrastructure
+    relation: influenced
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1969
+    relation: preceded
+sources:
+  - title: Indian Space Research Organisation - Wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_Space_Research_Organisation
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Indian Space Research Organisation - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Indian%20Space%20Research%20Organisation
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - ISRO
+tags:
+  - science
+  - technology
+updated_at: 2026-05-08
+confidence: 0.97

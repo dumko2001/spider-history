@@ -1,0 +1,37 @@
+id: princely-state-integration-1948
+type: event
+label: Princely State Integration
+summary: The incorporation of princely states into the union defined the
+  coercive and negotiated boundaries of the republic.
+time:
+  start: 1948
+  display: "1948"
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: sardar-patel
+    relation: centered_on
+  - to: federalism
+    relation: shaped
+  - to: hyderabad
+    relation: occurred_in
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1948
+    relation: preceded
+sources:
+  - title: Princely State Integration - Wikipedia
+    url: https://en.wikipedia.org/wiki/Princely_State_Integration
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Princely State Integration - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Princely%20State%20Integration
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - state formation
+updated_at: 2026-05-08
+confidence: 0.92

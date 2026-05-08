@@ -1,0 +1,25 @@
+id: vault/countries/india/concepts
+label: concepts
+summary: Manifest for concepts, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts
+childIds:
+  - anti-colonialism
+  - coalition-politics
+  - digital-public-infrastructure
+  - emergency-rule
+  - federalism
+  - green-revolution
+  - hindu-nationalism
+  - liberalization
+  - linguistic-states
+  - nonalignment
+  - nuclear-deterrence
+  - partition-memory
+  - planned-economy
+  - secularism
+  - swaraj
+typeCounts:
+  concept: 15
+yearRange:
+  - 1857
+  - 2009

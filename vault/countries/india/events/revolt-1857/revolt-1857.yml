@@ -1,0 +1,45 @@
+id: revolt-1857
+type: event
+label: Revolt of 1857
+summary: A large anti-colonial uprising that transformed imperial governance and
+  became a foundational memory of resistance.
+time:
+  start: 1857
+  end: 1858
+  display: 1857-1858
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: anti-colonialism
+    relation: caused
+  - to: bahadur-shah-zafar
+    relation: centered_on
+  - to: rani-lakshmibai
+    relation: centered_on
+  - to: transfer-to-crown-1858
+    relation: triggered
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1857
+    relation: preceded
+  - to: year-1858
+    relation: preceded
+sources:
+  - title: Revolt of 1857 - Wikipedia
+    url: https://en.wikipedia.org/wiki/Revolt_of_1857
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Revolt of 1857 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Revolt%20of%201857
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Indian Rebellion of 1857
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.99

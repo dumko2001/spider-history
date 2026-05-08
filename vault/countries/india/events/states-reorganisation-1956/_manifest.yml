@@ -1,0 +1,12 @@
+id: vault/countries/india/events/states-reorganisation-1956
+label: states reorganisation 1956
+summary: Manifest for states reorganisation 1956, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/states-reorganisation-1956
+childIds:
+  - states-reorganisation-1956
+typeCounts:
+  event: 1
+yearRange:
+  - 1956
+  - 1956

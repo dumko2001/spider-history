@@ -1,0 +1,36 @@
+id: brics
+type: org
+label: BRICS
+summary: A grouping of emerging powers that reflects India's search for
+  multipolar influence in the twenty-first century.
+time:
+  start: 2009
+  display: 2009-present
+  ongoing: true
+parents:
+  - india
+  - platform-state-2004-2014
+links:
+  - to: g20-delhi-2023
+    relation: preceded
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: year-2009
+    relation: preceded
+sources:
+  - title: BRICS - Wikipedia
+    url: https://en.wikipedia.org/wiki/BRICS
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: BRICS - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=BRICS
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - foreign policy
+  - recent
+updated_at: 2026-05-08
+confidence: 0.82

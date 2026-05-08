@@ -1,0 +1,12 @@
+id: vault/countries/india/events/constitution-1950
+label: constitution 1950
+summary: Manifest for constitution 1950, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/constitution-1950
+childIds:
+  - constitution-1950
+typeCounts:
+  event: 1
+yearRange:
+  - 1950
+  - 1950

@@ -1,0 +1,37 @@
+id: congress-founded-1885
+type: event
+label: Congress Founded
+summary: The founding of the Indian National Congress created a durable
+  organizational shell for nationalist politics.
+time:
+  start: 1885
+  display: "1885"
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: indian-national-congress
+    relation: caused
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: anti-colonialism
+    relation: shaped
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1885
+    relation: preceded
+sources:
+  - title: Congress Founded - Wikipedia
+    url: https://en.wikipedia.org/wiki/Congress_Founded
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Congress Founded - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Congress%20Founded
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.98

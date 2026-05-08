@@ -1,0 +1,41 @@
+id: constitution-1950
+type: event
+label: Constitution Comes into Force
+summary: The Constitution transformed independence into a republican legal order
+  grounded in rights, procedure, and representation.
+time:
+  start: 1950
+  display: "1950"
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: br-ambedkar
+    relation: centered_on
+  - to: constituent-assembly
+    relation: centered_on
+  - to: federalism
+    relation: caused
+  - to: secularism
+    relation: caused
+  - to: first-general-election-1951
+    relation: triggered
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1950
+    relation: preceded
+sources:
+  - title: Constitution Comes into Force - Wikipedia
+    url: https://en.wikipedia.org/wiki/Constitution_Comes_into_Force
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Constitution Comes into Force - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Constitution%20Comes%20into%20Force
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.99

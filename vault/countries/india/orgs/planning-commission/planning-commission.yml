@@ -1,0 +1,40 @@
+id: planning-commission
+type: org
+label: Planning Commission
+summary: The institutional heart of postcolonial economic planning and a
+  signature expression of state-led development.
+time:
+  start: 1950
+  end: 2014
+  display: 1950-2014
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: planned-economy
+    relation: implemented
+  - to: jawaharlal-nehru
+    relation: led_by
+  - to: niti-aayog
+    relation: preceded
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1950
+    relation: preceded
+  - to: year-2014
+    relation: preceded
+sources:
+  - title: Planning Commission - Wikipedia
+    url: https://en.wikipedia.org/wiki/Planning_Commission
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Planning Commission - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Planning%20Commission
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - planning
+  - economy
+updated_at: 2026-05-08
+confidence: 0.95

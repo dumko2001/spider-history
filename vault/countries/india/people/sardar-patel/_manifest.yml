@@ -1,0 +1,11 @@
+id: vault/countries/india/people/sardar-patel
+label: sardar patel
+summary: Manifest for sardar patel, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/sardar-patel
+childIds:
+  - sardar-patel
+typeCounts:
+  person: 1
+yearRange:
+  - 1875
+  - 1950

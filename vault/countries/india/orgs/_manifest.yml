@@ -1,0 +1,27 @@
+id: vault/countries/india/orgs
+label: orgs
+summary: Manifest for orgs, summarizing local nodes before deeper file reads.
+path: vault/countries/india/orgs
+childIds:
+  - aadhaar-ecosystem
+  - all-india-muslim-league
+  - bharatiya-janata-party
+  - brics
+  - british-raj
+  - constituent-assembly
+  - election-commission-of-india
+  - gst-council
+  - indian-national-congress
+  - isro
+  - janata-party
+  - niti-aayog
+  - non-aligned-movement
+  - planning-commission
+  - reserve-bank-of-india
+  - rss
+  - upi-network
+typeCounts:
+  org: 17
+yearRange:
+  - 1858
+  - 2016

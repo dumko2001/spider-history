@@ -1,0 +1,32 @@
+id: anti-colonialism
+type: concept
+label: Anti-Colonialism
+summary: The political and moral grammar that linked revolt, reform, agitation,
+  and mass nationalism against imperial rule.
+time:
+  start: 1857
+  display: 1857-1947
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1857
+    relation: preceded
+sources:
+  - title: Anti-Colonialism - Wikipedia
+    url: https://en.wikipedia.org/wiki/Anti-Colonialism
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Anti-Colonialism - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Anti-Colonialism
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - anti-colonial struggle
+tags:
+  - concept
+  - freedom
+updated_at: 2026-05-08
+confidence: 0.99

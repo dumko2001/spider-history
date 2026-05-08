@@ -1,0 +1,27 @@
+id: year-2022
+type: year
+label: "2022"
+summary: A recent anchor year in the India 1857-2025 graph, used to orient
+  ongoing and volatile developments.
+time:
+  start: 2022
+  display: "2022"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 2022 - Wikipedia
+    url: https://en.wikipedia.org/wiki/2022
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 2022 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=2022
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - recent
+updated_at: 2026-05-08
+confidence: 1

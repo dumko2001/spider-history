@@ -1,0 +1,12 @@
+id: vault/countries/india/events/operation-blue-star-1984
+label: operation blue star 1984
+summary: Manifest for operation blue star 1984, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/operation-blue-star-1984
+childIds:
+  - operation-blue-star-1984
+typeCounts:
+  event: 1
+yearRange:
+  - 1984
+  - 1984

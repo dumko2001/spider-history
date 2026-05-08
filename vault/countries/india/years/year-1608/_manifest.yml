@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1608
+label: year 1608
+summary: Manifest for year 1608, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1608
+childIds:
+  - year-1608
+typeCounts:
+  year: 1
+yearRange:
+  - 1608
+  - 1608

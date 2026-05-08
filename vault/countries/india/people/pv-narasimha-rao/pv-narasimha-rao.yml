@@ -1,0 +1,39 @@
+id: pv-narasimha-rao
+type: person
+label: P. V. Narasimha Rao
+summary: The prime minister whose government politically carried the 1991 reform
+  turn while navigating a fragile party order.
+time:
+  start: 1921
+  end: 2004
+  display: 1921-2004
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: economic-liberalization-1991
+    relation: organized
+  - to: coalition-politics
+    relation: preceded
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1921
+    relation: preceded
+  - to: year-2004
+    relation: preceded
+sources:
+  - title: P. V. Narasimha Rao - Wikipedia
+    url: https://en.wikipedia.org/wiki/P._V._Narasimha_Rao
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: P. V. Narasimha Rao - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=P.%20V.%20Narasimha%20Rao
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - P V Narasimha Rao
+tags:
+  - person
+  - reform
+updated_at: 2026-05-08
+confidence: 0.94

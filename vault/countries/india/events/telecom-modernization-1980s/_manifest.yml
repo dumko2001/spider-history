@@ -1,0 +1,12 @@
+id: vault/countries/india/events/telecom-modernization-1980s
+label: telecom modernization 1980s
+summary: Manifest for telecom modernization 1980s, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/events/telecom-modernization-1980s
+childIds:
+  - telecom-modernization-1980s
+typeCounts:
+  event: 1
+yearRange:
+  - 1985
+  - 1990

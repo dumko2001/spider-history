@@ -1,0 +1,5564 @@
+{
+  "india": {
+    "id": "india",
+    "summary": "A long twentieth-century and contemporary political field whose modern history can be explored as overlapping webs of events, institutions, ideas, and contested futures.",
+    "note": "Spider History treats India as the first bounded memory-layer corpus: large enough to feel alive, small enough to stay legible.",
+    "sources": [
+      {
+        "title": "India - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/India",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "India - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=India",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "constitution-1950",
+      "mass-mobilization-1919-1947",
+      "majoritarian-digital-india-2014-2025",
+      "state-strain-1964-1991",
+      "general-election-2014",
+      "economic-liberalization-1991",
+      "independence-1947",
+      "partition-1947",
+      "revolt-1857",
+      "emergency-1975",
+      "india-2025-state",
+      "aadhaar-launch-2009"
+    ]
+  },
+  "constitution-1950": {
+    "id": "constitution-1950",
+    "summary": "The Constitution transformed independence into a republican legal order grounded in rights, procedure, and representation.",
+    "note": "This is the clearest bridge between ideas and institutions in the demo, so the inspector and chat should make it easy to branch outward from here.",
+    "sources": [
+      {
+        "title": "Constitution Comes into Force - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Constitution_Comes_into_Force",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Constitution Comes into Force - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Constitution%20Comes%20into%20Force",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "independence-1947",
+      "indian-national-congress",
+      "republican-foundation-1947-1964",
+      "federalism",
+      "jawaharlal-nehru",
+      "caa-protests-2019",
+      "br-ambedkar",
+      "election-commission-of-india",
+      "constituent-assembly",
+      "year-1950",
+      "first-general-election-1951"
+    ]
+  },
+  "mass-mobilization-1919-1947": {
+    "id": "mass-mobilization-1919-1947",
+    "summary": "From Jallianwala Bagh to independence, anti-colonial politics turned into a mass movement shaped by protest, repression, negotiation, and war.",
+    "sources": [
+      {
+        "title": "Mass Mobilization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mass_Mobilization",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Mass Mobilization - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Mass%20Mobilization",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "independence-1947",
+      "partition-1947",
+      "salt-march-1930",
+      "manmohan-singh",
+      "sonia-gandhi",
+      "non-cooperation-1920",
+      "atal-bihari-vajpayee",
+      "year-1947",
+      "nonalignment",
+      "quit-india-1942",
+      "hindu-nationalism"
+    ]
+  },
+  "majoritarian-digital-india-2014-2025": {
+    "id": "majoritarian-digital-india-2014-2025",
+    "summary": "A recent era marked by central political dominance, intensified cultural contestation, expanded state platforms, and globally visible digital governance.",
+    "sources": [
+      {
+        "title": "Majoritarian Digital India - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Majoritarian_Digital_India",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Majoritarian Digital India - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Majoritarian%20Digital%20India",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "general-election-2014",
+      "india-2025-state",
+      "g20-delhi-2023",
+      "article-370-abrogation-2019",
+      "demonetization-2016",
+      "farm-protests-2020",
+      "caa-protests-2019",
+      "general-election-2024",
+      "gst-rollout-2017",
+      "upi-launch-2016",
+      "upi-network"
+    ]
+  },
+  "state-strain-1964-1991": {
+    "id": "state-strain-1964-1991",
+    "summary": "A period of wars, centralization, agrarian transformation, and legitimacy crises that culminated in the Emergency and a search for new economic direction.",
+    "sources": [
+      {
+        "title": "State Strain - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/State_Strain",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "State Strain - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=State%20Strain",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "economic-liberalization-1991",
+      "emergency-1975",
+      "bangladesh-war-1971",
+      "bharatiya-janata-party",
+      "isro",
+      "janata-victory-1977",
+      "green-revolution",
+      "nuclear-deterrence",
+      "coalition-politics",
+      "green-revolution-rollout-1965",
+      "telecom-modernization-1980s"
+    ]
+  },
+  "general-election-2014": {
+    "id": "general-election-2014",
+    "summary": "The 2014 election produced a decisive parliamentary majority and opened a new era of centralized political branding and governance.",
+    "note": "2014 is the strongest present-day entry node because users can fan outward into ideology, welfare rails, state centralization, and foreign visibility from one click.",
+    "sources": [
+      {
+        "title": "General Election 2014 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/General_Election_2014",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "General Election 2014 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=General%20Election%202014",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "narendra-modi",
+      "bharatiya-janata-party",
+      "platform-state-2004-2014",
+      "year-2014"
+    ]
+  },
+  "economic-liberalization-1991": {
+    "id": "economic-liberalization-1991",
+    "summary": "The 1991 reform turn opened markets, reduced licensing controls, and redefined the Indian state's economic posture.",
+    "note": "This is the modern hinge in the guided story: after 1991, the graph starts to connect markets, technology, coalition politics, and today's digital infrastructure.",
+    "sources": [
+      {
+        "title": "Economic Liberalization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Economic_Liberalization",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Economic Liberalization - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Economic%20Liberalization",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "manmohan-singh",
+      "reserve-bank-of-india",
+      "liberalization",
+      "liberalization-1991-2004",
+      "pv-narasimha-rao",
+      "rajiv-gandhi",
+      "year-1991"
+    ]
+  },
+  "independence-1947": {
+    "id": "independence-1947",
+    "summary": "The transfer of power in 1947 marked the end of formal colonial rule and the start of sovereign state-making.",
+    "note": "Independence is where the graph pivots from anti-colonial struggle to the harder question: what kind of state follows.",
+    "sources": [
+      {
+        "title": "Independence - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Independence",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Independence - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Independence",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "mass-mobilization-1919-1947",
+      "partition-1947",
+      "indian-national-congress",
+      "republican-foundation-1947-1964",
+      "jawaharlal-nehru",
+      "year-1947",
+      "quit-india-1942",
+      "sardar-patel"
+    ]
+  },
+  "partition-1947": {
+    "id": "partition-1947",
+    "summary": "The division of British India into India and Pakistan produced displacement, violence, borders, and durable political memory.",
+    "note": "Partition gives the graph emotional and structural density because it touches borders, identity, memory, violence, and later federal-security politics.",
+    "sources": [
+      {
+        "title": "Partition - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Partition - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Partition",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "independence-1947",
+      "punjab",
+      "muhammad-ali-jinnah",
+      "year-1947",
+      "bengal",
+      "all-india-muslim-league",
+      "partition-memory",
+      "year-1948"
+    ]
+  },
+  "revolt-1857": {
+    "id": "revolt-1857",
+    "summary": "A large anti-colonial uprising that transformed imperial governance and became a foundational memory of resistance.",
+    "note": "The guided story begins here because 1857 is visually and conceptually compact: rebellion, imperial response, memory, and the first major hinge in the demo's timeline.",
+    "sources": [
+      {
+        "title": "Revolt of 1857 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revolt_of_1857",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Revolt of 1857 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Revolt%20of%201857",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "colonial-crisis-1857-1885",
+      "anti-colonialism",
+      "transfer-to-crown-1858",
+      "rani-lakshmibai",
+      "bahadur-shah-zafar",
+      "year-1858",
+      "year-1857"
+    ]
+  },
+  "emergency-1975": {
+    "id": "emergency-1975",
+    "summary": "The 1975-77 Emergency suspended civil liberties, centralized power, and permanently altered democratic memory.",
+    "note": "The Emergency makes the demo feel serious because it shows that constitutional democracy is not a flat success story but a structure under recurring stress.",
+    "sources": [
+      {
+        "title": "Emergency - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emergency",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Emergency - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Emergency",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "indira-gandhi",
+      "janata-victory-1977",
+      "janata-party",
+      "year-1977",
+      "emergency-rule",
+      "year-1975"
+    ]
+  },
+  "india-2025-state": {
+    "id": "india-2025-state",
+    "summary": "A present-tense summary node for the demo that gathers ongoing digital-state, electoral, foreign-policy, and constitutional threads.",
+    "note": "This node exists to answer the user's original instinct: the graph should reach the present, not stop in the safer past.",
+    "sources": [
+      {
+        "title": "India in 2025 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/India_in_2025",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "India in 2025 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=India%20in%202025",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "g20-delhi-2023",
+      "general-election-2024",
+      "year-2025"
+    ]
+  },
+  "aadhaar-launch-2009": {
+    "id": "aadhaar-launch-2009",
+    "summary": "The launch of Aadhaar introduced a population-scale identity layer that later became central to the platform-state story.",
+    "note": "Aadhaar is the cleanest bridge from historical state-building to a modern systems demo, because people immediately understand why identity rails change everything.",
+    "sources": [
+      {
+        "title": "Aadhaar Launch - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aadhaar_Launch",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Aadhaar Launch - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Aadhaar%20Launch",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "digital-public-infrastructure",
+      "manmohan-singh",
+      "platform-state-2004-2014",
+      "aadhaar-ecosystem",
+      "nandan-nilekani",
+      "year-2009"
+    ]
+  },
+  "indian-national-congress": {
+    "id": "indian-national-congress",
+    "summary": "The most enduring organization of the anti-colonial and postcolonial political center, with roles in mass mobilization, constitution-making, and electoral dominance.",
+    "sources": [
+      {
+        "title": "Indian National Congress - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_National_Congress",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Indian National Congress - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Indian%20National%20Congress",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "independence-1947",
+      "salt-march-1930",
+      "congress-founded-1885",
+      "jawaharlal-nehru",
+      "colonial-crisis-1857-1885",
+      "quit-india-1942",
+      "lucknow-pact-1916",
+      "british-raj",
+      "sarojini-naidu",
+      "bal-gangadhar-tilak"
+    ]
+  },
+  "republican-foundation-1947-1964": {
+    "id": "republican-foundation-1947-1964",
+    "summary": "The early republic laid down its constitutional structure, electoral norms, planning institutions, and a broad developmental state.",
+    "sources": [
+      {
+        "title": "Republican Foundation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Republican_Foundation",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Republican Foundation - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Republican%20Foundation",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "independence-1947",
+      "narendra-modi",
+      "federalism",
+      "election-commission-of-india",
+      "year-1947",
+      "nandan-nilekani",
+      "planning-commission",
+      "first-general-election-1951",
+      "princely-state-integration-1948",
+      "s-jaishankar"
+    ]
+  },
+  "digital-public-infrastructure": {
+    "id": "digital-public-infrastructure",
+    "summary": "A framework in which identity, payments, and data-exchange rails become public platforms for state and market coordination.",
+    "sources": [
+      {
+        "title": "Digital Public Infrastructure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Digital_Public_Infrastructure",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Digital Public Infrastructure - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Digital%20Public%20Infrastructure",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "general-election-2014",
+      "india-2025-state",
+      "aadhaar-launch-2009",
+      "isro",
+      "demonetization-2016",
+      "upi-launch-2016",
+      "upi-network",
+      "platform-state-2004-2014",
+      "aadhaar-ecosystem",
+      "covid-india-2020",
+      "aadhaar-act-2016"
+    ]
+  },
+  "salt-march-1930": {
+    "id": "salt-march-1930",
+    "summary": "A carefully staged act of civil disobedience that condensed imperial taxation, mass politics, and global optics into a single march.",
+    "sources": [
+      {
+        "title": "Salt March - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salt_March",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Salt March - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Salt%20March",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "indian-national-congress",
+      "mahatma-gandhi",
+      "swaraj",
+      "sarojini-naidu",
+      "year-1930"
+    ]
+  },
+  "congress-founded-1885": {
+    "id": "congress-founded-1885",
+    "summary": "The founding of the Indian National Congress created a durable organizational shell for nationalist politics.",
+    "note": "This is the second guided anchor because it transforms diffuse grievance into durable political infrastructure.",
+    "sources": [
+      {
+        "title": "Congress Founded - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Congress_Founded",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Congress Founded - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Congress%20Founded",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "nationalist-formation-1885-1919",
+      "colonial-crisis-1857-1885",
+      "anti-colonialism",
+      "year-1885"
+    ]
+  },
+  "bangladesh-war-1971": {
+    "id": "bangladesh-war-1971",
+    "summary": "The 1971 war and Bangladesh's creation transformed South Asian geopolitics and elevated Indira Gandhi's authority.",
+    "sources": [
+      {
+        "title": "Bangladesh War - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bangladesh_War",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Bangladesh War - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Bangladesh%20War",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "indira-gandhi",
+      "nonalignment",
+      "dhaka",
+      "year-1971"
+    ]
+  },
+  "narendra-modi": {
+    "id": "narendra-modi",
+    "summary": "The dominant figure of contemporary Indian politics, linking centralized leadership, welfare delivery, nationalism, and digital-state projection.",
+    "note": "Modi is the main present-day anchor node, letting the graph connect recent politics to older ideological, institutional, and infrastructural lines without overwhelming the user.",
+    "sources": [
+      {
+        "title": "Narendra Modi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narendra_Modi",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Narendra Modi - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Narendra%20Modi",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "general-election-2014",
+      "republican-foundation-1947-1964",
+      "g20-delhi-2023",
+      "bharatiya-janata-party",
+      "article-370-abrogation-2019",
+      "demonetization-2016",
+      "general-election-2024",
+      "rss",
+      "year-1950"
+    ]
+  },
+  "nationalist-formation-1885-1919": {
+    "id": "nationalist-formation-1885-1919",
+    "summary": "A phase of institution-building, regional agitation, and constitutional bargaining that gave Indian nationalism a durable organizational form.",
+    "sources": [
+      {
+        "title": "Nationalist Formation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nationalist_Formation",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Nationalist Formation - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Nationalist%20Formation",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "congress-founded-1885",
+      "jawaharlal-nehru",
+      "indira-gandhi",
+      "br-ambedkar",
+      "lucknow-pact-1916",
+      "all-india-muslim-league",
+      "swaraj",
+      "jallianwala-bagh-1919",
+      "partition-of-bengal-1905",
+      "vikram-sarabhai",
+      "lal-bahadur-shastri"
+    ]
+  },
+  "g20-delhi-2023": {
+    "id": "g20-delhi-2023",
+    "summary": "The 2023 summit staged India's diplomatic ambition, logistical capacity, and global branding in one concentrated moment.",
+    "sources": [
+      {
+        "title": "G20 Delhi Summit - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/G20_Delhi_Summit",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "G20 Delhi Summit - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=G20%20Delhi%20Summit",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "india-2025-state",
+      "narendra-modi",
+      "delhi",
+      "s-jaishankar",
+      "brics",
+      "year-2023"
+    ]
+  },
+  "federalism": {
+    "id": "federalism",
+    "summary": "The distribution and negotiation of power across union and state levels, repeatedly reshaped by language, security, and taxation.",
+    "sources": [
+      {
+        "title": "Federalism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Federalism",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Federalism - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Federalism",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "republican-foundation-1947-1964",
+      "article-370-abrogation-2019",
+      "gst-rollout-2017",
+      "br-ambedkar",
+      "gst-council",
+      "constituent-assembly",
+      "year-1950",
+      "princely-state-integration-1948",
+      "states-reorganisation-1956",
+      "government-of-india-act-1935"
+    ]
+  },
+  "jawaharlal-nehru": {
+    "id": "jawaharlal-nehru",
+    "summary": "A central architect of the republic whose commitments to parliamentary democracy, planning, and nonalignment shaped the early state.",
+    "note": "Nehru anchors the guided story's transition from anti-colonial struggle into republic-building, planning, and foreign-policy autonomy.",
+    "sources": [
+      {
+        "title": "Jawaharlal Nehru - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Jawaharlal Nehru - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Jawaharlal%20Nehru",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "independence-1947",
+      "indian-national-congress",
+      "nationalist-formation-1885-1919",
+      "nonalignment",
+      "planning-commission",
+      "non-aligned-movement",
+      "indo-china-war-1962",
+      "year-1964",
+      "year-1889"
+    ]
+  },
+  "bharatiya-janata-party": {
+    "id": "bharatiya-janata-party",
+    "summary": "The party that became the dominant pole of contemporary Indian politics, combining organization, nationalism, and welfare-platform governance.",
+    "sources": [
+      {
+        "title": "Bharatiya Janata Party - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Bharatiya Janata Party - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Bharatiya%20Janata%20Party",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "general-election-2014",
+      "narendra-modi",
+      "article-370-abrogation-2019",
+      "atal-bihari-vajpayee",
+      "rss",
+      "babri-demolition-1992",
+      "bjp-founded-1980",
+      "year-1980"
+    ]
+  },
+  "colonial-crisis-1857-1885": {
+    "id": "colonial-crisis-1857-1885",
+    "summary": "The period from the 1857 revolt to the founding of the Indian National Congress, when the British Raj consolidated power while anti-colonial political memory deepened.",
+    "sources": [
+      {
+        "title": "Colonial Crisis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colonial_Crisis",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Colonial Crisis - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Colonial%20Crisis",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "revolt-1857",
+      "indian-national-congress",
+      "congress-founded-1885",
+      "mahatma-gandhi",
+      "anti-colonialism",
+      "muhammad-ali-jinnah",
+      "transfer-to-crown-1858",
+      "british-raj",
+      "sardar-patel",
+      "sarojini-naidu",
+      "gopal-krishna-gokhale"
+    ]
+  },
+  "article-370-abrogation-2019": {
+    "id": "article-370-abrogation-2019",
+    "summary": "The revocation of Jammu and Kashmir's special status marked a major constitutional and territorial shift.",
+    "sources": [
+      {
+        "title": "Article 370 Abrogation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Article_370_Abrogation",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Article 370 Abrogation - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Article%20370%20Abrogation",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "narendra-modi",
+      "federalism",
+      "bharatiya-janata-party",
+      "kashmir",
+      "year-2019"
+    ]
+  },
+  "isro": {
+    "id": "isro",
+    "summary": "A technology institution that converted developmental ambition into a visible story of scientific sovereignty and national confidence.",
+    "sources": [
+      {
+        "title": "Indian Space Research Organisation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Space_Research_Organisation",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Indian Space Research Organisation - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Indian%20Space%20Research%20Organisation",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "digital-public-infrastructure",
+      "chandrayaan-3-2023",
+      "vikram-sarabhai",
+      "apj-abdul-kalam",
+      "isro-founded-1969",
+      "year-1969"
+    ]
+  },
+  "demonetization-2016": {
+    "id": "demonetization-2016",
+    "summary": "The 2016 currency withdrawal disrupted everyday exchange while accelerating debates about state power and digital payments.",
+    "sources": [
+      {
+        "title": "Demonetization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Demonetization",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Demonetization - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Demonetization",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "narendra-modi",
+      "upi-network",
+      "year-2016"
+    ]
+  },
+  "farm-protests-2020": {
+    "id": "farm-protests-2020",
+    "summary": "A mass farmers' mobilization that exposed the limits of centralized reform and reactivated rural bargaining power.",
+    "sources": [
+      {
+        "title": "Farm Protests - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Farm_Protests",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Farm Protests - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Farm%20Protests",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "punjab",
+      "delhi",
+      "green-revolution",
+      "year-2020",
+      "year-2021"
+    ]
+  },
+  "caa-protests-2019": {
+    "id": "caa-protests-2019",
+    "summary": "Nationwide protests against the citizenship law turned streets, campuses, and constitutional language into a live political arena.",
+    "sources": [
+      {
+        "title": "CAA Protests - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/CAA_Protests",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "CAA Protests - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=CAA%20Protests",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "majoritarian-digital-india-2014-2025",
+      "delhi",
+      "secularism",
+      "year-2020",
+      "year-2019"
+    ]
+  },
+  "manmohan-singh": {
+    "id": "manmohan-singh",
+    "summary": "An economist and later prime minister who personified both reform-era technocracy and the rights-based platform-state decade.",
+    "sources": [
+      {
+        "title": "Manmohan Singh - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Manmohan_Singh",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Manmohan Singh - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Manmohan%20Singh",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "economic-liberalization-1991",
+      "aadhaar-launch-2009",
+      "reserve-bank-of-india",
+      "rti-act-2005",
+      "year-1932"
+    ]
+  },
+  "general-election-2024": {
+    "id": "general-election-2024",
+    "summary": "The 2024 election reaffirmed the dominance of the present governing coalition while also revealing the continued relevance of opposition coordination.",
+    "sources": [
+      {
+        "title": "General Election 2024 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/General_Election_2024",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "General Election 2024 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=General%20Election%202024",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "india-2025-state",
+      "narendra-modi",
+      "election-commission-of-india",
+      "year-2024"
+    ]
+  },
+  "mahatma-gandhi": {
+    "id": "mahatma-gandhi",
+    "summary": "The key architect of nonviolent mass politics whose strategies reshaped anti-colonial mobilization and political ethics.",
+    "note": "Gandhi is a bridge node in the demo because he ties moral language, organizational strategy, Congress politics, colonial repression, and global visibility into a single causal cluster.",
+    "sources": [
+      {
+        "title": "Mahatma Gandhi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Mahatma Gandhi - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Mahatma%20Gandhi",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "salt-march-1930",
+      "colonial-crisis-1857-1885",
+      "non-cooperation-1920",
+      "quit-india-1942",
+      "swaraj",
+      "year-1948",
+      "year-1869"
+    ]
+  },
+  "indira-gandhi": {
+    "id": "indira-gandhi",
+    "summary": "A dominant post-Nehru leader whose rule fused welfare rhetoric, war victory, centralization, and the trauma of the Emergency.",
+    "note": "Indira Gandhi makes the graph visually dramatic because triumph and stress cluster around the same node: 1971, centralization, the Emergency, and later backlash.",
+    "sources": [
+      {
+        "title": "Indira Gandhi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indira_Gandhi",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Indira Gandhi - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Indira%20Gandhi",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "emergency-1975",
+      "bangladesh-war-1971",
+      "nationalist-formation-1885-1919",
+      "green-revolution",
+      "green-revolution-rollout-1965",
+      "operation-blue-star-1984",
+      "year-1984",
+      "year-1917"
+    ]
+  },
+  "anti-colonialism": {
+    "id": "anti-colonialism",
+    "summary": "The political and moral grammar that linked revolt, reform, agitation, and mass nationalism against imperial rule.",
+    "sources": [
+      {
+        "title": "Anti-Colonialism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anti-Colonialism",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Anti-Colonialism - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Anti-Colonialism",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "revolt-1857",
+      "congress-founded-1885",
+      "colonial-crisis-1857-1885",
+      "non-cooperation-1920",
+      "british-raj",
+      "partition-of-bengal-1905",
+      "bhagat-singh",
+      "subhas-chandra-bose",
+      "dadabhai-naoroji",
+      "year-1857"
+    ]
+  },
+  "gst-rollout-2017": {
+    "id": "gst-rollout-2017",
+    "summary": "The Goods and Services Tax reconfigured fiscal federalism through a new nationwide indirect tax system.",
+    "sources": [
+      {
+        "title": "GST Rollout - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GST_Rollout",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "GST Rollout - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=GST%20Rollout",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "federalism",
+      "gst-council",
+      "year-2017"
+    ]
+  },
+  "upi-launch-2016": {
+    "id": "upi-launch-2016",
+    "summary": "UPI turned interoperable instant payments into a mass digital public utility.",
+    "sources": [
+      {
+        "title": "UPI Launch - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/UPI_Launch",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "UPI Launch - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=UPI%20Launch",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "upi-network",
+      "year-2016"
+    ]
+  },
+  "punjab": {
+    "id": "punjab",
+    "summary": "A frontier and agrarian region whose history ties empire, militancy, partition, green revolution, and religious politics together.",
+    "sources": [
+      {
+        "title": "Punjab - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Punjab",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Punjab - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Punjab",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "partition-1947",
+      "farm-protests-2020",
+      "punjab",
+      "green-revolution-rollout-1965",
+      "operation-blue-star-1984",
+      "lahore",
+      "year-1849"
+    ]
+  },
+  "br-ambedkar": {
+    "id": "br-ambedkar",
+    "summary": "A jurist and social theorist whose work on caste, representation, and constitutionalism remains foundational to the republic.",
+    "note": "Ambedkar is one of the strongest explanation nodes for the demo because constitutional design, social justice, and republican legitimacy all intersect around him.",
+    "sources": [
+      {
+        "title": "B. R. Ambedkar - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "B. R. Ambedkar - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=B.%20R.%20Ambedkar",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "nationalist-formation-1885-1919",
+      "federalism",
+      "constituent-assembly",
+      "secularism",
+      "year-1956",
+      "year-1891"
+    ]
+  },
+  "sonia-gandhi": {
+    "id": "sonia-gandhi",
+    "summary": "A central Congress leader in the coalition and rights-based era whose influence bridged party continuity and welfare architecture.",
+    "sources": [
+      {
+        "title": "Sonia Gandhi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sonia_Gandhi",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Sonia Gandhi - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Sonia%20Gandhi",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "upa-victory-2004",
+      "rti-act-2005",
+      "nrega-2005",
+      "year-1946"
+    ]
+  },
+  "upi-network": {
+    "id": "upi-network",
+    "summary": "A payments layer that made fast interoperable digital transactions a mass experience and a centerpiece of India's platform-state story.",
+    "sources": [
+      {
+        "title": "UPI Network - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/UPI_Network",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "UPI Network - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=UPI%20Network",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "demonetization-2016",
+      "upi-launch-2016",
+      "year-2016"
+    ]
+  },
+  "muhammad-ali-jinnah": {
+    "id": "muhammad-ali-jinnah",
+    "summary": "A constitutional politician whose trajectory from cooperation to separation became central to partition history.",
+    "sources": [
+      {
+        "title": "Muhammad Ali Jinnah - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Muhammad Ali Jinnah - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Muhammad%20Ali%20Jinnah",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "partition-1947",
+      "colonial-crisis-1857-1885",
+      "lucknow-pact-1916",
+      "all-india-muslim-league",
+      "year-1948",
+      "year-1876"
+    ]
+  },
+  "election-commission-of-india": {
+    "id": "election-commission-of-india",
+    "summary": "The constitutional body that stabilized India's mass electoral democracy through scale, procedure, and legitimacy.",
+    "sources": [
+      {
+        "title": "Election Commission of India - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Election Commission of India - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Election%20Commission%20of%20India",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "republican-foundation-1947-1964",
+      "general-election-2024",
+      "year-1950",
+      "first-general-election-1951"
+    ]
+  },
+  "non-cooperation-1920": {
+    "id": "non-cooperation-1920",
+    "summary": "The first truly mass anti-colonial campaign under Gandhi, weaving boycott, moral pressure, and broad mobilization together.",
+    "sources": [
+      {
+        "title": "Non-Cooperation Movement - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Non-Cooperation_Movement",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Non-Cooperation Movement - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Non-Cooperation%20Movement",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "mahatma-gandhi",
+      "anti-colonialism",
+      "swaraj",
+      "jallianwala-bagh-1919",
+      "year-1920",
+      "year-1922"
+    ]
+  },
+  "atal-bihari-vajpayee": {
+    "id": "atal-bihari-vajpayee",
+    "summary": "A coalition-era prime minister whose tenure blended nuclear assertion, infrastructure, and a broader conservative mainstreaming.",
+    "sources": [
+      {
+        "title": "Atal Bihari Vajpayee - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Atal Bihari Vajpayee - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Atal%20Bihari%20Vajpayee",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "bharatiya-janata-party",
+      "pokhran-ii-1998",
+      "golden-quadrilateral-2001",
+      "year-2018",
+      "year-1924"
+    ]
+  },
+  "platform-state-2004-2014": {
+    "id": "platform-state-2004-2014",
+    "summary": "A decade of welfare rights, identity infrastructure, and networked governance that made digital rails part of state capacity.",
+    "sources": [
+      {
+        "title": "Platform State - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Platform_State",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Platform State - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Platform%20State",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "general-election-2014",
+      "aadhaar-launch-2009",
+      "digital-public-infrastructure",
+      "aadhaar-ecosystem",
+      "year-2014",
+      "upa-victory-2004",
+      "rti-act-2005",
+      "brics",
+      "nrega-2005",
+      "year-2004"
+    ]
+  },
+  "aadhaar-ecosystem": {
+    "id": "aadhaar-ecosystem",
+    "summary": "A state identity and authentication infrastructure that became a core layer of service delivery, verification, and digital public infrastructure.",
+    "sources": [
+      {
+        "title": "Aadhaar Ecosystem - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aadhaar_Ecosystem",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Aadhaar Ecosystem - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Aadhaar%20Ecosystem",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "aadhaar-launch-2009",
+      "digital-public-infrastructure",
+      "platform-state-2004-2014",
+      "aadhaar-act-2016",
+      "nandan-nilekani",
+      "year-2009"
+    ]
+  },
+  "chandrayaan-3-2023": {
+    "id": "chandrayaan-3-2023",
+    "summary": "A lunar mission that condensed scientific capability, national storytelling, and global visibility into one highly legible event.",
+    "sources": [
+      {
+        "title": "Chandrayaan-3 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Chandrayaan-3 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Chandrayaan-3",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "isro",
+      "year-2023"
+    ]
+  },
+  "covid-india-2020": {
+    "id": "covid-india-2020",
+    "summary": "The pandemic stress-tested public health, migrant labor systems, digital governance, and executive power.",
+    "sources": [
+      {
+        "title": "COVID-19 in India - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/COVID-19_in_India",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "COVID-19 in India - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=COVID-19%20in%20India",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "year-2020",
+      "year-2022"
+    ]
+  },
+  "aadhaar-act-2016": {
+    "id": "aadhaar-act-2016",
+    "summary": "The legal consolidation of Aadhaar deepened the place of identity infrastructure in welfare and governance.",
+    "sources": [
+      {
+        "title": "Aadhaar Act - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aadhaar_Act",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Aadhaar Act - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Aadhaar%20Act",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "aadhaar-ecosystem",
+      "year-2016"
+    ]
+  },
+  "year-1947": {
+    "id": "year-1947",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1947 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1947",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1947 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1947",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "independence-1947",
+      "partition-1947",
+      "republican-foundation-1947-1964",
+      "nonalignment",
+      "all-india-muslim-league",
+      "secularism",
+      "british-raj",
+      "partition-memory"
+    ]
+  },
+  "nandan-nilekani": {
+    "id": "nandan-nilekani",
+    "summary": "A technocrat-entrepreneur who became central to the identity and digital-platform layer of the Indian state.",
+    "sources": [
+      {
+        "title": "Nandan Nilekani - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nandan_Nilekani",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Nandan Nilekani - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Nandan%20Nilekani",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "aadhaar-launch-2009",
+      "republican-foundation-1947-1964",
+      "digital-public-infrastructure",
+      "aadhaar-ecosystem",
+      "year-1955"
+    ]
+  },
+  "nonalignment": {
+    "id": "nonalignment",
+    "summary": "A diplomatic posture aimed at strategic autonomy in a polarized Cold War world.",
+    "sources": [
+      {
+        "title": "Nonalignment - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nonalignment",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Nonalignment - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Nonalignment",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "bangladesh-war-1971",
+      "jawaharlal-nehru",
+      "year-1947",
+      "non-aligned-movement",
+      "indo-china-war-1962"
+    ]
+  },
+  "pokhran-ii-1998": {
+    "id": "pokhran-ii-1998",
+    "summary": "The 1998 nuclear tests openly declared India a nuclear weapons state and reframed its global strategic posture.",
+    "sources": [
+      {
+        "title": "Pokhran-II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pokhran-II",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Pokhran-II - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Pokhran-II",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "atal-bihari-vajpayee",
+      "nuclear-deterrence",
+      "liberalization-1991-2004",
+      "apj-abdul-kalam",
+      "year-1998"
+    ]
+  },
+  "niti-aayog": {
+    "id": "niti-aayog",
+    "summary": "The planning body's successor, signaling a shift from command planning toward coordination, benchmarking, and platform governance.",
+    "sources": [
+      {
+        "title": "NITI Aayog - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/NITI_Aayog",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "NITI Aayog - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=NITI%20Aayog",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "digital-public-infrastructure",
+      "planning-commission",
+      "year-2015"
+    ]
+  },
+  "quit-india-1942": {
+    "id": "quit-india-1942",
+    "summary": "The last major nationwide anti-colonial mobilization of the war years, pairing repression with irreversibility.",
+    "sources": [
+      {
+        "title": "Quit India Movement - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Quit India Movement - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Quit%20India%20Movement",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "independence-1947",
+      "indian-national-congress",
+      "mahatma-gandhi",
+      "subhas-chandra-bose",
+      "year-1942"
+    ]
+  },
+  "gst-council": {
+    "id": "gst-council",
+    "summary": "A federal decision-making body created to manage the post-GST indirect tax regime through negotiation and coordination.",
+    "sources": [
+      {
+        "title": "GST Council - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/GST_Council",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "GST Council - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=GST%20Council",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "federalism",
+      "gst-rollout-2017",
+      "year-2016"
+    ]
+  },
+  "hindu-nationalism": {
+    "id": "hindu-nationalism",
+    "summary": "An ideological current that ties nationhood to Hindu civilizational identity and has become increasingly central to contemporary politics.",
+    "sources": [
+      {
+        "title": "Hindu Nationalism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Nationalism",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Hindu Nationalism - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Hindu%20Nationalism",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "rss",
+      "babri-demolition-1992",
+      "rss-founded-1925",
+      "bjp-founded-1980",
+      "year-1925"
+    ]
+  },
+  "janata-victory-1977": {
+    "id": "janata-victory-1977",
+    "summary": "The 1977 election defeat of Congress proved that the Emergency had not eliminated electoral accountability.",
+    "sources": [
+      {
+        "title": "Janata Victory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Janata_Victory",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Janata Victory - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Janata%20Victory",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "emergency-1975",
+      "coalition-politics",
+      "janata-party",
+      "year-1977"
+    ]
+  },
+  "reserve-bank-of-india": {
+    "id": "reserve-bank-of-india",
+    "summary": "India's central bank, crucial to monetary sovereignty, development policy, and macroeconomic reform.",
+    "sources": [
+      {
+        "title": "Reserve Bank of India - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Reserve Bank of India - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Reserve%20Bank%20of%20India",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "economic-liberalization-1991",
+      "manmohan-singh",
+      "government-of-india-act-1935",
+      "year-1935"
+    ]
+  },
+  "year-2016": {
+    "id": "year-2016",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2016 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2016",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2016 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2016",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "demonetization-2016",
+      "upi-launch-2016",
+      "upi-network",
+      "aadhaar-act-2016",
+      "gst-council"
+    ]
+  },
+  "rss": {
+    "id": "rss",
+    "summary": "A long-running volunteer organization whose ideological and organizational influence has deeply shaped Hindu nationalist politics.",
+    "sources": [
+      {
+        "title": "Rashtriya Swayamsevak Sangh - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtriya_Swayamsevak_Sangh",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Rashtriya Swayamsevak Sangh - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Rashtriya%20Swayamsevak%20Sangh",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "narendra-modi",
+      "bharatiya-janata-party",
+      "hindu-nationalism",
+      "rss-founded-1925",
+      "year-1925"
+    ]
+  },
+  "lucknow-pact-1916": {
+    "id": "lucknow-pact-1916",
+    "summary": "An agreement between Congress and the Muslim League that briefly aligned constitutional strategies across communal lines.",
+    "sources": [
+      {
+        "title": "Lucknow Pact - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lucknow_Pact",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Lucknow Pact - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Lucknow%20Pact",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "nationalist-formation-1885-1919",
+      "muhammad-ali-jinnah",
+      "all-india-muslim-league",
+      "year-1916"
+    ]
+  },
+  "delhi": {
+    "id": "delhi",
+    "summary": "A recurring imperial and national capital where sovereignty, protest, and constitutional power visibly converge.",
+    "sources": [
+      {
+        "title": "Delhi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Delhi",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Delhi - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Delhi",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "g20-delhi-2023",
+      "farm-protests-2020",
+      "caa-protests-2019",
+      "delhi",
+      "year-1803"
+    ]
+  },
+  "green-revolution": {
+    "id": "green-revolution",
+    "summary": "A package of agricultural technologies and policies that transformed food production while reshaping class and regional politics.",
+    "sources": [
+      {
+        "title": "Green Revolution - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_Revolution",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Green Revolution - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Green%20Revolution",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "farm-protests-2020",
+      "indira-gandhi",
+      "green-revolution-rollout-1965",
+      "lal-bahadur-shastri",
+      "verghese-kurien",
+      "year-1965",
+      "year-1985"
+    ]
+  },
+  "constituent-assembly": {
+    "id": "constituent-assembly",
+    "summary": "The body that drafted the Constitution and converted anti-colonial legitimacy into republican institutions.",
+    "sources": [
+      {
+        "title": "Constituent Assembly - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Constituent_Assembly",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Constituent Assembly - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Constituent%20Assembly",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "mass-mobilization-1919-1947",
+      "federalism",
+      "br-ambedkar",
+      "year-1950",
+      "year-1946"
+    ]
+  },
+  "bengal": {
+    "id": "bengal",
+    "summary": "A region central to colonial governance, partition politics, and some of the most influential intellectual and revolutionary currents in South Asia.",
+    "sources": [
+      {
+        "title": "Bengal - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bengal",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Bengal - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Bengal",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "partition-1947",
+      "bengal",
+      "partition-of-bengal-1905",
+      "dhaka",
+      "year-1757"
+    ]
+  },
+  "all-india-muslim-league": {
+    "id": "all-india-muslim-league",
+    "summary": "A central political organization in late colonial constitutional bargaining and the demand that led to Pakistan.",
+    "sources": [
+      {
+        "title": "All-India Muslim League - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "All-India Muslim League - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=All-India%20Muslim%20League",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "partition-1947",
+      "nationalist-formation-1885-1919",
+      "muhammad-ali-jinnah",
+      "year-1947",
+      "lucknow-pact-1916",
+      "year-1906"
+    ]
+  },
+  "planning-commission": {
+    "id": "planning-commission",
+    "summary": "The institutional heart of postcolonial economic planning and a signature expression of state-led development.",
+    "sources": [
+      {
+        "title": "Planning Commission - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Planning_Commission",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Planning Commission - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Planning%20Commission",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "jawaharlal-nehru",
+      "niti-aayog",
+      "year-1950",
+      "year-2014",
+      "planned-economy"
+    ]
+  },
+  "year-1950": {
+    "id": "year-1950",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1950 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1950",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1950 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1950",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "narendra-modi",
+      "federalism",
+      "election-commission-of-india",
+      "constituent-assembly",
+      "planning-commission",
+      "sardar-patel",
+      "planned-economy"
+    ]
+  },
+  "nuclear-deterrence": {
+    "id": "nuclear-deterrence",
+    "summary": "A security doctrine in which nuclear capability became tied to sovereignty, regional rivalry, and strategic signaling.",
+    "sources": [
+      {
+        "title": "Nuclear Deterrence - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nuclear_Deterrence",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Nuclear Deterrence - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Nuclear%20Deterrence",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "pokhran-ii-1998",
+      "pokhran-i-1974",
+      "homi-bhabha",
+      "year-1974"
+    ]
+  },
+  "transfer-to-crown-1858": {
+    "id": "transfer-to-crown-1858",
+    "summary": "The East India Company's rule ended and governance shifted directly to the British Crown after the revolt.",
+    "sources": [
+      {
+        "title": "Transfer to Crown Rule - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transfer_to_Crown_Rule",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Transfer to Crown Rule - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Transfer%20to%20Crown%20Rule",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "revolt-1857",
+      "colonial-crisis-1857-1885",
+      "british-raj",
+      "year-1858"
+    ]
+  },
+  "first-general-election-1951": {
+    "id": "first-general-election-1951",
+    "summary": "India's first national election made mass democracy tangible at extraordinary scale and underwrote the republic's legitimacy.",
+    "sources": [
+      {
+        "title": "First General Election - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/First_General_Election",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "First General Election - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=First%20General%20Election",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "republican-foundation-1947-1964",
+      "election-commission-of-india",
+      "year-1951",
+      "year-1952"
+    ]
+  },
+  "secularism": {
+    "id": "secularism",
+    "summary": "A constitutional and political commitment to managing religious difference within a democratic republic.",
+    "sources": [
+      {
+        "title": "Secularism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Secularism",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Secularism - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Secularism",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "constitution-1950",
+      "mass-mobilization-1919-1947",
+      "caa-protests-2019",
+      "br-ambedkar",
+      "year-1947"
+    ]
+  },
+  "coalition-politics": {
+    "id": "coalition-politics",
+    "summary": "A mode of governing in which regional parties and parliamentary negotiation became central to national power.",
+    "sources": [
+      {
+        "title": "Coalition Politics - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coalition_Politics",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Coalition Politics - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Coalition%20Politics",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "janata-victory-1977",
+      "janata-party",
+      "pv-narasimha-rao",
+      "year-1977"
+    ]
+  },
+  "green-revolution-rollout-1965": {
+    "id": "green-revolution-rollout-1965",
+    "summary": "The adoption of high-yield agriculture, irrigation, and procurement transformed food politics and regional power.",
+    "sources": [
+      {
+        "title": "Green Revolution Rollout - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_Revolution_Rollout",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Green Revolution Rollout - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Green%20Revolution%20Rollout",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "indira-gandhi",
+      "punjab",
+      "green-revolution",
+      "year-1965",
+      "year-1980"
+    ]
+  },
+  "year-2014": {
+    "id": "year-2014",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2014 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2014",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2014 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2014",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "general-election-2014",
+      "platform-state-2004-2014",
+      "planning-commission"
+    ]
+  },
+  "princely-state-integration-1948": {
+    "id": "princely-state-integration-1948",
+    "summary": "The incorporation of princely states into the union defined the coercive and negotiated boundaries of the republic.",
+    "sources": [
+      {
+        "title": "Princely State Integration - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Princely_State_Integration",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Princely State Integration - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Princely%20State%20Integration",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "federalism",
+      "sardar-patel",
+      "hyderabad",
+      "year-1948"
+    ]
+  },
+  "s-jaishankar": {
+    "id": "s-jaishankar",
+    "summary": "A recent foreign-policy figure associated with India's more openly multipolar and transactional diplomatic framing.",
+    "sources": [
+      {
+        "title": "S. Jaishankar - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S._Jaishankar",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "S. Jaishankar - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=S.%20Jaishankar",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "republican-foundation-1947-1964",
+      "g20-delhi-2023",
+      "year-1955"
+    ]
+  },
+  "telecom-modernization-1980s": {
+    "id": "telecom-modernization-1980s",
+    "summary": "The late twentieth-century push in telecom and computing seeded the service economy and later digital-state layers.",
+    "sources": [
+      {
+        "title": "Telecom Modernization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Telecom_Modernization",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Telecom Modernization - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Telecom%20Modernization",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "digital-public-infrastructure",
+      "rajiv-gandhi",
+      "year-1985",
+      "year-1990"
+    ]
+  },
+  "swaraj": {
+    "id": "swaraj",
+    "summary": "A flexible concept of self-rule that connected constitutional aspiration, ethical self-discipline, and mass political action.",
+    "sources": [
+      {
+        "title": "Swaraj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swaraj",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Swaraj - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Swaraj",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "salt-march-1930",
+      "nationalist-formation-1885-1919",
+      "mahatma-gandhi",
+      "non-cooperation-1920",
+      "partition-of-bengal-1905",
+      "bal-gangadhar-tilak",
+      "year-1906"
+    ]
+  },
+  "amritsar": {
+    "id": "amritsar",
+    "summary": "A city strongly associated with Sikh religious life, colonial repression, and the memory of Jallianwala Bagh.",
+    "sources": [
+      {
+        "title": "Amritsar - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amritsar",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Amritsar - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Amritsar",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "amritsar",
+      "jallianwala-bagh-1919",
+      "operation-blue-star-1984",
+      "year-1577"
+    ]
+  },
+  "british-raj": {
+    "id": "british-raj",
+    "summary": "The formal British imperial administration in India after 1858, shaping political institutions, extraction, infrastructure, and anti-colonial opposition.",
+    "sources": [
+      {
+        "title": "British Raj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/British_Raj",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "British Raj - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=British%20Raj",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "colonial-crisis-1857-1885",
+      "anti-colonialism",
+      "year-1947",
+      "transfer-to-crown-1858",
+      "year-1858"
+    ]
+  },
+  "janata-party": {
+    "id": "janata-party",
+    "summary": "A coalition vehicle that transformed anti-Emergency sentiment into the first major defeat of the Congress system.",
+    "sources": [
+      {
+        "title": "Janata Party - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Janata_Party",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Janata Party - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Janata%20Party",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "emergency-1975",
+      "janata-victory-1977",
+      "coalition-politics",
+      "year-1977",
+      "year-1988"
+    ]
+  },
+  "chandigarh": {
+    "id": "chandigarh",
+    "summary": "A planned city that symbolizes postcolonial state design, modernism, and the administration of Punjab and Haryana.",
+    "sources": [
+      {
+        "title": "Chandigarh - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandigarh",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Chandigarh - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Chandigarh",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "chandigarh",
+      "states-reorganisation-1956",
+      "year-1953"
+    ]
+  },
+  "liberalization": {
+    "id": "liberalization",
+    "summary": "The shift toward market reforms, deregulation, and global integration that reconfigured the postcolonial state.",
+    "sources": [
+      {
+        "title": "Liberalization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liberalization",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Liberalization - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Liberalization",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "economic-liberalization-1991",
+      "golden-quadrilateral-2001",
+      "year-1991"
+    ]
+  },
+  "jallianwala-bagh-1919": {
+    "id": "jallianwala-bagh-1919",
+    "summary": "A massacre in Amritsar that decisively hardened anti-colonial sentiment and delegitimized imperial claims of reform.",
+    "note": "This event sharpens the graph because moral shock, repression, and mass politics become visibly linked from here onward.",
+    "sources": [
+      {
+        "title": "Jallianwala Bagh Massacre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_Massacre",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Jallianwala Bagh Massacre - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Jallianwala%20Bagh%20Massacre",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "nationalist-formation-1885-1919",
+      "non-cooperation-1920",
+      "amritsar",
+      "year-1919"
+    ]
+  },
+  "liberalization-1991-2004": {
+    "id": "liberalization-1991-2004",
+    "summary": "The post-1991 period reoriented India's economy, foreign policy posture, and middle-class political imagination around markets, services, and global integration.",
+    "sources": [
+      {
+        "title": "Liberalization Era - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liberalization_Era",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Liberalization Era - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Liberalization%20Era",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "economic-liberalization-1991",
+      "pokhran-ii-1998",
+      "upa-victory-2004",
+      "golden-quadrilateral-2001",
+      "year-1991",
+      "babri-demolition-1992",
+      "year-2004"
+    ]
+  },
+  "sardar-patel": {
+    "id": "sardar-patel",
+    "summary": "A principal state-builder associated with integration, administrative consolidation, and the coercive edge of union-making.",
+    "sources": [
+      {
+        "title": "Sardar Patel - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sardar_Patel",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Sardar Patel - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Sardar%20Patel",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "independence-1947",
+      "colonial-crisis-1857-1885",
+      "year-1950",
+      "princely-state-integration-1948",
+      "year-1875"
+    ]
+  },
+  "states-reorganisation-1956": {
+    "id": "states-reorganisation-1956",
+    "summary": "The linguistic reorganization of states reordered the federal map and stabilized a key mode of territorial accommodation.",
+    "sources": [
+      {
+        "title": "States Reorganisation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/States_Reorganisation",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "States Reorganisation - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=States%20Reorganisation",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "federalism",
+      "chandigarh",
+      "linguistic-states",
+      "year-1956"
+    ]
+  },
+  "pv-narasimha-rao": {
+    "id": "pv-narasimha-rao",
+    "summary": "The prime minister whose government politically carried the 1991 reform turn while navigating a fragile party order.",
+    "note": "Rao is a quiet but crucial bridge node because he links crisis, reform, party transition, and the opening of the later digital-services story.",
+    "sources": [
+      {
+        "title": "P. V. Narasimha Rao - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/P._V._Narasimha_Rao",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "P. V. Narasimha Rao - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=P.%20V.%20Narasimha%20Rao",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "economic-liberalization-1991",
+      "coalition-politics",
+      "year-2004",
+      "year-1921"
+    ]
+  },
+  "partition-of-bengal-1905": {
+    "id": "partition-of-bengal-1905",
+    "summary": "The colonial partition of Bengal intensified swadeshi politics and accelerated mass nationalist sentiment.",
+    "sources": [
+      {
+        "title": "Partition of Bengal - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Partition of Bengal - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Partition%20of%20Bengal",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nationalist-formation-1885-1919",
+      "anti-colonialism",
+      "bengal",
+      "swaraj",
+      "year-1905"
+    ]
+  },
+  "year-2020": {
+    "id": "year-2020",
+    "summary": "A recent anchor year in the India 1857-2025 graph, used to orient ongoing and volatile developments.",
+    "sources": [
+      {
+        "title": "2020 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2020",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2020 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2020",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "farm-protests-2020",
+      "caa-protests-2019",
+      "covid-india-2020"
+    ]
+  },
+  "operation-blue-star-1984": {
+    "id": "operation-blue-star-1984",
+    "summary": "A military operation in Amritsar that profoundly affected Sikh politics, state legitimacy, and national security discourse.",
+    "sources": [
+      {
+        "title": "Operation Blue Star - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Operation_Blue_Star",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Operation Blue Star - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Operation%20Blue%20Star",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "indira-gandhi",
+      "punjab",
+      "amritsar",
+      "year-1984"
+    ]
+  },
+  "upa-victory-2004": {
+    "id": "upa-victory-2004",
+    "summary": "The 2004 election unexpectedly reset national politics and opened a decade shaped by welfare legislation and digital identity rails.",
+    "sources": [
+      {
+        "title": "UPA Victory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/UPA_Victory",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "UPA Victory - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=UPA%20Victory",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "sonia-gandhi",
+      "platform-state-2004-2014",
+      "liberalization-1991-2004",
+      "year-2004"
+    ]
+  },
+  "government-of-india-act-1935": {
+    "id": "government-of-india-act-1935",
+    "summary": "A major constitutional statute that expanded provincial self-government and left institutional traces into the late colonial and early postcolonial order.",
+    "sources": [
+      {
+        "title": "Government of India Act - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Government_of_India_Act",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Government of India Act - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Government%20of%20India%20Act",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "federalism",
+      "reserve-bank-of-india",
+      "year-1935"
+    ]
+  },
+  "non-aligned-movement": {
+    "id": "non-aligned-movement",
+    "summary": "A Cold War diplomatic grouping through which India sought strategic room and moral leadership without formal bloc alignment.",
+    "sources": [
+      {
+        "title": "Non-Aligned Movement - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Non-Aligned_Movement",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Non-Aligned Movement - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Non-Aligned%20Movement",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "jawaharlal-nehru",
+      "nonalignment",
+      "year-1961"
+    ]
+  },
+  "rti-act-2005": {
+    "id": "rti-act-2005",
+    "summary": "A transparency law that widened civic oversight and became a signature of the rights-based governance turn.",
+    "sources": [
+      {
+        "title": "Right to Information Act - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Right_to_Information_Act",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Right to Information Act - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Right%20to%20Information%20Act",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "manmohan-singh",
+      "sonia-gandhi",
+      "platform-state-2004-2014",
+      "year-2005"
+    ]
+  },
+  "vikram-sarabhai": {
+    "id": "vikram-sarabhai",
+    "summary": "The founding imagination behind India's space program and one of its clearest development-through-science thinkers.",
+    "sources": [
+      {
+        "title": "Vikram Sarabhai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikram_Sarabhai",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Vikram Sarabhai - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Vikram%20Sarabhai",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nationalist-formation-1885-1919",
+      "isro",
+      "isro-founded-1969",
+      "year-1919",
+      "year-1971"
+    ]
+  },
+  "apj-abdul-kalam": {
+    "id": "apj-abdul-kalam",
+    "summary": "A scientist-president who became a widely shared symbol of technological aspiration and national imagination.",
+    "sources": [
+      {
+        "title": "A. P. J. Abdul Kalam - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "A. P. J. Abdul Kalam - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=A.%20P.%20J.%20Abdul%20Kalam",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "isro",
+      "pokhran-ii-1998",
+      "year-2015",
+      "year-1931"
+    ]
+  },
+  "lal-bahadur-shastri": {
+    "id": "lal-bahadur-shastri",
+    "summary": "A transitional prime minister associated with wartime leadership and early momentum toward agricultural transformation.",
+    "sources": [
+      {
+        "title": "Lal Bahadur Shastri - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Lal Bahadur Shastri - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Lal%20Bahadur%20Shastri",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nationalist-formation-1885-1919",
+      "green-revolution",
+      "indo-pak-war-1965",
+      "year-1966",
+      "year-1904"
+    ]
+  },
+  "golden-quadrilateral-2001": {
+    "id": "golden-quadrilateral-2001",
+    "summary": "A major highway project that symbolized infrastructure-led national integration in the reform era.",
+    "sources": [
+      {
+        "title": "Golden Quadrilateral - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Quadrilateral",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Golden Quadrilateral - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Golden%20Quadrilateral",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "atal-bihari-vajpayee",
+      "liberalization",
+      "liberalization-1991-2004",
+      "year-2001"
+    ]
+  },
+  "rajiv-gandhi": {
+    "id": "rajiv-gandhi",
+    "summary": "A prime minister linked to early technological modernization, centralization debates, and the transitional politics of the late 1980s.",
+    "sources": [
+      {
+        "title": "Rajiv Gandhi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Rajiv Gandhi - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Rajiv%20Gandhi",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "economic-liberalization-1991",
+      "telecom-modernization-1980s",
+      "year-1991",
+      "year-1944"
+    ]
+  },
+  "brics": {
+    "id": "brics",
+    "summary": "A grouping of emerging powers that reflects India's search for multipolar influence in the twenty-first century.",
+    "sources": [
+      {
+        "title": "BRICS - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BRICS",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "BRICS - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=BRICS",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "g20-delhi-2023",
+      "platform-state-2004-2014",
+      "year-2009"
+    ]
+  },
+  "kashmir": {
+    "id": "kashmir",
+    "summary": "A deeply contested region linking accession, federalism, security, diplomacy, and constitutional change.",
+    "sources": [
+      {
+        "title": "Kashmir - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kashmir",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Kashmir - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Kashmir",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "article-370-abrogation-2019",
+      "kashmir",
+      "year-1846"
+    ]
+  },
+  "hyderabad": {
+    "id": "hyderabad",
+    "summary": "A princely and later technological center that connects integration, linguistic politics, and the rise of digital India.",
+    "sources": [
+      {
+        "title": "Hyderabad - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyderabad",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Hyderabad - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Hyderabad",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "princely-state-integration-1948",
+      "hyderabad",
+      "year-1591"
+    ]
+  },
+  "year-1991": {
+    "id": "year-1991",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1991 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1991",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1991 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1991",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "economic-liberalization-1991",
+      "liberalization",
+      "liberalization-1991-2004",
+      "rajiv-gandhi",
+      "planned-economy"
+    ]
+  },
+  "linguistic-states": {
+    "id": "linguistic-states",
+    "summary": "The principle that state boundaries should align with dominant languages, reshaping federalism and identity politics.",
+    "sources": [
+      {
+        "title": "Linguistic States - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linguistic_States",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Linguistic States - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Linguistic%20States",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "states-reorganisation-1956",
+      "year-1956"
+    ]
+  },
+  "partition-memory": {
+    "id": "partition-memory",
+    "summary": "The enduring social and political afterlife of displacement, violence, border-making, and competing national narratives after 1947.",
+    "sources": [
+      {
+        "title": "Partition Memory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_Memory",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Partition Memory - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Partition%20Memory",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "partition-1947",
+      "year-1947"
+    ]
+  },
+  "babri-demolition-1992": {
+    "id": "babri-demolition-1992",
+    "summary": "The demolition crystallized a new phase of religious mobilization and transformed party competition and public discourse.",
+    "sources": [
+      {
+        "title": "Babri Masjid Demolition - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Babri_Masjid_Demolition",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Babri Masjid Demolition - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Babri%20Masjid%20Demolition",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bharatiya-janata-party",
+      "hindu-nationalism",
+      "liberalization-1991-2004",
+      "year-1992"
+    ]
+  },
+  "year-2015": {
+    "id": "year-2015",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2015 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2015",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2015 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2015",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "niti-aayog",
+      "apj-abdul-kalam"
+    ]
+  },
+  "year-2019": {
+    "id": "year-2019",
+    "summary": "A recent anchor year in the India 1857-2025 graph, used to orient ongoing and volatile developments.",
+    "sources": [
+      {
+        "title": "2019 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2019",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2019 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2019",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "article-370-abrogation-2019",
+      "caa-protests-2019"
+    ]
+  },
+  "year-2023": {
+    "id": "year-2023",
+    "summary": "A recent anchor year in the India 1857-2025 graph, used to orient ongoing and volatile developments.",
+    "sources": [
+      {
+        "title": "2023 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2023",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2023 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2023",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "g20-delhi-2023",
+      "chandrayaan-3-2023"
+    ]
+  },
+  "year-2025": {
+    "id": "year-2025",
+    "summary": "A recent anchor year in the India 1857-2025 graph, used to orient ongoing and volatile developments.",
+    "sources": [
+      {
+        "title": "2025 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2025",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2025 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2025",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "majoritarian-digital-india-2014-2025",
+      "india-2025-state"
+    ]
+  },
+  "isro-founded-1969": {
+    "id": "isro-founded-1969",
+    "summary": "The founding of ISRO institutionalized a national commitment to space, science, and developmental technology.",
+    "sources": [
+      {
+        "title": "ISRO Founded - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ISRO_Founded",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "ISRO Founded - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=ISRO%20Founded",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "isro",
+      "vikram-sarabhai",
+      "year-1969"
+    ]
+  },
+  "rss-founded-1925": {
+    "id": "rss-founded-1925",
+    "summary": "The founding of the RSS began the organizational consolidation of a long-term Hindu nationalist current.",
+    "sources": [
+      {
+        "title": "RSS Founded - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/RSS_Founded",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "RSS Founded - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=RSS%20Founded",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "hindu-nationalism",
+      "rss",
+      "year-1925"
+    ]
+  },
+  "indo-china-war-1962": {
+    "id": "indo-china-war-1962",
+    "summary": "The 1962 war damaged Nehruvian confidence and reoriented security thinking, military planning, and foreign-policy realism.",
+    "sources": [
+      {
+        "title": "Sino-Indian War - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sino-Indian_War",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Sino-Indian War - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Sino-Indian%20War",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "jawaharlal-nehru",
+      "nonalignment",
+      "year-1962"
+    ]
+  },
+  "bjp-founded-1980": {
+    "id": "bjp-founded-1980",
+    "summary": "The BJP's founding established the main party vehicle for the later rise of Hindu nationalist majoritarian politics.",
+    "sources": [
+      {
+        "title": "BJP Founded - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BJP_Founded",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "BJP Founded - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=BJP%20Founded",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "bharatiya-janata-party",
+      "hindu-nationalism",
+      "year-1980"
+    ]
+  },
+  "bhagat-singh": {
+    "id": "bhagat-singh",
+    "summary": "A revolutionary whose symbolism and critique of empire influenced generations far beyond his short life.",
+    "sources": [
+      {
+        "title": "Bhagat Singh - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhagat_Singh",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Bhagat Singh - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Bhagat%20Singh",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nationalist-formation-1885-1919",
+      "anti-colonialism",
+      "lahore",
+      "year-1931",
+      "year-1907"
+    ]
+  },
+  "indo-pak-war-1965": {
+    "id": "indo-pak-war-1965",
+    "summary": "The 1965 war reinforced security nationalism and shaped the political atmosphere of the post-Nehru transition.",
+    "sources": [
+      {
+        "title": "Indo-Pak War - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Pak_War",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Indo-Pak War - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Indo-Pak%20War",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "lal-bahadur-shastri",
+      "year-1965"
+    ]
+  },
+  "subhas-chandra-bose": {
+    "id": "subhas-chandra-bose",
+    "summary": "A nationalist leader whose break with Congress orthodoxy and wartime strategy widened the repertoire of anti-colonial action.",
+    "sources": [
+      {
+        "title": "Subhas Chandra Bose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Subhas Chandra Bose - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Subhas%20Chandra%20Bose",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nationalist-formation-1885-1919",
+      "anti-colonialism",
+      "quit-india-1942",
+      "year-1897",
+      "year-1945"
+    ]
+  },
+  "nrega-2005": {
+    "id": "nrega-2005",
+    "summary": "The employment guarantee act expanded welfare rights and visibly linked citizenship, labor, and state delivery.",
+    "sources": [
+      {
+        "title": "NREGA Enacted - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/NREGA_Enacted",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "NREGA Enacted - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=NREGA%20Enacted",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "sonia-gandhi",
+      "platform-state-2004-2014",
+      "year-2005"
+    ]
+  },
+  "sarojini-naidu": {
+    "id": "sarojini-naidu",
+    "summary": "A prominent nationalist leader and public voice who linked poetry, protest, and political organization.",
+    "sources": [
+      {
+        "title": "Sarojini Naidu - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Sarojini Naidu - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Sarojini%20Naidu",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "salt-march-1930",
+      "colonial-crisis-1857-1885",
+      "year-1879",
+      "year-1949"
+    ]
+  },
+  "kolkata": {
+    "id": "kolkata",
+    "summary": "A former colonial capital and major intellectual center closely tied to nationalist debate, partition, and labor politics.",
+    "sources": [
+      {
+        "title": "Kolkata - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kolkata",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Kolkata - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Kolkata",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "kolkata",
+      "year-1690"
+    ]
+  },
+  "mumbai": {
+    "id": "mumbai",
+    "summary": "A commercial and cultural hub where finance, labor, film, and urban politics have repeatedly shaped national life.",
+    "sources": [
+      {
+        "title": "Mumbai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mumbai",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Mumbai - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Mumbai",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mumbai",
+      "year-1661"
+    ]
+  },
+  "lahore": {
+    "id": "lahore",
+    "summary": "A historic Punjabi city whose political and cultural significance cuts across anti-colonial struggle and partition history.",
+    "sources": [
+      {
+        "title": "Lahore - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lahore",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Lahore - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Lahore",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "punjab",
+      "bhagat-singh",
+      "year-1000"
+    ]
+  },
+  "dhaka": {
+    "id": "dhaka",
+    "summary": "A key site in the history of Bengal, Pakistan, and Bangladesh, linking constitutional disputes to regional realignment.",
+    "sources": [
+      {
+        "title": "Dhaka - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhaka",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Dhaka - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Dhaka",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bangladesh-war-1971",
+      "bengal",
+      "year-1608"
+    ]
+  },
+  "rani-lakshmibai": {
+    "id": "rani-lakshmibai",
+    "summary": "A central figure in the 1857 rebellion whose legacy tied anti-colonial resistance to heroism and sacrifice.",
+    "sources": [
+      {
+        "title": "Rani Lakshmibai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_Lakshmibai",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Rani Lakshmibai - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Rani%20Lakshmibai",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "revolt-1857",
+      "year-1858",
+      "year-1828"
+    ]
+  },
+  "bahadur-shah-zafar": {
+    "id": "bahadur-shah-zafar",
+    "summary": "The last Mughal emperor became a symbolic focal point of the 1857 revolt and its memory of lost sovereignty.",
+    "sources": [
+      {
+        "title": "Bahadur Shah Zafar - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Bahadur Shah Zafar - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Bahadur%20Shah%20Zafar",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "revolt-1857",
+      "year-1775",
+      "year-1862"
+    ]
+  },
+  "bal-gangadhar-tilak": {
+    "id": "bal-gangadhar-tilak",
+    "summary": "A nationalist leader who pushed agitation, mass symbolism, and a more assertive claim to self-rule.",
+    "sources": [
+      {
+        "title": "Bal Gangadhar Tilak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Bal Gangadhar Tilak - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Bal%20Gangadhar%20Tilak",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "swaraj",
+      "year-1920",
+      "year-1856"
+    ]
+  },
+  "dadabhai-naoroji": {
+    "id": "dadabhai-naoroji",
+    "summary": "An early nationalist thinker whose drain theory helped translate economic critique into anti-colonial politics.",
+    "sources": [
+      {
+        "title": "Dadabhai Naoroji - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dadabhai_Naoroji",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Dadabhai Naoroji - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Dadabhai%20Naoroji",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "anti-colonialism",
+      "year-1917",
+      "year-1825"
+    ]
+  },
+  "year-2017": {
+    "id": "year-2017",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2017 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2017",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2017 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2017",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "gst-rollout-2017"
+    ]
+  },
+  "year-2018": {
+    "id": "year-2018",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2018 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2018",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2018 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2018",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "atal-bihari-vajpayee"
+    ]
+  },
+  "year-2021": {
+    "id": "year-2021",
+    "summary": "A recent anchor year in the India 1857-2025 graph, used to orient ongoing and volatile developments.",
+    "sources": [
+      {
+        "title": "2021 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2021",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2021 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2021",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "farm-protests-2020"
+    ]
+  },
+  "year-2022": {
+    "id": "year-2022",
+    "summary": "A recent anchor year in the India 1857-2025 graph, used to orient ongoing and volatile developments.",
+    "sources": [
+      {
+        "title": "2022 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2022 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2022",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "covid-india-2020"
+    ]
+  },
+  "year-2024": {
+    "id": "year-2024",
+    "summary": "A recent anchor year in the India 1857-2025 graph, used to orient ongoing and volatile developments.",
+    "sources": [
+      {
+        "title": "2024 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2024",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2024 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2024",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "general-election-2024"
+    ]
+  },
+  "pokhran-i-1974": {
+    "id": "pokhran-i-1974",
+    "summary": "India's 1974 nuclear test announced a new security threshold and a lasting strategic grammar.",
+    "sources": [
+      {
+        "title": "Pokhran-I - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pokhran-I",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Pokhran-I - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Pokhran-I",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "nuclear-deterrence",
+      "year-1974"
+    ]
+  },
+  "gopal-krishna-gokhale": {
+    "id": "gopal-krishna-gokhale",
+    "summary": "A moderate nationalist and mentor figure who linked constitutional reform to disciplined political organization.",
+    "sources": [
+      {
+        "title": "Gopal Krishna Gokhale - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Gopal Krishna Gokhale - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Gopal%20Krishna%20Gokhale",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "colonial-crisis-1857-1885",
+      "year-1866",
+      "year-1915"
+    ]
+  },
+  "homi-bhabha": {
+    "id": "homi-bhabha",
+    "summary": "A foundational figure in Indian atomic strategy and scientific institution-building.",
+    "sources": [
+      {
+        "title": "Homi Bhabha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Homi_Bhabha",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Homi Bhabha - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Homi%20Bhabha",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nationalist-formation-1885-1919",
+      "nuclear-deterrence",
+      "year-1966",
+      "year-1909"
+    ]
+  },
+  "planned-economy": {
+    "id": "planned-economy",
+    "summary": "An approach to development that prioritized state coordination, industrial targets, and long-range national capacity building.",
+    "sources": [
+      {
+        "title": "Planned Economy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Planned_Economy",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Planned Economy - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Planned%20Economy",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "republican-foundation-1947-1964",
+      "planning-commission",
+      "year-1950",
+      "year-1991"
+    ]
+  },
+  "verghese-kurien": {
+    "id": "verghese-kurien",
+    "summary": "An institution-builder whose work on dairy cooperatives expanded the meaning of development beyond heavy industry.",
+    "sources": [
+      {
+        "title": "Verghese Kurien - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Verghese Kurien - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Verghese%20Kurien",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "green-revolution",
+      "year-1921",
+      "year-2012"
+    ]
+  },
+  "year-1858": {
+    "id": "year-1858",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1858 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1858",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1858 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1858",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "revolt-1857",
+      "transfer-to-crown-1858",
+      "british-raj",
+      "rani-lakshmibai"
+    ]
+  },
+  "year-1885": {
+    "id": "year-1885",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1885 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1885",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1885 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1885",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indian-national-congress",
+      "congress-founded-1885",
+      "nationalist-formation-1885-1919",
+      "colonial-crisis-1857-1885"
+    ]
+  },
+  "year-1919": {
+    "id": "year-1919",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1919 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1919",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1919 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1919",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mass-mobilization-1919-1947",
+      "nationalist-formation-1885-1919",
+      "jallianwala-bagh-1919",
+      "vikram-sarabhai"
+    ]
+  },
+  "year-1948": {
+    "id": "year-1948",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1948 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1948",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1948 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1948",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "partition-1947",
+      "mahatma-gandhi",
+      "muhammad-ali-jinnah",
+      "princely-state-integration-1948"
+    ]
+  },
+  "year-1977": {
+    "id": "year-1977",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1977 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1977",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1977 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1977",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "emergency-1975",
+      "janata-victory-1977",
+      "coalition-politics",
+      "janata-party"
+    ]
+  },
+  "year-2004": {
+    "id": "year-2004",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2004 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2004",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2004 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2004",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "platform-state-2004-2014",
+      "liberalization-1991-2004",
+      "pv-narasimha-rao",
+      "upa-victory-2004"
+    ]
+  },
+  "year-2009": {
+    "id": "year-2009",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2009 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2009",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2009 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2009",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "aadhaar-launch-2009",
+      "digital-public-infrastructure",
+      "aadhaar-ecosystem",
+      "brics"
+    ]
+  },
+  "bhopal-disaster-1984": {
+    "id": "bhopal-disaster-1984",
+    "summary": "An industrial catastrophe that exposed regulatory weakness, corporate power, and environmental injustice.",
+    "sources": [
+      {
+        "title": "Bhopal Gas Disaster - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhopal_Gas_Disaster",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Bhopal Gas Disaster - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Bhopal%20Gas%20Disaster",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "year-1984"
+    ]
+  },
+  "emergency-rule": {
+    "id": "emergency-rule",
+    "summary": "The concentration of executive power, civil liberties suspension, and constitutional stress associated most strongly with 1975-77.",
+    "sources": [
+      {
+        "title": "Emergency Rule - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emergency_Rule",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "Emergency Rule - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=Emergency%20Rule",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "emergency-1975",
+      "year-1975"
+    ]
+  },
+  "year-1857": {
+    "id": "year-1857",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1857 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1857",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1857 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1857",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "revolt-1857",
+      "colonial-crisis-1857-1885",
+      "anti-colonialism"
+    ]
+  },
+  "year-1925": {
+    "id": "year-1925",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1925 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1925",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1925 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1925",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "hindu-nationalism",
+      "rss",
+      "rss-founded-1925"
+    ]
+  },
+  "year-1956": {
+    "id": "year-1956",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1956 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1956",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1956 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1956",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "br-ambedkar",
+      "states-reorganisation-1956",
+      "linguistic-states"
+    ]
+  },
+  "year-1964": {
+    "id": "year-1964",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1964 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1964",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1964 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1964",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "state-strain-1964-1991",
+      "republican-foundation-1947-1964",
+      "jawaharlal-nehru"
+    ]
+  },
+  "year-1965": {
+    "id": "year-1965",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1965 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1965",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1965 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1965",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "green-revolution",
+      "green-revolution-rollout-1965",
+      "indo-pak-war-1965"
+    ]
+  },
+  "year-1980": {
+    "id": "year-1980",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1980 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1980",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1980 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1980",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bharatiya-janata-party",
+      "green-revolution-rollout-1965",
+      "bjp-founded-1980"
+    ]
+  },
+  "year-1984": {
+    "id": "year-1984",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1984 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1984",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1984 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1984",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indira-gandhi",
+      "operation-blue-star-1984",
+      "bhopal-disaster-1984"
+    ]
+  },
+  "year-1906": {
+    "id": "year-1906",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1906 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1906",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1906 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1906",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "all-india-muslim-league",
+      "swaraj"
+    ]
+  },
+  "year-1917": {
+    "id": "year-1917",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1917 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1917",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1917 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1917",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indira-gandhi",
+      "dadabhai-naoroji"
+    ]
+  },
+  "year-1920": {
+    "id": "year-1920",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1920 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1920",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1920 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1920",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "non-cooperation-1920",
+      "bal-gangadhar-tilak"
+    ]
+  },
+  "year-1921": {
+    "id": "year-1921",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1921 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1921",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1921 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1921",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "pv-narasimha-rao",
+      "verghese-kurien"
+    ]
+  },
+  "year-1931": {
+    "id": "year-1931",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1931 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1931",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1931 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1931",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "apj-abdul-kalam",
+      "bhagat-singh"
+    ]
+  },
+  "year-1935": {
+    "id": "year-1935",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1935 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1935",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1935 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1935",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "reserve-bank-of-india",
+      "government-of-india-act-1935"
+    ]
+  },
+  "year-1946": {
+    "id": "year-1946",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1946 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1946",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1946 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1946",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "sonia-gandhi",
+      "constituent-assembly"
+    ]
+  },
+  "year-1955": {
+    "id": "year-1955",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1955 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1955",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1955 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1955",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nandan-nilekani",
+      "s-jaishankar"
+    ]
+  },
+  "year-1966": {
+    "id": "year-1966",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1966 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1966",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1966 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1966",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "lal-bahadur-shastri",
+      "homi-bhabha"
+    ]
+  },
+  "year-1969": {
+    "id": "year-1969",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1969 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1969",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1969 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1969",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "isro",
+      "isro-founded-1969"
+    ]
+  },
+  "year-1971": {
+    "id": "year-1971",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1971 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1971",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1971 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1971",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bangladesh-war-1971",
+      "vikram-sarabhai"
+    ]
+  },
+  "year-1974": {
+    "id": "year-1974",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1974 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1974",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1974 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1974",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "nuclear-deterrence",
+      "pokhran-i-1974"
+    ]
+  },
+  "year-1975": {
+    "id": "year-1975",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1975 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1975",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1975 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1975",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "emergency-1975",
+      "emergency-rule"
+    ]
+  },
+  "year-1985": {
+    "id": "year-1985",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1985 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1985",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1985 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1985",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "green-revolution",
+      "telecom-modernization-1980s"
+    ]
+  },
+  "year-2005": {
+    "id": "year-2005",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2005 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2005",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2005 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2005",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "rti-act-2005",
+      "nrega-2005"
+    ]
+  },
+  "year-1000": {
+    "id": "year-1000",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1000 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1000",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1000 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1000",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "lahore"
+    ]
+  },
+  "year-1577": {
+    "id": "year-1577",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1577 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1577",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1577 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1577",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "amritsar"
+    ]
+  },
+  "year-1591": {
+    "id": "year-1591",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1591 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1591",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1591 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1591",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "hyderabad"
+    ]
+  },
+  "year-1608": {
+    "id": "year-1608",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1608 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1608",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1608 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1608",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "dhaka"
+    ]
+  },
+  "year-1661": {
+    "id": "year-1661",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1661 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1661",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1661 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1661",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mumbai"
+    ]
+  },
+  "year-1690": {
+    "id": "year-1690",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1690 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1690",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1690 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1690",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "kolkata"
+    ]
+  },
+  "year-1757": {
+    "id": "year-1757",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1757 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1757",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1757 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1757",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bengal"
+    ]
+  },
+  "year-1775": {
+    "id": "year-1775",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1775 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1775",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1775 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1775",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bahadur-shah-zafar"
+    ]
+  },
+  "year-1803": {
+    "id": "year-1803",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1803 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1803",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1803 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1803",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "delhi"
+    ]
+  },
+  "year-1825": {
+    "id": "year-1825",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1825 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1825",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1825 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1825",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "dadabhai-naoroji"
+    ]
+  },
+  "year-1828": {
+    "id": "year-1828",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1828 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1828",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1828 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1828",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "rani-lakshmibai"
+    ]
+  },
+  "year-1846": {
+    "id": "year-1846",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1846 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1846",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1846 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1846",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "kashmir"
+    ]
+  },
+  "year-1849": {
+    "id": "year-1849",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1849 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1849",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1849 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1849",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "punjab"
+    ]
+  },
+  "year-1856": {
+    "id": "year-1856",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1856 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1856",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1856 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1856",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bal-gangadhar-tilak"
+    ]
+  },
+  "year-1862": {
+    "id": "year-1862",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1862 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1862",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1862 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1862",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bahadur-shah-zafar"
+    ]
+  },
+  "year-1866": {
+    "id": "year-1866",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1866 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1866",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1866 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1866",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "gopal-krishna-gokhale"
+    ]
+  },
+  "year-1869": {
+    "id": "year-1869",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1869 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1869",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1869 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1869",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "mahatma-gandhi"
+    ]
+  },
+  "year-1875": {
+    "id": "year-1875",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1875 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1875",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1875 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1875",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "sardar-patel"
+    ]
+  },
+  "year-1876": {
+    "id": "year-1876",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1876 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1876",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1876 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1876",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "muhammad-ali-jinnah"
+    ]
+  },
+  "year-1879": {
+    "id": "year-1879",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1879 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1879",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1879 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1879",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "sarojini-naidu"
+    ]
+  },
+  "year-1889": {
+    "id": "year-1889",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1889 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1889",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1889 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1889",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "jawaharlal-nehru"
+    ]
+  },
+  "year-1891": {
+    "id": "year-1891",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1891 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1891",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1891 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1891",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "br-ambedkar"
+    ]
+  },
+  "year-1897": {
+    "id": "year-1897",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1897 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1897",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1897 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1897",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "subhas-chandra-bose"
+    ]
+  },
+  "year-1904": {
+    "id": "year-1904",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1904 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1904",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1904 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1904",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "lal-bahadur-shastri"
+    ]
+  },
+  "year-1905": {
+    "id": "year-1905",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1905 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1905",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1905 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1905",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "partition-of-bengal-1905"
+    ]
+  },
+  "year-1907": {
+    "id": "year-1907",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1907 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1907",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1907 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1907",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "bhagat-singh"
+    ]
+  },
+  "year-1909": {
+    "id": "year-1909",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1909 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1909",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1909 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1909",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "homi-bhabha"
+    ]
+  },
+  "year-1915": {
+    "id": "year-1915",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1915 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1915",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1915 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1915",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "gopal-krishna-gokhale"
+    ]
+  },
+  "year-1916": {
+    "id": "year-1916",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1916 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1916",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1916 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1916",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "lucknow-pact-1916"
+    ]
+  },
+  "year-1922": {
+    "id": "year-1922",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1922 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1922",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1922 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1922",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "non-cooperation-1920"
+    ]
+  },
+  "year-1924": {
+    "id": "year-1924",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1924 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1924",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1924 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1924",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "atal-bihari-vajpayee"
+    ]
+  },
+  "year-1930": {
+    "id": "year-1930",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1930 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1930",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1930 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1930",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "salt-march-1930"
+    ]
+  },
+  "year-1932": {
+    "id": "year-1932",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1932 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1932",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1932 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1932",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "manmohan-singh"
+    ]
+  },
+  "year-1942": {
+    "id": "year-1942",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1942 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1942",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1942 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1942",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "quit-india-1942"
+    ]
+  },
+  "year-1944": {
+    "id": "year-1944",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1944 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1944",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1944 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1944",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "rajiv-gandhi"
+    ]
+  },
+  "year-1945": {
+    "id": "year-1945",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1945 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1945",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1945 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1945",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "subhas-chandra-bose"
+    ]
+  },
+  "year-1949": {
+    "id": "year-1949",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1949 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1949",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1949 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1949",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "sarojini-naidu"
+    ]
+  },
+  "year-1951": {
+    "id": "year-1951",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1951 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1951",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1951 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1951",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "first-general-election-1951"
+    ]
+  },
+  "year-1952": {
+    "id": "year-1952",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1952 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1952",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1952 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1952",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "first-general-election-1951"
+    ]
+  },
+  "year-1953": {
+    "id": "year-1953",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1953 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1953",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1953 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1953",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "chandigarh"
+    ]
+  },
+  "year-1961": {
+    "id": "year-1961",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1961 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1961",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1961 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1961",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "non-aligned-movement"
+    ]
+  },
+  "year-1962": {
+    "id": "year-1962",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1962 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1962",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1962 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1962",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "indo-china-war-1962"
+    ]
+  },
+  "year-1988": {
+    "id": "year-1988",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1988 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1988",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1988 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1988",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "janata-party"
+    ]
+  },
+  "year-1990": {
+    "id": "year-1990",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1990 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1990",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1990 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1990",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "telecom-modernization-1980s"
+    ]
+  },
+  "year-1992": {
+    "id": "year-1992",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1992 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1992",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1992 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1992",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "babri-demolition-1992"
+    ]
+  },
+  "year-1998": {
+    "id": "year-1998",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "1998 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1998",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "1998 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=1998",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "pokhran-ii-1998"
+    ]
+  },
+  "year-2001": {
+    "id": "year-2001",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2001 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2001",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2001 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2001",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "golden-quadrilateral-2001"
+    ]
+  },
+  "year-2012": {
+    "id": "year-2012",
+    "summary": "A chronological anchor year in the India 1857-2025 graph, used to orient causality without forcing the graph into a strict timeline view.",
+    "sources": [
+      {
+        "title": "2012 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2012",
+        "publisher": "Wikipedia",
+        "accessed_at": "2026-05-08"
+      },
+      {
+        "title": "2012 - Wikidata",
+        "url": "https://www.wikidata.org/wiki/Special:Search?search=2012",
+        "publisher": "Wikidata",
+        "accessed_at": "2026-05-08"
+      }
+    ],
+    "linkedIds": [
+      "india",
+      "verghese-kurien"
+    ]
+  }
+}

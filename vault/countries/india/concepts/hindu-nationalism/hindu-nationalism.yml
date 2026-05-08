@@ -1,0 +1,33 @@
+id: hindu-nationalism
+type: concept
+label: Hindu Nationalism
+summary: An ideological current that ties nationhood to Hindu civilizational
+  identity and has become increasingly central to contemporary politics.
+time:
+  start: 1925
+  display: 1925-present
+  ongoing: true
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1925
+    relation: preceded
+sources:
+  - title: Hindu Nationalism - Wikipedia
+    url: https://en.wikipedia.org/wiki/Hindu_Nationalism
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Hindu Nationalism - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Hindu%20Nationalism
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Hindutva
+tags:
+  - concept
+  - ideology
+updated_at: 2026-05-08
+confidence: 0.9

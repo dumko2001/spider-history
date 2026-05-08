@@ -1,0 +1,11 @@
+id: vault/countries/india/events/salt-march-1930
+label: salt march 1930
+summary: Manifest for salt march 1930, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events/salt-march-1930
+childIds:
+  - salt-march-1930
+typeCounts:
+  event: 1
+yearRange:
+  - 1930
+  - 1930

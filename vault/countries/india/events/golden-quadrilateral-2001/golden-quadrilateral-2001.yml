@@ -1,0 +1,35 @@
+id: golden-quadrilateral-2001
+type: event
+label: Golden Quadrilateral
+summary: A major highway project that symbolized infrastructure-led national
+  integration in the reform era.
+time:
+  start: 2001
+  display: "2001"
+parents:
+  - india
+  - liberalization-1991-2004
+links:
+  - to: atal-bihari-vajpayee
+    relation: centered_on
+  - to: liberalization
+    relation: implemented
+  - to: liberalization-1991-2004
+    relation: member_of
+  - to: year-2001
+    relation: preceded
+sources:
+  - title: Golden Quadrilateral - Wikipedia
+    url: https://en.wikipedia.org/wiki/Golden_Quadrilateral
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Golden Quadrilateral - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Golden%20Quadrilateral
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - infrastructure
+updated_at: 2026-05-08
+confidence: 0.85

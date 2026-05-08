@@ -1,0 +1,34 @@
+id: upi-launch-2016
+type: event
+label: UPI Launch
+summary: UPI turned interoperable instant payments into a mass digital public utility.
+time:
+  start: 2016
+  display: "2016"
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: upi-network
+    relation: caused
+  - to: digital-public-infrastructure
+    relation: implemented
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2016
+    relation: preceded
+sources:
+  - title: UPI Launch - Wikipedia
+    url: https://en.wikipedia.org/wiki/UPI_Launch
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: UPI Launch - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=UPI%20Launch
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - digital
+updated_at: 2026-05-08
+confidence: 0.89

@@ -1,0 +1,11 @@
+id: vault/countries/india/places/kashmir
+label: kashmir
+summary: Manifest for kashmir, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/kashmir
+childIds:
+  - kashmir
+typeCounts:
+  place: 1
+yearRange:
+  - 1846
+  - 1846

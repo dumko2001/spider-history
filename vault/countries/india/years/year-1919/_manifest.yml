@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1919
+label: year 1919
+summary: Manifest for year 1919, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1919
+childIds:
+  - year-1919
+typeCounts:
+  year: 1
+yearRange:
+  - 1919
+  - 1919

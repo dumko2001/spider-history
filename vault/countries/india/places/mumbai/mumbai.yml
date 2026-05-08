@@ -1,0 +1,38 @@
+id: mumbai
+type: place
+label: Mumbai
+summary: A commercial and cultural hub where finance, labor, film, and urban
+  politics have repeatedly shaped national life.
+time:
+  start: 1661
+  display: 1661-present
+  ongoing: true
+geo:
+  country: india
+  city: Mumbai
+  coordinates:
+    - 19.076
+    - 72.8777
+parents:
+  - india
+links:
+  - to: mumbai
+    relation: occurred_in
+  - to: year-1661
+    relation: preceded
+sources:
+  - title: Mumbai - Wikipedia
+    url: https://en.wikipedia.org/wiki/Mumbai
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Mumbai - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Mumbai
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Bombay
+tags:
+  - finance
+  - city
+updated_at: 2026-05-08
+confidence: 0.98

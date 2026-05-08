@@ -1,0 +1,11 @@
+id: vault/countries/india/places/mumbai
+label: mumbai
+summary: Manifest for mumbai, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/mumbai
+childIds:
+  - mumbai
+typeCounts:
+  place: 1
+yearRange:
+  - 1661
+  - 1661

@@ -1,0 +1,21 @@
+id: vault/countries/india/places
+label: places
+summary: Manifest for places, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places
+childIds:
+  - amritsar
+  - bengal
+  - chandigarh
+  - delhi
+  - dhaka
+  - hyderabad
+  - kashmir
+  - kolkata
+  - lahore
+  - mumbai
+  - punjab
+typeCounts:
+  place: 11
+yearRange:
+  - 1000
+  - 1953

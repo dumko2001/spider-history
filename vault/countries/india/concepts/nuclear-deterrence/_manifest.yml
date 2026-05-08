@@ -1,0 +1,12 @@
+id: vault/countries/india/concepts/nuclear-deterrence
+label: nuclear deterrence
+summary: Manifest for nuclear deterrence, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/concepts/nuclear-deterrence
+childIds:
+  - nuclear-deterrence
+typeCounts:
+  concept: 1
+yearRange:
+  - 1974
+  - 1974

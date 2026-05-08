@@ -1,0 +1,12 @@
+id: vault/countries/india/events/princely-state-integration-1948
+label: princely state integration 1948
+summary: Manifest for princely state integration 1948, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/events/princely-state-integration-1948
+childIds:
+  - princely-state-integration-1948
+typeCounts:
+  event: 1
+yearRange:
+  - 1948
+  - 1948

@@ -1,0 +1,32 @@
+id: republican-foundation-1947-1964
+type: era
+label: Republican Foundation
+summary: The early republic laid down its constitutional structure, electoral
+  norms, planning institutions, and a broad developmental state.
+time:
+  start: 1947
+  end: 1964
+  display: 1947-1964
+parents:
+  - india
+links:
+  - to: year-1947
+    relation: preceded
+  - to: year-1964
+    relation: preceded
+sources:
+  - title: Republican Foundation - Wikipedia
+    url: https://en.wikipedia.org/wiki/Republican_Foundation
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Republican Foundation - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Republican%20Foundation
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Nehruvian foundation
+tags:
+  - era
+  - state formation
+updated_at: 2026-05-08
+confidence: 0.96

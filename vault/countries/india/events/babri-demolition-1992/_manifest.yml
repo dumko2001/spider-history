@@ -1,0 +1,12 @@
+id: vault/countries/india/events/babri-demolition-1992
+label: babri demolition 1992
+summary: Manifest for babri demolition 1992, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/babri-demolition-1992
+childIds:
+  - babri-demolition-1992
+typeCounts:
+  event: 1
+yearRange:
+  - 1992
+  - 1992

@@ -1,0 +1,42 @@
+id: british-raj
+type: org
+label: British Raj
+summary: The formal British imperial administration in India after 1858, shaping
+  political institutions, extraction, infrastructure, and anti-colonial
+  opposition.
+time:
+  start: 1858
+  end: 1947
+  display: 1858-1947
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: transfer-to-crown-1858
+    relation: organized
+  - to: indian-national-congress
+    relation: responded_to
+  - to: anti-colonialism
+    relation: contested
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1858
+    relation: preceded
+  - to: year-1947
+    relation: preceded
+sources:
+  - title: British Raj - Wikipedia
+    url: https://en.wikipedia.org/wiki/British_Raj
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: British Raj - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=British%20Raj
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Raj
+tags:
+  - empire
+  - state
+updated_at: 2026-05-08
+confidence: 0.98

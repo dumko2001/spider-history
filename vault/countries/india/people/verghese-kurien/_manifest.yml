@@ -1,0 +1,11 @@
+id: vault/countries/india/people/verghese-kurien
+label: verghese kurien
+summary: Manifest for verghese kurien, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/verghese-kurien
+childIds:
+  - verghese-kurien
+typeCounts:
+  person: 1
+yearRange:
+  - 1921
+  - 2012

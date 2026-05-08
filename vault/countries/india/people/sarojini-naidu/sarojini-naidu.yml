@@ -1,0 +1,38 @@
+id: sarojini-naidu
+type: person
+label: Sarojini Naidu
+summary: A prominent nationalist leader and public voice who linked poetry,
+  protest, and political organization.
+time:
+  start: 1879
+  end: 1949
+  display: 1879-1949
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: salt-march-1930
+    relation: organized
+  - to: indian-national-congress
+    relation: member_of
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1879
+    relation: preceded
+  - to: year-1949
+    relation: preceded
+sources:
+  - title: Sarojini Naidu - Wikipedia
+    url: https://en.wikipedia.org/wiki/Sarojini_Naidu
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Sarojini Naidu - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Sarojini%20Naidu
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - freedom struggle
+updated_at: 2026-05-08
+confidence: 0.84

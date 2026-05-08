@@ -1,0 +1,32 @@
+id: swaraj
+type: concept
+label: Swaraj
+summary: A flexible concept of self-rule that connected constitutional
+  aspiration, ethical self-discipline, and mass political action.
+time:
+  start: 1906
+  display: 1906-1947
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1906
+    relation: preceded
+sources:
+  - title: Swaraj - Wikipedia
+    url: https://en.wikipedia.org/wiki/Swaraj
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Swaraj - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Swaraj
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - self-rule
+tags:
+  - concept
+  - freedom
+updated_at: 2026-05-08
+confidence: 0.96

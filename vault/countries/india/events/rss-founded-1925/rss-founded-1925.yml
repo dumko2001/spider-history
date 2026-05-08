@@ -1,0 +1,35 @@
+id: rss-founded-1925
+type: event
+label: RSS Founded
+summary: The founding of the RSS began the organizational consolidation of a
+  long-term Hindu nationalist current.
+time:
+  start: 1925
+  display: "1925"
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: rss
+    relation: caused
+  - to: hindu-nationalism
+    relation: accelerated
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1925
+    relation: preceded
+sources:
+  - title: RSS Founded - Wikipedia
+    url: https://en.wikipedia.org/wiki/RSS_Founded
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: RSS Founded - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=RSS%20Founded
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - organization
+updated_at: 2026-05-08
+confidence: 0.91

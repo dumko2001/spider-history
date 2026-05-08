@@ -1,0 +1,36 @@
+id: vikram-sarabhai
+type: person
+label: Vikram Sarabhai
+summary: The founding imagination behind India's space program and one of its
+  clearest development-through-science thinkers.
+time:
+  start: 1919
+  end: 1971
+  display: 1919-1971
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: isro
+    relation: organized
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1919
+    relation: preceded
+  - to: year-1971
+    relation: preceded
+sources:
+  - title: Vikram Sarabhai - Wikipedia
+    url: https://en.wikipedia.org/wiki/Vikram_Sarabhai
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Vikram Sarabhai - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Vikram%20Sarabhai
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - science
+updated_at: 2026-05-08
+confidence: 0.89

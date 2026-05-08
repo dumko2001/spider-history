@@ -1,0 +1,32 @@
+id: linguistic-states
+type: concept
+label: Linguistic States
+summary: The principle that state boundaries should align with dominant
+  languages, reshaping federalism and identity politics.
+time:
+  start: 1956
+  display: 1956-present
+  ongoing: true
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1956
+    relation: preceded
+sources:
+  - title: Linguistic States - Wikipedia
+    url: https://en.wikipedia.org/wiki/Linguistic_States
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Linguistic States - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Linguistic%20States
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - concept
+  - federalism
+updated_at: 2026-05-08
+confidence: 0.95

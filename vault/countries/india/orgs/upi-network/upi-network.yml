@@ -1,0 +1,39 @@
+id: upi-network
+type: org
+label: UPI Network
+summary: A payments layer that made fast interoperable digital transactions a
+  mass experience and a centerpiece of India's platform-state story.
+time:
+  start: 2016
+  display: 2016-present
+  ongoing: true
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: upi-launch-2016
+    relation: organized
+  - to: digital-public-infrastructure
+    relation: implemented
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2016
+    relation: preceded
+sources:
+  - title: UPI Network - Wikipedia
+    url: https://en.wikipedia.org/wiki/UPI_Network
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: UPI Network - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=UPI%20Network
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - UPI
+tags:
+  - payments
+  - digital
+updated_at: 2026-05-08
+confidence: 0.92

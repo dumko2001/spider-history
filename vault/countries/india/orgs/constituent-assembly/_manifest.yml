@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/constituent-assembly
+label: constituent assembly
+summary: Manifest for constituent assembly, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/orgs/constituent-assembly
+childIds:
+  - constituent-assembly
+typeCounts:
+  org: 1
+yearRange:
+  - 1946
+  - 1950

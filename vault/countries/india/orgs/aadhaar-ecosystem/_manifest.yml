@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/aadhaar-ecosystem
+label: aadhaar ecosystem
+summary: Manifest for aadhaar ecosystem, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/orgs/aadhaar-ecosystem
+childIds:
+  - aadhaar-ecosystem
+typeCounts:
+  org: 1
+yearRange:
+  - 2009
+  - 2009

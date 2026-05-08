@@ -1,0 +1,11 @@
+id: vault/countries/india/people/rajiv-gandhi
+label: rajiv gandhi
+summary: Manifest for rajiv gandhi, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/rajiv-gandhi
+childIds:
+  - rajiv-gandhi
+typeCounts:
+  person: 1
+yearRange:
+  - 1944
+  - 1991

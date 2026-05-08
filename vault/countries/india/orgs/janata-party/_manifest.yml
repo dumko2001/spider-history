@@ -1,0 +1,11 @@
+id: vault/countries/india/orgs/janata-party
+label: janata party
+summary: Manifest for janata party, summarizing local nodes before deeper file reads.
+path: vault/countries/india/orgs/janata-party
+childIds:
+  - janata-party
+typeCounts:
+  org: 1
+yearRange:
+  - 1977
+  - 1988

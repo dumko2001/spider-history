@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1885
+label: year 1885
+summary: Manifest for year 1885, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1885
+childIds:
+  - year-1885
+typeCounts:
+  year: 1
+yearRange:
+  - 1885
+  - 1885

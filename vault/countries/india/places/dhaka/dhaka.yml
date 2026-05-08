@@ -1,0 +1,34 @@
+id: dhaka
+type: place
+label: Dhaka
+summary: A key site in the history of Bengal, Pakistan, and Bangladesh, linking
+  constitutional disputes to regional realignment.
+time:
+  start: 1608
+  display: 1608-present
+  ongoing: true
+geo:
+  region: Bengal
+parents:
+  - india
+links:
+  - to: bengal
+    relation: occurred_in
+  - to: year-1608
+    relation: preceded
+sources:
+  - title: Dhaka - Wikipedia
+    url: https://en.wikipedia.org/wiki/Dhaka
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Dhaka - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Dhaka
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Dacca
+tags:
+  - bengal
+  - city
+updated_at: 2026-05-08
+confidence: 0.91

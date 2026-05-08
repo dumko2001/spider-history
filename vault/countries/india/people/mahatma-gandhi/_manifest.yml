@@ -1,0 +1,11 @@
+id: vault/countries/india/people/mahatma-gandhi
+label: mahatma gandhi
+summary: Manifest for mahatma gandhi, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/mahatma-gandhi
+childIds:
+  - mahatma-gandhi
+typeCounts:
+  person: 1
+yearRange:
+  - 1869
+  - 1948

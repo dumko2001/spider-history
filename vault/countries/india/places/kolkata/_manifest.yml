@@ -1,0 +1,11 @@
+id: vault/countries/india/places/kolkata
+label: kolkata
+summary: Manifest for kolkata, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/kolkata
+childIds:
+  - kolkata
+typeCounts:
+  place: 1
+yearRange:
+  - 1690
+  - 1690

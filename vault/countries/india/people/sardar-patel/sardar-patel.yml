@@ -1,0 +1,39 @@
+id: sardar-patel
+type: person
+label: Sardar Patel
+summary: A principal state-builder associated with integration, administrative
+  consolidation, and the coercive edge of union-making.
+time:
+  start: 1875
+  end: 1950
+  display: 1875-1950
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: princely-state-integration-1948
+    relation: organized
+  - to: independence-1947
+    relation: centered_on
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1875
+    relation: preceded
+  - to: year-1950
+    relation: preceded
+sources:
+  - title: Sardar Patel - Wikipedia
+    url: https://en.wikipedia.org/wiki/Sardar_Patel
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Sardar Patel - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Sardar%20Patel
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Vallabhbhai Patel
+tags:
+  - person
+  - integration
+updated_at: 2026-05-08
+confidence: 0.95

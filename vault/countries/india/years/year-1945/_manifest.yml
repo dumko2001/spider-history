@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1945
+label: year 1945
+summary: Manifest for year 1945, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1945
+childIds:
+  - year-1945
+typeCounts:
+  year: 1
+yearRange:
+  - 1945
+  - 1945

@@ -1,0 +1,38 @@
+id: kolkata
+type: place
+label: Kolkata
+summary: A former colonial capital and major intellectual center closely tied to
+  nationalist debate, partition, and labor politics.
+time:
+  start: 1690
+  display: 1690-present
+  ongoing: true
+geo:
+  country: india
+  city: Kolkata
+  coordinates:
+    - 22.5726
+    - 88.3639
+parents:
+  - india
+links:
+  - to: kolkata
+    relation: occurred_in
+  - to: year-1690
+    relation: preceded
+sources:
+  - title: Kolkata - Wikipedia
+    url: https://en.wikipedia.org/wiki/Kolkata
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Kolkata - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Kolkata
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Calcutta
+tags:
+  - city
+  - colonial
+updated_at: 2026-05-08
+confidence: 0.98

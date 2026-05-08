@@ -1,0 +1,38 @@
+id: article-370-abrogation-2019
+type: event
+label: Article 370 Abrogation
+summary: The revocation of Jammu and Kashmir's special status marked a major
+  constitutional and territorial shift.
+time:
+  start: 2019
+  display: "2019"
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: kashmir
+    relation: occurred_in
+  - to: narendra-modi
+    relation: centered_on
+  - to: federalism
+    relation: contested
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2019
+    relation: preceded
+sources:
+  - title: Article 370 Abrogation - Wikipedia
+    url: https://en.wikipedia.org/wiki/Article_370_Abrogation
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Article 370 Abrogation - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Article%20370%20Abrogation
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - recent
+  - security
+updated_at: 2026-05-08
+confidence: 0.94

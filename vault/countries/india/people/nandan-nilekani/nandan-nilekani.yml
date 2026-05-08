@@ -1,0 +1,36 @@
+id: nandan-nilekani
+type: person
+label: Nandan Nilekani
+summary: A technocrat-entrepreneur who became central to the identity and
+  digital-platform layer of the Indian state.
+time:
+  start: 1955
+  display: 1955-present
+  ongoing: true
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: aadhaar-launch-2009
+    relation: organized
+  - to: digital-public-infrastructure
+    relation: shaped
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1955
+    relation: preceded
+sources:
+  - title: Nandan Nilekani - Wikipedia
+    url: https://en.wikipedia.org/wiki/Nandan_Nilekani
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Nandan Nilekani - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Nandan%20Nilekani
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - digital
+updated_at: 2026-05-08
+confidence: 0.83

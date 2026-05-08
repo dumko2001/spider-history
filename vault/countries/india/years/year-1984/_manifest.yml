@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1984
+label: year 1984
+summary: Manifest for year 1984, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1984
+childIds:
+  - year-1984
+typeCounts:
+  year: 1
+yearRange:
+  - 1984
+  - 1984

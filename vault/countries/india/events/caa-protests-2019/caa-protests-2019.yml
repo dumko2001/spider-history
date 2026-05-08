@@ -1,0 +1,41 @@
+id: caa-protests-2019
+type: event
+label: CAA Protests
+summary: Nationwide protests against the citizenship law turned streets,
+  campuses, and constitutional language into a live political arena.
+time:
+  start: 2019
+  end: 2020
+  display: 2019-2020
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: secularism
+    relation: contested
+  - to: constitution-1950
+    relation: references
+  - to: delhi
+    relation: occurred_in
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2019
+    relation: preceded
+  - to: year-2020
+    relation: preceded
+sources:
+  - title: CAA Protests - Wikipedia
+    url: https://en.wikipedia.org/wiki/CAA_Protests
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: CAA Protests - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=CAA%20Protests
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - recent
+  - protest
+updated_at: 2026-05-08
+confidence: 0.87

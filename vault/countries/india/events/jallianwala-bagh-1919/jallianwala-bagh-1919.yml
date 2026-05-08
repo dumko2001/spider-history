@@ -1,0 +1,41 @@
+id: jallianwala-bagh-1919
+type: event
+label: Jallianwala Bagh Massacre
+summary: A massacre in Amritsar that decisively hardened anti-colonial sentiment
+  and delegitimized imperial claims of reform.
+time:
+  start: 1919
+  display: "1919"
+geo:
+  city: Amritsar
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: amritsar
+    relation: occurred_in
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: non-cooperation-1920
+    relation: triggered
+  - to: amritsar
+    relation: occurred_in
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1919
+    relation: preceded
+sources:
+  - title: Jallianwala Bagh Massacre - Wikipedia
+    url: https://en.wikipedia.org/wiki/Jallianwala_Bagh_Massacre
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Jallianwala Bagh Massacre - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Jallianwala%20Bagh%20Massacre
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - violence
+updated_at: 2026-05-08
+confidence: 0.98

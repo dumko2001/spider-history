@@ -1,0 +1,12 @@
+id: vault/countries/india/people/atal-bihari-vajpayee
+label: atal bihari vajpayee
+summary: Manifest for atal bihari vajpayee, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/people/atal-bihari-vajpayee
+childIds:
+  - atal-bihari-vajpayee
+typeCounts:
+  person: 1
+yearRange:
+  - 1924
+  - 2018

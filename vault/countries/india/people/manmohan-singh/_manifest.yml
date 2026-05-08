@@ -1,0 +1,11 @@
+id: vault/countries/india/people/manmohan-singh
+label: manmohan singh
+summary: Manifest for manmohan singh, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/manmohan-singh
+childIds:
+  - manmohan-singh
+typeCounts:
+  person: 1
+yearRange:
+  - 1932
+  - 1932

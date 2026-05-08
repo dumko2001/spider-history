@@ -1,0 +1,42 @@
+id: narendra-modi
+type: person
+label: Narendra Modi
+summary: The dominant figure of contemporary Indian politics, linking
+  centralized leadership, welfare delivery, nationalism, and digital-state
+  projection.
+time:
+  start: 1950
+  display: 1950-present
+  ongoing: true
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: general-election-2014
+    relation: centered_on
+  - to: demonetization-2016
+    relation: organized
+  - to: article-370-abrogation-2019
+    relation: organized
+  - to: g20-delhi-2023
+    relation: organized
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1950
+    relation: preceded
+sources:
+  - title: Narendra Modi - Wikipedia
+    url: https://en.wikipedia.org/wiki/Narendra_Modi
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Narendra Modi - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Narendra%20Modi
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Modi
+tags:
+  - person
+  - recent
+updated_at: 2026-05-08
+confidence: 0.9

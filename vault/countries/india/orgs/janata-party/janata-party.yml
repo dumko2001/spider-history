@@ -1,0 +1,40 @@
+id: janata-party
+type: org
+label: Janata Party
+summary: A coalition vehicle that transformed anti-Emergency sentiment into the
+  first major defeat of the Congress system.
+time:
+  start: 1977
+  end: 1988
+  display: 1977-1988
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: emergency-1975
+    relation: responded_to
+  - to: janata-victory-1977
+    relation: caused
+  - to: coalition-politics
+    relation: shaped
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1977
+    relation: preceded
+  - to: year-1988
+    relation: preceded
+sources:
+  - title: Janata Party - Wikipedia
+    url: https://en.wikipedia.org/wiki/Janata_Party
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Janata Party - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Janata%20Party
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - coalition
+  - party
+updated_at: 2026-05-08
+confidence: 0.92

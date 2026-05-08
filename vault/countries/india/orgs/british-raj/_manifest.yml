@@ -1,0 +1,11 @@
+id: vault/countries/india/orgs/british-raj
+label: british raj
+summary: Manifest for british raj, summarizing local nodes before deeper file reads.
+path: vault/countries/india/orgs/british-raj
+childIds:
+  - british-raj
+typeCounts:
+  org: 1
+yearRange:
+  - 1858
+  - 1947

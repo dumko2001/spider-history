@@ -1,0 +1,37 @@
+id: lucknow-pact-1916
+type: event
+label: Lucknow Pact
+summary: An agreement between Congress and the Muslim League that briefly
+  aligned constitutional strategies across communal lines.
+time:
+  start: 1916
+  display: "1916"
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: indian-national-congress
+    relation: organized
+  - to: all-india-muslim-league
+    relation: organized
+  - to: muhammad-ali-jinnah
+    relation: centered_on
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1916
+    relation: preceded
+sources:
+  - title: Lucknow Pact - Wikipedia
+    url: https://en.wikipedia.org/wiki/Lucknow_Pact
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Lucknow Pact - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Lucknow%20Pact
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - constitutional
+updated_at: 2026-05-08
+confidence: 0.9

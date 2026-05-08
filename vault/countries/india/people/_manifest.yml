@@ -1,0 +1,37 @@
+id: vault/countries/india/people
+label: people
+summary: Manifest for people, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people
+childIds:
+  - apj-abdul-kalam
+  - atal-bihari-vajpayee
+  - bahadur-shah-zafar
+  - bal-gangadhar-tilak
+  - bhagat-singh
+  - br-ambedkar
+  - dadabhai-naoroji
+  - gopal-krishna-gokhale
+  - homi-bhabha
+  - indira-gandhi
+  - jawaharlal-nehru
+  - lal-bahadur-shastri
+  - mahatma-gandhi
+  - manmohan-singh
+  - muhammad-ali-jinnah
+  - nandan-nilekani
+  - narendra-modi
+  - pv-narasimha-rao
+  - rajiv-gandhi
+  - rani-lakshmibai
+  - s-jaishankar
+  - sardar-patel
+  - sarojini-naidu
+  - sonia-gandhi
+  - subhas-chandra-bose
+  - verghese-kurien
+  - vikram-sarabhai
+typeCounts:
+  person: 27
+yearRange:
+  - 1775
+  - 2018

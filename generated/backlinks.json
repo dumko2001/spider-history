@@ -1,0 +1,4866 @@
+{
+  "colonial-crisis-1857-1885": [
+    {
+      "from": "anti-colonialism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "congress-founded-1885",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "revolt-1857",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "transfer-to-crown-1858",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "british-raj",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "indian-national-congress",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "gopal-krishna-gokhale",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "mahatma-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "muhammad-ali-jinnah",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "sardar-patel",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "sarojini-naidu",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "year-1857": [
+    {
+      "from": "anti-colonialism",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "colonial-crisis-1857-1885",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "revolt-1857",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "india": [
+    {
+      "from": "anti-colonialism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "coalition-politics",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "digital-public-infrastructure",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "emergency-rule",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "federalism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "green-revolution",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "hindu-nationalism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "liberalization",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "linguistic-states",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nonalignment",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nuclear-deterrence",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "partition-memory",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "planned-economy",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "secularism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "swaraj",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "colonial-crisis-1857-1885",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "liberalization-1991-2004",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "majoritarian-digital-india-2014-2025",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "mass-mobilization-1919-1947",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nationalist-formation-1885-1919",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "platform-state-2004-2014",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "republican-foundation-1947-1964",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "state-strain-1964-1991",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "aadhaar-act-2016",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "aadhaar-launch-2009",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "article-370-abrogation-2019",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "babri-demolition-1992",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bangladesh-war-1971",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bhopal-disaster-1984",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bjp-founded-1980",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "caa-protests-2019",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "chandrayaan-3-2023",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "congress-founded-1885",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "constitution-1950",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "covid-india-2020",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "demonetization-2016",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "economic-liberalization-1991",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "emergency-1975",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "farm-protests-2020",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "first-general-election-1951",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "g20-delhi-2023",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "general-election-2014",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "general-election-2024",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "golden-quadrilateral-2001",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "government-of-india-act-1935",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "green-revolution-rollout-1965",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "gst-rollout-2017",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "independence-1947",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "india-2025-state",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "indo-china-war-1962",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "indo-pak-war-1965",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "isro-founded-1969",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "jallianwala-bagh-1919",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "janata-victory-1977",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "lucknow-pact-1916",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "non-cooperation-1920",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nrega-2005",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "operation-blue-star-1984",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "partition-1947",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "partition-of-bengal-1905",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "pokhran-i-1974",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "pokhran-ii-1998",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "princely-state-integration-1948",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "quit-india-1942",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "revolt-1857",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rss-founded-1925",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rti-act-2005",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "salt-march-1930",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "states-reorganisation-1956",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "telecom-modernization-1980s",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "transfer-to-crown-1858",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "upa-victory-2004",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "upi-launch-2016",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "aadhaar-ecosystem",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "all-india-muslim-league",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bharatiya-janata-party",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "brics",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "british-raj",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "constituent-assembly",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "election-commission-of-india",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "gst-council",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "indian-national-congress",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "isro",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "janata-party",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "niti-aayog",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "non-aligned-movement",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "planning-commission",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "reserve-bank-of-india",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rss",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "upi-network",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "apj-abdul-kalam",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "atal-bihari-vajpayee",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bahadur-shah-zafar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bal-gangadhar-tilak",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bhagat-singh",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "br-ambedkar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "dadabhai-naoroji",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "gopal-krishna-gokhale",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "homi-bhabha",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "indira-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "lal-bahadur-shastri",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "mahatma-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "manmohan-singh",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "muhammad-ali-jinnah",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nandan-nilekani",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "narendra-modi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "pv-narasimha-rao",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rajiv-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rani-lakshmibai",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "s-jaishankar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "sardar-patel",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "sarojini-naidu",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "sonia-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "subhas-chandra-bose",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "verghese-kurien",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "vikram-sarabhai",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "amritsar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bengal",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "chandigarh",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "delhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "dhaka",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "hyderabad",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "kashmir",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "kolkata",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "lahore",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "mumbai",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "punjab",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1000",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1577",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1591",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1608",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1661",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1690",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1757",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1775",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1803",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1825",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1828",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1846",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1849",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1856",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1857",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1858",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1862",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1866",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1869",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1875",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1876",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1879",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1885",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1889",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1891",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1897",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1904",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1905",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1906",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1907",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1909",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1915",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1916",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1917",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1919",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1920",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1921",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1922",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1924",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1925",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1930",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1931",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1932",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1935",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1942",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1944",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1945",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1946",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1947",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1948",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1949",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1950",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1951",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1952",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1953",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1955",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1956",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1961",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1962",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1964",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1965",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1966",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1969",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1971",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1974",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1975",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1977",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1980",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1984",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1985",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1988",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1990",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1991",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1992",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-1998",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2001",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2004",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2005",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2009",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2012",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2014",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2015",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2016",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2017",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2018",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2019",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2020",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2021",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2022",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2023",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2024",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "year-2025",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "state-strain-1964-1991": [
+    {
+      "from": "coalition-politics",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "emergency-rule",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "green-revolution",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "liberalization",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nuclear-deterrence",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bangladesh-war-1971",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bhopal-disaster-1984",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bjp-founded-1980",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "economic-liberalization-1991",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "emergency-1975",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "green-revolution-rollout-1965",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "indo-pak-war-1965",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "isro-founded-1969",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "janata-victory-1977",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "operation-blue-star-1984",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "pokhran-i-1974",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "telecom-modernization-1980s",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bharatiya-janata-party",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "isro",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "janata-party",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "year-1977": [
+    {
+      "from": "coalition-politics",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "emergency-1975",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "janata-victory-1977",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "janata-party",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "platform-state-2004-2014": [
+    {
+      "from": "digital-public-infrastructure",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "aadhaar-launch-2009",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "general-election-2014",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nrega-2005",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rti-act-2005",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "upa-victory-2004",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "aadhaar-ecosystem",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "brics",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "year-2009": [
+    {
+      "from": "digital-public-infrastructure",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "aadhaar-launch-2009",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "aadhaar-ecosystem",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "brics",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1975": [
+    {
+      "from": "emergency-rule",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "emergency-1975",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "republican-foundation-1947-1964": [
+    {
+      "from": "federalism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "linguistic-states",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "planned-economy",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "constitution-1950",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "first-general-election-1951",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "independence-1947",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "indo-china-war-1962",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "princely-state-integration-1948",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "states-reorganisation-1956",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "election-commission-of-india",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "non-aligned-movement",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "planning-commission",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nandan-nilekani",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "narendra-modi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "s-jaishankar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "chandigarh",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "year-1950": [
+    {
+      "from": "federalism",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "planned-economy",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "constitution-1950",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "constituent-assembly",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "election-commission-of-india",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "planning-commission",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "narendra-modi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "sardar-patel",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1965": [
+    {
+      "from": "green-revolution",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "green-revolution-rollout-1965",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "indo-pak-war-1965",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1985": [
+    {
+      "from": "green-revolution",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "telecom-modernization-1980s",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "mass-mobilization-1919-1947": [
+    {
+      "from": "hindu-nationalism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "nonalignment",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "partition-memory",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "secularism",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "government-of-india-act-1935",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "independence-1947",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "jallianwala-bagh-1919",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "non-cooperation-1920",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "partition-1947",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "quit-india-1942",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rss-founded-1925",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "salt-march-1930",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "constituent-assembly",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "reserve-bank-of-india",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rss",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "apj-abdul-kalam",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "atal-bihari-vajpayee",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "manmohan-singh",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "pv-narasimha-rao",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "rajiv-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "sonia-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "verghese-kurien",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "year-1925": [
+    {
+      "from": "hindu-nationalism",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rss-founded-1925",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rss",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1991": [
+    {
+      "from": "liberalization",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "planned-economy",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "liberalization-1991-2004",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "state-strain-1964-1991",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "economic-liberalization-1991",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rajiv-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1956": [
+    {
+      "from": "linguistic-states",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "states-reorganisation-1956",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "br-ambedkar",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1947": [
+    {
+      "from": "nonalignment",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "partition-memory",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "secularism",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "mass-mobilization-1919-1947",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "republican-foundation-1947-1964",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "independence-1947",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "partition-1947",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "all-india-muslim-league",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "british-raj",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1974": [
+    {
+      "from": "nuclear-deterrence",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "pokhran-i-1974",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "nationalist-formation-1885-1919": [
+    {
+      "from": "swaraj",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "congress-founded-1885",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "jallianwala-bagh-1919",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "lucknow-pact-1916",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "partition-of-bengal-1905",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "all-india-muslim-league",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "bhagat-singh",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "br-ambedkar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "homi-bhabha",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "indira-gandhi",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "lal-bahadur-shastri",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "subhas-chandra-bose",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "vikram-sarabhai",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "year-1906": [
+    {
+      "from": "swaraj",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "all-india-muslim-league",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1885": [
+    {
+      "from": "colonial-crisis-1857-1885",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "nationalist-formation-1885-1919",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "congress-founded-1885",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "indian-national-congress",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-2004": [
+    {
+      "from": "liberalization-1991-2004",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "platform-state-2004-2014",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "upa-victory-2004",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "pv-narasimha-rao",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-2014": [
+    {
+      "from": "majoritarian-digital-india-2014-2025",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "platform-state-2004-2014",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "general-election-2014",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "planning-commission",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-2025": [
+    {
+      "from": "majoritarian-digital-india-2014-2025",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "india-2025-state",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1919": [
+    {
+      "from": "mass-mobilization-1919-1947",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "nationalist-formation-1885-1919",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "jallianwala-bagh-1919",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "vikram-sarabhai",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1964": [
+    {
+      "from": "republican-foundation-1947-1964",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "state-strain-1964-1991",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "aadhaar-ecosystem": [
+    {
+      "from": "aadhaar-act-2016",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "aadhaar-launch-2009",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "digital-public-infrastructure": [
+    {
+      "from": "aadhaar-act-2016",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "aadhaar-launch-2009",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "covid-india-2020",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "demonetization-2016",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "general-election-2014",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "india-2025-state",
+      "relation": "references",
+      "tone": "reference",
+      "weight": 1
+    },
+    {
+      "from": "telecom-modernization-1980s",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "upi-launch-2016",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "aadhaar-ecosystem",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "isro",
+      "relation": "influenced",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "niti-aayog",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "upi-network",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "nandan-nilekani",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "majoritarian-digital-india-2014-2025": [
+    {
+      "from": "aadhaar-act-2016",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "article-370-abrogation-2019",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "caa-protests-2019",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "chandrayaan-3-2023",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "covid-india-2020",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "demonetization-2016",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "farm-protests-2020",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "g20-delhi-2023",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "general-election-2014",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "general-election-2024",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "gst-rollout-2017",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "india-2025-state",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "upi-launch-2016",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "brics",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "gst-council",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "niti-aayog",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "upi-network",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "s-jaishankar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-2016": [
+    {
+      "from": "aadhaar-act-2016",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "demonetization-2016",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "upi-launch-2016",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "gst-council",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "upi-network",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "nandan-nilekani": [
+    {
+      "from": "aadhaar-launch-2009",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "aadhaar-ecosystem",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "kashmir": [
+    {
+      "from": "article-370-abrogation-2019",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "kashmir",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "narendra-modi": [
+    {
+      "from": "article-370-abrogation-2019",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "demonetization-2016",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "g20-delhi-2023",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "general-election-2014",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "general-election-2024",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "bharatiya-janata-party",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "rss",
+      "relation": "influenced",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "federalism": [
+    {
+      "from": "article-370-abrogation-2019",
+      "relation": "contested",
+      "tone": "tension",
+      "weight": 1
+    },
+    {
+      "from": "constitution-1950",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "government-of-india-act-1935",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "gst-rollout-2017",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "princely-state-integration-1948",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "states-reorganisation-1956",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "constituent-assembly",
+      "relation": "constitutionalized",
+      "tone": "reference",
+      "weight": 1
+    },
+    {
+      "from": "gst-council",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "br-ambedkar",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "year-2019": [
+    {
+      "from": "article-370-abrogation-2019",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "caa-protests-2019",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "hindu-nationalism": [
+    {
+      "from": "babri-demolition-1992",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "bjp-founded-1980",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rss-founded-1925",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rss",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "bharatiya-janata-party": [
+    {
+      "from": "babri-demolition-1992",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "bjp-founded-1980",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rss",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "atal-bihari-vajpayee",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "liberalization-1991-2004": [
+    {
+      "from": "babri-demolition-1992",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "economic-liberalization-1991",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "golden-quadrilateral-2001",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "pokhran-ii-1998",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    },
+    {
+      "from": "upa-victory-2004",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 0.7
+    }
+  ],
+  "year-1992": [
+    {
+      "from": "babri-demolition-1992",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "indira-gandhi": [
+    {
+      "from": "bangladesh-war-1971",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "emergency-1975",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "green-revolution-rollout-1965",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "operation-blue-star-1984",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "dhaka": [
+    {
+      "from": "bangladesh-war-1971",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "nonalignment": [
+    {
+      "from": "bangladesh-war-1971",
+      "relation": "contested",
+      "tone": "tension",
+      "weight": 1
+    },
+    {
+      "from": "indo-china-war-1962",
+      "relation": "contested",
+      "tone": "tension",
+      "weight": 1
+    },
+    {
+      "from": "non-aligned-movement",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "year-1971": [
+    {
+      "from": "bangladesh-war-1971",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "vikram-sarabhai",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1984": [
+    {
+      "from": "bhopal-disaster-1984",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "operation-blue-star-1984",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "indira-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1980": [
+    {
+      "from": "bjp-founded-1980",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "green-revolution-rollout-1965",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "bharatiya-janata-party",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "secularism": [
+    {
+      "from": "caa-protests-2019",
+      "relation": "contested",
+      "tone": "tension",
+      "weight": 1
+    },
+    {
+      "from": "constitution-1950",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "br-ambedkar",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "constitution-1950": [
+    {
+      "from": "caa-protests-2019",
+      "relation": "references",
+      "tone": "reference",
+      "weight": 1
+    },
+    {
+      "from": "independence-1947",
+      "relation": "triggered",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "constituent-assembly",
+      "relation": "authored",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "election-commission-of-india",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "indian-national-congress",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "br-ambedkar",
+      "relation": "authored",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "delhi": [
+    {
+      "from": "caa-protests-2019",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "farm-protests-2020",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "g20-delhi-2023",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "delhi",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-2020": [
+    {
+      "from": "caa-protests-2019",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "covid-india-2020",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "farm-protests-2020",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "isro": [
+    {
+      "from": "chandrayaan-3-2023",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "isro-founded-1969",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "apj-abdul-kalam",
+      "relation": "influenced",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "vikram-sarabhai",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-2023": [
+    {
+      "from": "chandrayaan-3-2023",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "g20-delhi-2023",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "indian-national-congress": [
+    {
+      "from": "congress-founded-1885",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "lucknow-pact-1916",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "quit-india-1942",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "salt-march-1930",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "british-raj",
+      "relation": "responded_to",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "bal-gangadhar-tilak",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "dadabhai-naoroji",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "gopal-krishna-gokhale",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "sarojini-naidu",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "anti-colonialism": [
+    {
+      "from": "congress-founded-1885",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "non-cooperation-1920",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "partition-of-bengal-1905",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "revolt-1857",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "british-raj",
+      "relation": "contested",
+      "tone": "tension",
+      "weight": 1
+    },
+    {
+      "from": "bhagat-singh",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "dadabhai-naoroji",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "subhas-chandra-bose",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "br-ambedkar": [
+    {
+      "from": "constitution-1950",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "constituent-assembly",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "constituent-assembly": [
+    {
+      "from": "constitution-1950",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "br-ambedkar",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "first-general-election-1951": [
+    {
+      "from": "constitution-1950",
+      "relation": "triggered",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "election-commission-of-india",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-2022": [
+    {
+      "from": "covid-india-2020",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "upi-network": [
+    {
+      "from": "demonetization-2016",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "upi-launch-2016",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "pv-narasimha-rao": [
+    {
+      "from": "economic-liberalization-1991",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "manmohan-singh": [
+    {
+      "from": "economic-liberalization-1991",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "rti-act-2005",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "reserve-bank-of-india",
+      "relation": "influenced",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "liberalization": [
+    {
+      "from": "economic-liberalization-1991",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "golden-quadrilateral-2001",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "emergency-rule": [
+    {
+      "from": "emergency-1975",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "janata-victory-1977": [
+    {
+      "from": "emergency-1975",
+      "relation": "triggered",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "janata-party",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "punjab": [
+    {
+      "from": "farm-protests-2020",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "green-revolution-rollout-1965",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "operation-blue-star-1984",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "partition-1947",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "lahore",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "punjab",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "green-revolution": [
+    {
+      "from": "farm-protests-2020",
+      "relation": "references",
+      "tone": "reference",
+      "weight": 1
+    },
+    {
+      "from": "green-revolution-rollout-1965",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "indira-gandhi",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "lal-bahadur-shastri",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "verghese-kurien",
+      "relation": "influenced",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "year-2021": [
+    {
+      "from": "farm-protests-2020",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "election-commission-of-india": [
+    {
+      "from": "first-general-election-1951",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "general-election-2024",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1951": [
+    {
+      "from": "first-general-election-1951",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1952": [
+    {
+      "from": "first-general-election-1951",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "s-jaishankar": [
+    {
+      "from": "g20-delhi-2023",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-2024": [
+    {
+      "from": "general-election-2024",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "atal-bihari-vajpayee": [
+    {
+      "from": "golden-quadrilateral-2001",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "pokhran-ii-1998",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "bharatiya-janata-party",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-2001": [
+    {
+      "from": "golden-quadrilateral-2001",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "reserve-bank-of-india": [
+    {
+      "from": "government-of-india-act-1935",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1935": [
+    {
+      "from": "government-of-india-act-1935",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "reserve-bank-of-india",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "gst-council": [
+    {
+      "from": "gst-rollout-2017",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-2017": [
+    {
+      "from": "gst-rollout-2017",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "jawaharlal-nehru": [
+    {
+      "from": "independence-1947",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "indo-china-war-1962",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "indian-national-congress",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "non-aligned-movement",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "planning-commission",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "partition-1947": [
+    {
+      "from": "independence-1947",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "all-india-muslim-league",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "muhammad-ali-jinnah",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "general-election-2024": [
+    {
+      "from": "india-2025-state",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "election-commission-of-india",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "g20-delhi-2023": [
+    {
+      "from": "india-2025-state",
+      "relation": "references",
+      "tone": "reference",
+      "weight": 1
+    },
+    {
+      "from": "brics",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "narendra-modi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "s-jaishankar",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1962": [
+    {
+      "from": "indo-china-war-1962",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "lal-bahadur-shastri": [
+    {
+      "from": "indo-pak-war-1965",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "vikram-sarabhai": [
+    {
+      "from": "isro-founded-1969",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "isro",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1969": [
+    {
+      "from": "isro-founded-1969",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "isro",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "amritsar": [
+    {
+      "from": "jallianwala-bagh-1919",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "operation-blue-star-1984",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "amritsar",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "non-cooperation-1920": [
+    {
+      "from": "jallianwala-bagh-1919",
+      "relation": "triggered",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "mahatma-gandhi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "janata-party": [
+    {
+      "from": "janata-victory-1977",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "coalition-politics": [
+    {
+      "from": "janata-victory-1977",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "janata-party",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "pv-narasimha-rao",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "emergency-1975": [
+    {
+      "from": "janata-victory-1977",
+      "relation": "responded_to",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "janata-party",
+      "relation": "responded_to",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "indira-gandhi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "all-india-muslim-league": [
+    {
+      "from": "lucknow-pact-1916",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "muhammad-ali-jinnah",
+      "relation": "member_of",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "muhammad-ali-jinnah": [
+    {
+      "from": "lucknow-pact-1916",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "partition-1947",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "all-india-muslim-league",
+      "relation": "led_by",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1916": [
+    {
+      "from": "lucknow-pact-1916",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "mahatma-gandhi": [
+    {
+      "from": "non-cooperation-1920",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "quit-india-1942",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "salt-march-1930",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "swaraj": [
+    {
+      "from": "non-cooperation-1920",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "partition-of-bengal-1905",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "salt-march-1930",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "bal-gangadhar-tilak",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "mahatma-gandhi",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "year-1920": [
+    {
+      "from": "non-cooperation-1920",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "bal-gangadhar-tilak",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1922": [
+    {
+      "from": "non-cooperation-1920",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "sonia-gandhi": [
+    {
+      "from": "nrega-2005",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "upa-victory-2004",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-2005": [
+    {
+      "from": "nrega-2005",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rti-act-2005",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "partition-memory": [
+    {
+      "from": "partition-1947",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "bengal": [
+    {
+      "from": "partition-1947",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "partition-of-bengal-1905",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "bengal",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "dhaka",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-1948": [
+    {
+      "from": "partition-1947",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "princely-state-integration-1948",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "mahatma-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "muhammad-ali-jinnah",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1905": [
+    {
+      "from": "partition-of-bengal-1905",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "nuclear-deterrence": [
+    {
+      "from": "pokhran-i-1974",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "pokhran-ii-1998",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "homi-bhabha",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    }
+  ],
+  "apj-abdul-kalam": [
+    {
+      "from": "pokhran-ii-1998",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-1998": [
+    {
+      "from": "pokhran-ii-1998",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "sardar-patel": [
+    {
+      "from": "princely-state-integration-1948",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "hyderabad": [
+    {
+      "from": "princely-state-integration-1948",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "hyderabad",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "independence-1947": [
+    {
+      "from": "quit-india-1942",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "indian-national-congress",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "sardar-patel",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-1942": [
+    {
+      "from": "quit-india-1942",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "bahadur-shah-zafar": [
+    {
+      "from": "revolt-1857",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "rani-lakshmibai": [
+    {
+      "from": "revolt-1857",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "transfer-to-crown-1858": [
+    {
+      "from": "revolt-1857",
+      "relation": "triggered",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "british-raj",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1858": [
+    {
+      "from": "revolt-1857",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "transfer-to-crown-1858",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "british-raj",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "rani-lakshmibai",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "rss": [
+    {
+      "from": "rss-founded-1925",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1930": [
+    {
+      "from": "salt-march-1930",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "linguistic-states": [
+    {
+      "from": "states-reorganisation-1956",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "chandigarh": [
+    {
+      "from": "states-reorganisation-1956",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "chandigarh",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "rajiv-gandhi": [
+    {
+      "from": "telecom-modernization-1980s",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-1990": [
+    {
+      "from": "telecom-modernization-1980s",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "british-raj": [
+    {
+      "from": "transfer-to-crown-1858",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "revolt-1857": [
+    {
+      "from": "transfer-to-crown-1858",
+      "relation": "responded_to",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "bahadur-shah-zafar",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    },
+    {
+      "from": "rani-lakshmibai",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "aadhaar-launch-2009": [
+    {
+      "from": "aadhaar-ecosystem",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "manmohan-singh",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "nandan-nilekani",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "lucknow-pact-1916": [
+    {
+      "from": "all-india-muslim-league",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "muhammad-ali-jinnah",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "general-election-2014": [
+    {
+      "from": "bharatiya-janata-party",
+      "relation": "caused",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "narendra-modi",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "article-370-abrogation-2019": [
+    {
+      "from": "bharatiya-janata-party",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "narendra-modi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1946": [
+    {
+      "from": "constituent-assembly",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "sonia-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "gst-rollout-2017": [
+    {
+      "from": "gst-council",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "congress-founded-1885": [
+    {
+      "from": "indian-national-congress",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "chandrayaan-3-2023": [
+    {
+      "from": "isro",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1988": [
+    {
+      "from": "janata-party",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "planning-commission": [
+    {
+      "from": "niti-aayog",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-2015": [
+    {
+      "from": "niti-aayog",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "apj-abdul-kalam",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1961": [
+    {
+      "from": "non-aligned-movement",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "planned-economy": [
+    {
+      "from": "planning-commission",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "niti-aayog": [
+    {
+      "from": "planning-commission",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "government-of-india-act-1935": [
+    {
+      "from": "reserve-bank-of-india",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "economic-liberalization-1991": [
+    {
+      "from": "reserve-bank-of-india",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "manmohan-singh",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "pv-narasimha-rao",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "rajiv-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "upi-launch-2016": [
+    {
+      "from": "upi-network",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "pokhran-ii-1998": [
+    {
+      "from": "apj-abdul-kalam",
+      "relation": "shaped",
+      "tone": "time",
+      "weight": 1
+    },
+    {
+      "from": "atal-bihari-vajpayee",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1931": [
+    {
+      "from": "apj-abdul-kalam",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "bhagat-singh",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "golden-quadrilateral-2001": [
+    {
+      "from": "atal-bihari-vajpayee",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1924": [
+    {
+      "from": "atal-bihari-vajpayee",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-2018": [
+    {
+      "from": "atal-bihari-vajpayee",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1775": [
+    {
+      "from": "bahadur-shah-zafar",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1862": [
+    {
+      "from": "bahadur-shah-zafar",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1856": [
+    {
+      "from": "bal-gangadhar-tilak",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "lahore": [
+    {
+      "from": "bhagat-singh",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-1907": [
+    {
+      "from": "bhagat-singh",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1891": [
+    {
+      "from": "br-ambedkar",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1825": [
+    {
+      "from": "dadabhai-naoroji",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1917": [
+    {
+      "from": "dadabhai-naoroji",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "indira-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1866": [
+    {
+      "from": "gopal-krishna-gokhale",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1915": [
+    {
+      "from": "gopal-krishna-gokhale",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1909": [
+    {
+      "from": "homi-bhabha",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1966": [
+    {
+      "from": "homi-bhabha",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "lal-bahadur-shastri",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "bangladesh-war-1971": [
+    {
+      "from": "indira-gandhi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1889": [
+    {
+      "from": "jawaharlal-nehru",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "indo-pak-war-1965": [
+    {
+      "from": "lal-bahadur-shastri",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1904": [
+    {
+      "from": "lal-bahadur-shastri",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "salt-march-1930": [
+    {
+      "from": "mahatma-gandhi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "sarojini-naidu",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "quit-india-1942": [
+    {
+      "from": "mahatma-gandhi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "subhas-chandra-bose",
+      "relation": "responded_to",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1869": [
+    {
+      "from": "mahatma-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "rti-act-2005": [
+    {
+      "from": "manmohan-singh",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    },
+    {
+      "from": "sonia-gandhi",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1932": [
+    {
+      "from": "manmohan-singh",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1876": [
+    {
+      "from": "muhammad-ali-jinnah",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1955": [
+    {
+      "from": "nandan-nilekani",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "s-jaishankar",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "demonetization-2016": [
+    {
+      "from": "narendra-modi",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1921": [
+    {
+      "from": "pv-narasimha-rao",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    },
+    {
+      "from": "verghese-kurien",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "telecom-modernization-1980s": [
+    {
+      "from": "rajiv-gandhi",
+      "relation": "accelerated",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1944": [
+    {
+      "from": "rajiv-gandhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1828": [
+    {
+      "from": "rani-lakshmibai",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "princely-state-integration-1948": [
+    {
+      "from": "sardar-patel",
+      "relation": "organized",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1875": [
+    {
+      "from": "sardar-patel",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1879": [
+    {
+      "from": "sarojini-naidu",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1949": [
+    {
+      "from": "sarojini-naidu",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "upa-victory-2004": [
+    {
+      "from": "sonia-gandhi",
+      "relation": "centered_on",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "nrega-2005": [
+    {
+      "from": "sonia-gandhi",
+      "relation": "implemented",
+      "tone": "membership",
+      "weight": 1
+    }
+  ],
+  "year-1897": [
+    {
+      "from": "subhas-chandra-bose",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1945": [
+    {
+      "from": "subhas-chandra-bose",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-2012": [
+    {
+      "from": "verghese-kurien",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1577": [
+    {
+      "from": "amritsar",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1757": [
+    {
+      "from": "bengal",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1953": [
+    {
+      "from": "chandigarh",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1803": [
+    {
+      "from": "delhi",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1608": [
+    {
+      "from": "dhaka",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1591": [
+    {
+      "from": "hyderabad",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1846": [
+    {
+      "from": "kashmir",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "kolkata": [
+    {
+      "from": "kolkata",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-1690": [
+    {
+      "from": "kolkata",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1000": [
+    {
+      "from": "lahore",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "mumbai": [
+    {
+      "from": "mumbai",
+      "relation": "occurred_in",
+      "tone": "place",
+      "weight": 1
+    }
+  ],
+  "year-1661": [
+    {
+      "from": "mumbai",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ],
+  "year-1849": [
+    {
+      "from": "punjab",
+      "relation": "preceded",
+      "tone": "causal",
+      "weight": 1
+    }
+  ]
+}

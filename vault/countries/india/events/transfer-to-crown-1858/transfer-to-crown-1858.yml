@@ -1,0 +1,35 @@
+id: transfer-to-crown-1858
+type: event
+label: Transfer to Crown Rule
+summary: The East India Company's rule ended and governance shifted directly to
+  the British Crown after the revolt.
+time:
+  start: 1858
+  display: "1858"
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: british-raj
+    relation: caused
+  - to: revolt-1857
+    relation: responded_to
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1858
+    relation: preceded
+sources:
+  - title: Transfer to Crown Rule - Wikipedia
+    url: https://en.wikipedia.org/wiki/Transfer_to_Crown_Rule
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Transfer to Crown Rule - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Transfer%20to%20Crown%20Rule
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - state
+updated_at: 2026-05-08
+confidence: 0.97

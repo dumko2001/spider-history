@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1990
+label: year 1990
+summary: Manifest for year 1990, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1990
+childIds:
+  - year-1990
+typeCounts:
+  year: 1
+yearRange:
+  - 1990
+  - 1990

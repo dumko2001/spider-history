@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1577
+label: year 1577
+summary: Manifest for year 1577, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1577
+childIds:
+  - year-1577
+typeCounts:
+  year: 1
+yearRange:
+  - 1577
+  - 1577

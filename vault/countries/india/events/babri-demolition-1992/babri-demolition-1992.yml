@@ -1,0 +1,35 @@
+id: babri-demolition-1992
+type: event
+label: Babri Masjid Demolition
+summary: The demolition crystallized a new phase of religious mobilization and
+  transformed party competition and public discourse.
+time:
+  start: 1992
+  display: "1992"
+parents:
+  - india
+  - liberalization-1991-2004
+links:
+  - to: hindu-nationalism
+    relation: accelerated
+  - to: bharatiya-janata-party
+    relation: accelerated
+  - to: liberalization-1991-2004
+    relation: member_of
+  - to: year-1992
+    relation: preceded
+sources:
+  - title: Babri Masjid Demolition - Wikipedia
+    url: https://en.wikipedia.org/wiki/Babri_Masjid_Demolition
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Babri Masjid Demolition - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Babri%20Masjid%20Demolition
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - ideology
+updated_at: 2026-05-08
+confidence: 0.93

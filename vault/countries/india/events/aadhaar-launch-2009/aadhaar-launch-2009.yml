@@ -1,0 +1,38 @@
+id: aadhaar-launch-2009
+type: event
+label: Aadhaar Launch
+summary: The launch of Aadhaar introduced a population-scale identity layer that
+  later became central to the platform-state story.
+time:
+  start: 2009
+  display: "2009"
+parents:
+  - india
+  - platform-state-2004-2014
+links:
+  - to: nandan-nilekani
+    relation: centered_on
+  - to: aadhaar-ecosystem
+    relation: caused
+  - to: digital-public-infrastructure
+    relation: accelerated
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: year-2009
+    relation: preceded
+sources:
+  - title: Aadhaar Launch - Wikipedia
+    url: https://en.wikipedia.org/wiki/Aadhaar_Launch
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Aadhaar Launch - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Aadhaar%20Launch
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - anchor
+  - digital
+updated_at: 2026-05-08
+confidence: 0.92

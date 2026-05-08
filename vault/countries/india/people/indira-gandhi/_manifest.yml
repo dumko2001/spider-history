@@ -1,0 +1,11 @@
+id: vault/countries/india/people/indira-gandhi
+label: indira gandhi
+summary: Manifest for indira gandhi, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/indira-gandhi
+childIds:
+  - indira-gandhi
+typeCounts:
+  person: 1
+yearRange:
+  - 1917
+  - 1984

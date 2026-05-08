@@ -1,0 +1,12 @@
+id: vault/countries/india/events/bhopal-disaster-1984
+label: bhopal disaster 1984
+summary: Manifest for bhopal disaster 1984, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/bhopal-disaster-1984
+childIds:
+  - bhopal-disaster-1984
+typeCounts:
+  event: 1
+yearRange:
+  - 1984
+  - 1984

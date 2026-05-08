@@ -1,0 +1,41 @@
+id: muhammad-ali-jinnah
+type: person
+label: Muhammad Ali Jinnah
+summary: A constitutional politician whose trajectory from cooperation to
+  separation became central to partition history.
+time:
+  start: 1876
+  end: 1948
+  display: 1876-1948
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: all-india-muslim-league
+    relation: member_of
+  - to: partition-1947
+    relation: centered_on
+  - to: lucknow-pact-1916
+    relation: organized
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1876
+    relation: preceded
+  - to: year-1948
+    relation: preceded
+sources:
+  - title: Muhammad Ali Jinnah - Wikipedia
+    url: https://en.wikipedia.org/wiki/Muhammad_Ali_Jinnah
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Muhammad Ali Jinnah - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Muhammad%20Ali%20Jinnah
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Jinnah
+tags:
+  - person
+  - partition
+updated_at: 2026-05-08
+confidence: 0.97

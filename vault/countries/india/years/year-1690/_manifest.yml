@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1690
+label: year 1690
+summary: Manifest for year 1690, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1690
+childIds:
+  - year-1690
+typeCounts:
+  year: 1
+yearRange:
+  - 1690
+  - 1690

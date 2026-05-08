@@ -1,0 +1,34 @@
+id: bahadur-shah-zafar
+type: person
+label: Bahadur Shah Zafar
+summary: The last Mughal emperor became a symbolic focal point of the 1857
+  revolt and its memory of lost sovereignty.
+time:
+  start: 1775
+  end: 1862
+  display: 1775-1862
+parents:
+  - india
+links:
+  - to: revolt-1857
+    relation: centered_on
+  - to: year-1775
+    relation: preceded
+  - to: year-1862
+    relation: preceded
+sources:
+  - title: Bahadur Shah Zafar - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Bahadur Shah Zafar - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Bahadur%20Shah%20Zafar
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Bahadur Shah II
+tags:
+  - person
+  - "1857"
+updated_at: 2026-05-08
+confidence: 0.96

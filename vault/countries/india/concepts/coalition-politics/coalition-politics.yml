@@ -1,0 +1,32 @@
+id: coalition-politics
+type: concept
+label: Coalition Politics
+summary: A mode of governing in which regional parties and parliamentary
+  negotiation became central to national power.
+time:
+  start: 1977
+  display: 1977-present
+  ongoing: true
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1977
+    relation: preceded
+sources:
+  - title: Coalition Politics - Wikipedia
+    url: https://en.wikipedia.org/wiki/Coalition_Politics
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Coalition Politics - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Coalition%20Politics
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - concept
+  - party system
+updated_at: 2026-05-08
+confidence: 0.91

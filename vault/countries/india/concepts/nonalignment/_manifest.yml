@@ -1,0 +1,11 @@
+id: vault/countries/india/concepts/nonalignment
+label: nonalignment
+summary: Manifest for nonalignment, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts/nonalignment
+childIds:
+  - nonalignment
+typeCounts:
+  concept: 1
+yearRange:
+  - 1947
+  - 1947

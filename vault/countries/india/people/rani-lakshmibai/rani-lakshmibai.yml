@@ -1,0 +1,34 @@
+id: rani-lakshmibai
+type: person
+label: Rani Lakshmibai
+summary: A central figure in the 1857 rebellion whose legacy tied anti-colonial
+  resistance to heroism and sacrifice.
+time:
+  start: 1828
+  end: 1858
+  display: 1828-1858
+parents:
+  - india
+links:
+  - to: revolt-1857
+    relation: centered_on
+  - to: year-1828
+    relation: preceded
+  - to: year-1858
+    relation: preceded
+sources:
+  - title: Rani Lakshmibai - Wikipedia
+    url: https://en.wikipedia.org/wiki/Rani_Lakshmibai
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Rani Lakshmibai - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Rani%20Lakshmibai
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Lakshmibai of Jhansi
+tags:
+  - person
+  - "1857"
+updated_at: 2026-05-08
+confidence: 0.97

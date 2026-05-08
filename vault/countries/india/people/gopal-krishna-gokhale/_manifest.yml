@@ -1,0 +1,12 @@
+id: vault/countries/india/people/gopal-krishna-gokhale
+label: gopal krishna gokhale
+summary: Manifest for gopal krishna gokhale, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/people/gopal-krishna-gokhale
+childIds:
+  - gopal-krishna-gokhale
+typeCounts:
+  person: 1
+yearRange:
+  - 1866
+  - 1915

@@ -1,0 +1,12 @@
+id: vault/countries/india/events/government-of-india-act-1935
+label: government of india act 1935
+summary: Manifest for government of india act 1935, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/events/government-of-india-act-1935
+childIds:
+  - government-of-india-act-1935
+typeCounts:
+  event: 1
+yearRange:
+  - 1935
+  - 1935

@@ -1,0 +1,34 @@
+id: kashmir
+type: place
+label: Kashmir
+summary: A deeply contested region linking accession, federalism, security,
+  diplomacy, and constitutional change.
+time:
+  start: 1846
+  display: 1846-present
+  ongoing: true
+geo:
+  region: Kashmir
+parents:
+  - india
+links:
+  - to: kashmir
+    relation: occurred_in
+  - to: year-1846
+    relation: preceded
+sources:
+  - title: Kashmir - Wikipedia
+    url: https://en.wikipedia.org/wiki/Kashmir
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Kashmir - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Kashmir
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Jammu and Kashmir
+tags:
+  - region
+  - security
+updated_at: 2026-05-08
+confidence: 0.96

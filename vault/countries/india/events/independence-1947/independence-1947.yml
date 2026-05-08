@@ -1,0 +1,40 @@
+id: independence-1947
+type: event
+label: Independence
+summary: The transfer of power in 1947 marked the end of formal colonial rule
+  and the start of sovereign state-making.
+time:
+  start: 1947
+  display: "1947"
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: jawaharlal-nehru
+    relation: centered_on
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: constitution-1950
+    relation: triggered
+  - to: partition-1947
+    relation: preceded
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1947
+    relation: preceded
+sources:
+  - title: Independence - Wikipedia
+    url: https://en.wikipedia.org/wiki/Independence
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Independence - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Independence
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - 15 August 1947
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.99

@@ -1,0 +1,40 @@
+id: constituent-assembly
+type: org
+label: Constituent Assembly
+summary: The body that drafted the Constitution and converted anti-colonial
+  legitimacy into republican institutions.
+time:
+  start: 1946
+  end: 1950
+  display: 1946-1950
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: constitution-1950
+    relation: authored
+  - to: br-ambedkar
+    relation: led_by
+  - to: federalism
+    relation: constitutionalized
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1946
+    relation: preceded
+  - to: year-1950
+    relation: preceded
+sources:
+  - title: Constituent Assembly - Wikipedia
+    url: https://en.wikipedia.org/wiki/Constituent_Assembly
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Constituent Assembly - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Constituent%20Assembly
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - constitution
+  - state
+updated_at: 2026-05-08
+confidence: 0.98

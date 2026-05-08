@@ -1,0 +1,12 @@
+id: vault/countries/india/events/caa-protests-2019
+label: caa protests 2019
+summary: Manifest for caa protests 2019, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/caa-protests-2019
+childIds:
+  - caa-protests-2019
+typeCounts:
+  event: 1
+yearRange:
+  - 2019
+  - 2020

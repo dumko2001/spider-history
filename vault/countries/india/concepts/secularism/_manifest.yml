@@ -1,0 +1,11 @@
+id: vault/countries/india/concepts/secularism
+label: secularism
+summary: Manifest for secularism, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts/secularism
+childIds:
+  - secularism
+typeCounts:
+  concept: 1
+yearRange:
+  - 1947
+  - 1947

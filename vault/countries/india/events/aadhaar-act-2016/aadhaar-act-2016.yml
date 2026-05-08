@@ -1,0 +1,35 @@
+id: aadhaar-act-2016
+type: event
+label: Aadhaar Act
+summary: The legal consolidation of Aadhaar deepened the place of identity
+  infrastructure in welfare and governance.
+time:
+  start: 2016
+  display: "2016"
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: aadhaar-ecosystem
+    relation: implemented
+  - to: digital-public-infrastructure
+    relation: accelerated
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2016
+    relation: preceded
+sources:
+  - title: Aadhaar Act - Wikipedia
+    url: https://en.wikipedia.org/wiki/Aadhaar_Act
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Aadhaar Act - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Aadhaar%20Act
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - digital
+updated_at: 2026-05-08
+confidence: 0.85

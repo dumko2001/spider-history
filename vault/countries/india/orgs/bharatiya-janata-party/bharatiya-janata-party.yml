@@ -1,0 +1,42 @@
+id: bharatiya-janata-party
+type: org
+label: Bharatiya Janata Party
+summary: The party that became the dominant pole of contemporary Indian
+  politics, combining organization, nationalism, and welfare-platform
+  governance.
+time:
+  start: 1980
+  display: 1980-present
+  ongoing: true
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: atal-bihari-vajpayee
+    relation: led_by
+  - to: narendra-modi
+    relation: led_by
+  - to: general-election-2014
+    relation: caused
+  - to: article-370-abrogation-2019
+    relation: implemented
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1980
+    relation: preceded
+sources:
+  - title: Bharatiya Janata Party - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bharatiya_Janata_Party
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Bharatiya Janata Party - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Bharatiya%20Janata%20Party
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - BJP
+tags:
+  - party
+  - recent
+updated_at: 2026-05-08
+confidence: 0.97

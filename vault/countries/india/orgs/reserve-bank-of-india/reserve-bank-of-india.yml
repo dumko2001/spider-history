@@ -1,0 +1,39 @@
+id: reserve-bank-of-india
+type: org
+label: Reserve Bank of India
+summary: India's central bank, crucial to monetary sovereignty, development
+  policy, and macroeconomic reform.
+time:
+  start: 1935
+  display: 1935-present
+  ongoing: true
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: government-of-india-act-1935
+    relation: preceded
+  - to: economic-liberalization-1991
+    relation: shaped
+  - to: manmohan-singh
+    relation: influenced
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1935
+    relation: preceded
+sources:
+  - title: Reserve Bank of India - Wikipedia
+    url: https://en.wikipedia.org/wiki/Reserve_Bank_of_India
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Reserve Bank of India - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Reserve%20Bank%20of%20India
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - RBI
+tags:
+  - economy
+  - institution
+updated_at: 2026-05-08
+confidence: 0.96

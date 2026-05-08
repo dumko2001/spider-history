@@ -1,0 +1,3914 @@
+{
+  "vault": {
+    "id": "vault",
+    "label": "Vault",
+    "summary": "Canonical India corpus for the first Spider History demo.",
+    "path": "vault",
+    "childIds": [],
+    "typeCounts": {
+      "country": 1,
+      "event": 50,
+      "era": 8,
+      "org": 17,
+      "concept": 15,
+      "person": 27,
+      "place": 11,
+      "year": 92
+    },
+    "yearRange": [
+      1000,
+      2025
+    ]
+  },
+  "vault/countries": {
+    "id": "vault/countries",
+    "label": "countries",
+    "summary": "Manifest for countries, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries",
+    "childIds": [
+      "india"
+    ],
+    "typeCounts": {
+      "country": 1,
+      "event": 50,
+      "era": 8,
+      "org": 17,
+      "concept": 15,
+      "person": 27,
+      "place": 11,
+      "year": 92
+    },
+    "yearRange": [
+      1000,
+      2025
+    ]
+  },
+  "vault/countries/india": {
+    "id": "vault/countries/india",
+    "label": "india",
+    "summary": "Manifest for india, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india",
+    "childIds": [
+      "india"
+    ],
+    "typeCounts": {
+      "country": 1,
+      "event": 50,
+      "era": 8,
+      "org": 17,
+      "concept": 15,
+      "person": 27,
+      "place": 11,
+      "year": 92
+    },
+    "yearRange": [
+      1000,
+      2025
+    ]
+  },
+  "vault/countries/india/events": {
+    "id": "vault/countries/india/events",
+    "label": "events",
+    "summary": "Manifest for events, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events",
+    "childIds": [
+      "aadhaar-act-2016",
+      "aadhaar-launch-2009",
+      "article-370-abrogation-2019",
+      "babri-demolition-1992",
+      "bangladesh-war-1971",
+      "bhopal-disaster-1984",
+      "bjp-founded-1980",
+      "caa-protests-2019",
+      "chandrayaan-3-2023",
+      "congress-founded-1885",
+      "constitution-1950",
+      "covid-india-2020",
+      "demonetization-2016",
+      "economic-liberalization-1991",
+      "emergency-1975",
+      "farm-protests-2020",
+      "first-general-election-1951",
+      "g20-delhi-2023",
+      "general-election-2014",
+      "general-election-2024",
+      "golden-quadrilateral-2001",
+      "government-of-india-act-1935",
+      "green-revolution-rollout-1965",
+      "gst-rollout-2017",
+      "independence-1947",
+      "india-2025-state",
+      "indo-china-war-1962",
+      "indo-pak-war-1965",
+      "isro-founded-1969",
+      "jallianwala-bagh-1919",
+      "janata-victory-1977",
+      "lucknow-pact-1916",
+      "non-cooperation-1920",
+      "nrega-2005",
+      "operation-blue-star-1984",
+      "partition-1947",
+      "partition-of-bengal-1905",
+      "pokhran-i-1974",
+      "pokhran-ii-1998",
+      "princely-state-integration-1948",
+      "quit-india-1942",
+      "revolt-1857",
+      "rss-founded-1925",
+      "rti-act-2005",
+      "salt-march-1930",
+      "states-reorganisation-1956",
+      "telecom-modernization-1980s",
+      "transfer-to-crown-1858",
+      "upa-victory-2004",
+      "upi-launch-2016"
+    ],
+    "typeCounts": {
+      "event": 50
+    },
+    "yearRange": [
+      1857,
+      2025
+    ]
+  },
+  "vault/countries/india/eras": {
+    "id": "vault/countries/india/eras",
+    "label": "eras",
+    "summary": "Manifest for eras, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras",
+    "childIds": [
+      "colonial-crisis-1857-1885",
+      "liberalization-1991-2004",
+      "majoritarian-digital-india-2014-2025",
+      "mass-mobilization-1919-1947",
+      "nationalist-formation-1885-1919",
+      "platform-state-2004-2014",
+      "republican-foundation-1947-1964",
+      "state-strain-1964-1991"
+    ],
+    "typeCounts": {
+      "era": 8
+    },
+    "yearRange": [
+      1857,
+      2025
+    ]
+  },
+  "vault/countries/india/orgs": {
+    "id": "vault/countries/india/orgs",
+    "label": "orgs",
+    "summary": "Manifest for orgs, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs",
+    "childIds": [
+      "aadhaar-ecosystem",
+      "all-india-muslim-league",
+      "bharatiya-janata-party",
+      "brics",
+      "british-raj",
+      "constituent-assembly",
+      "election-commission-of-india",
+      "gst-council",
+      "indian-national-congress",
+      "isro",
+      "janata-party",
+      "niti-aayog",
+      "non-aligned-movement",
+      "planning-commission",
+      "reserve-bank-of-india",
+      "rss",
+      "upi-network"
+    ],
+    "typeCounts": {
+      "org": 17
+    },
+    "yearRange": [
+      1858,
+      2016
+    ]
+  },
+  "vault/countries/india/concepts": {
+    "id": "vault/countries/india/concepts",
+    "label": "concepts",
+    "summary": "Manifest for concepts, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts",
+    "childIds": [
+      "anti-colonialism",
+      "coalition-politics",
+      "digital-public-infrastructure",
+      "emergency-rule",
+      "federalism",
+      "green-revolution",
+      "hindu-nationalism",
+      "liberalization",
+      "linguistic-states",
+      "nonalignment",
+      "nuclear-deterrence",
+      "partition-memory",
+      "planned-economy",
+      "secularism",
+      "swaraj"
+    ],
+    "typeCounts": {
+      "concept": 15
+    },
+    "yearRange": [
+      1857,
+      2009
+    ]
+  },
+  "vault/countries/india/people": {
+    "id": "vault/countries/india/people",
+    "label": "people",
+    "summary": "Manifest for people, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people",
+    "childIds": [
+      "apj-abdul-kalam",
+      "atal-bihari-vajpayee",
+      "bahadur-shah-zafar",
+      "bal-gangadhar-tilak",
+      "bhagat-singh",
+      "br-ambedkar",
+      "dadabhai-naoroji",
+      "gopal-krishna-gokhale",
+      "homi-bhabha",
+      "indira-gandhi",
+      "jawaharlal-nehru",
+      "lal-bahadur-shastri",
+      "mahatma-gandhi",
+      "manmohan-singh",
+      "muhammad-ali-jinnah",
+      "nandan-nilekani",
+      "narendra-modi",
+      "pv-narasimha-rao",
+      "rajiv-gandhi",
+      "rani-lakshmibai",
+      "s-jaishankar",
+      "sardar-patel",
+      "sarojini-naidu",
+      "sonia-gandhi",
+      "subhas-chandra-bose",
+      "verghese-kurien",
+      "vikram-sarabhai"
+    ],
+    "typeCounts": {
+      "person": 27
+    },
+    "yearRange": [
+      1775,
+      2018
+    ]
+  },
+  "vault/countries/india/places": {
+    "id": "vault/countries/india/places",
+    "label": "places",
+    "summary": "Manifest for places, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places",
+    "childIds": [
+      "amritsar",
+      "bengal",
+      "chandigarh",
+      "delhi",
+      "dhaka",
+      "hyderabad",
+      "kashmir",
+      "kolkata",
+      "lahore",
+      "mumbai",
+      "punjab"
+    ],
+    "typeCounts": {
+      "place": 11
+    },
+    "yearRange": [
+      1000,
+      1953
+    ]
+  },
+  "vault/countries/india/years": {
+    "id": "vault/countries/india/years",
+    "label": "years",
+    "summary": "Manifest for years, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years",
+    "childIds": [
+      "year-1000",
+      "year-1577",
+      "year-1591",
+      "year-1608",
+      "year-1661",
+      "year-1690",
+      "year-1757",
+      "year-1775",
+      "year-1803",
+      "year-1825",
+      "year-1828",
+      "year-1846",
+      "year-1849",
+      "year-1856",
+      "year-1857",
+      "year-1858",
+      "year-1862",
+      "year-1866",
+      "year-1869",
+      "year-1875",
+      "year-1876",
+      "year-1879",
+      "year-1885",
+      "year-1889",
+      "year-1891",
+      "year-1897",
+      "year-1904",
+      "year-1905",
+      "year-1906",
+      "year-1907",
+      "year-1909",
+      "year-1915",
+      "year-1916",
+      "year-1917",
+      "year-1919",
+      "year-1920",
+      "year-1921",
+      "year-1922",
+      "year-1924",
+      "year-1925",
+      "year-1930",
+      "year-1931",
+      "year-1932",
+      "year-1935",
+      "year-1942",
+      "year-1944",
+      "year-1945",
+      "year-1946",
+      "year-1947",
+      "year-1948",
+      "year-1949",
+      "year-1950",
+      "year-1951",
+      "year-1952",
+      "year-1953",
+      "year-1955",
+      "year-1956",
+      "year-1961",
+      "year-1962",
+      "year-1964",
+      "year-1965",
+      "year-1966",
+      "year-1969",
+      "year-1971",
+      "year-1974",
+      "year-1975",
+      "year-1977",
+      "year-1980",
+      "year-1984",
+      "year-1985",
+      "year-1988",
+      "year-1990",
+      "year-1991",
+      "year-1992",
+      "year-1998",
+      "year-2001",
+      "year-2004",
+      "year-2005",
+      "year-2009",
+      "year-2012",
+      "year-2014",
+      "year-2015",
+      "year-2016",
+      "year-2017",
+      "year-2018",
+      "year-2019",
+      "year-2020",
+      "year-2021",
+      "year-2022",
+      "year-2023",
+      "year-2024",
+      "year-2025"
+    ],
+    "typeCounts": {
+      "year": 92
+    },
+    "yearRange": [
+      1000,
+      2025
+    ]
+  },
+  "vault/countries/india/events/constitution-1950": {
+    "id": "vault/countries/india/events/constitution-1950",
+    "label": "constitution 1950",
+    "summary": "Manifest for constitution 1950, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/constitution-1950",
+    "childIds": [
+      "constitution-1950"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1950,
+      1950
+    ]
+  },
+  "vault/countries/india/eras/mass-mobilization-1919-1947": {
+    "id": "vault/countries/india/eras/mass-mobilization-1919-1947",
+    "label": "mass mobilization 1919 1947",
+    "summary": "Manifest for mass mobilization 1919 1947, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/mass-mobilization-1919-1947",
+    "childIds": [
+      "mass-mobilization-1919-1947"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      1919,
+      1947
+    ]
+  },
+  "vault/countries/india/eras/majoritarian-digital-india-2014-2025": {
+    "id": "vault/countries/india/eras/majoritarian-digital-india-2014-2025",
+    "label": "majoritarian digital india 2014 2025",
+    "summary": "Manifest for majoritarian digital india 2014 2025, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/majoritarian-digital-india-2014-2025",
+    "childIds": [
+      "majoritarian-digital-india-2014-2025"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      2014,
+      2025
+    ]
+  },
+  "vault/countries/india/eras/state-strain-1964-1991": {
+    "id": "vault/countries/india/eras/state-strain-1964-1991",
+    "label": "state strain 1964 1991",
+    "summary": "Manifest for state strain 1964 1991, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/state-strain-1964-1991",
+    "childIds": [
+      "state-strain-1964-1991"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      1964,
+      1991
+    ]
+  },
+  "vault/countries/india/events/general-election-2014": {
+    "id": "vault/countries/india/events/general-election-2014",
+    "label": "general election 2014",
+    "summary": "Manifest for general election 2014, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/general-election-2014",
+    "childIds": [
+      "general-election-2014"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2014,
+      2014
+    ]
+  },
+  "vault/countries/india/events/economic-liberalization-1991": {
+    "id": "vault/countries/india/events/economic-liberalization-1991",
+    "label": "economic liberalization 1991",
+    "summary": "Manifest for economic liberalization 1991, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/economic-liberalization-1991",
+    "childIds": [
+      "economic-liberalization-1991"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1991,
+      1991
+    ]
+  },
+  "vault/countries/india/events/independence-1947": {
+    "id": "vault/countries/india/events/independence-1947",
+    "label": "independence 1947",
+    "summary": "Manifest for independence 1947, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/independence-1947",
+    "childIds": [
+      "independence-1947"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1947,
+      1947
+    ]
+  },
+  "vault/countries/india/events/partition-1947": {
+    "id": "vault/countries/india/events/partition-1947",
+    "label": "partition 1947",
+    "summary": "Manifest for partition 1947, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/partition-1947",
+    "childIds": [
+      "partition-1947"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1947,
+      1948
+    ]
+  },
+  "vault/countries/india/events/revolt-1857": {
+    "id": "vault/countries/india/events/revolt-1857",
+    "label": "revolt 1857",
+    "summary": "Manifest for revolt 1857, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/revolt-1857",
+    "childIds": [
+      "revolt-1857"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1857,
+      1858
+    ]
+  },
+  "vault/countries/india/events/emergency-1975": {
+    "id": "vault/countries/india/events/emergency-1975",
+    "label": "emergency 1975",
+    "summary": "Manifest for emergency 1975, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/emergency-1975",
+    "childIds": [
+      "emergency-1975"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1975,
+      1977
+    ]
+  },
+  "vault/countries/india/events/india-2025-state": {
+    "id": "vault/countries/india/events/india-2025-state",
+    "label": "india 2025 state",
+    "summary": "Manifest for india 2025 state, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/india-2025-state",
+    "childIds": [
+      "india-2025-state"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2025,
+      2025
+    ]
+  },
+  "vault/countries/india/events/aadhaar-launch-2009": {
+    "id": "vault/countries/india/events/aadhaar-launch-2009",
+    "label": "aadhaar launch 2009",
+    "summary": "Manifest for aadhaar launch 2009, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/aadhaar-launch-2009",
+    "childIds": [
+      "aadhaar-launch-2009"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2009,
+      2009
+    ]
+  },
+  "vault/countries/india/orgs/indian-national-congress": {
+    "id": "vault/countries/india/orgs/indian-national-congress",
+    "label": "indian national congress",
+    "summary": "Manifest for indian national congress, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/indian-national-congress",
+    "childIds": [
+      "indian-national-congress"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1885,
+      1885
+    ]
+  },
+  "vault/countries/india/eras/republican-foundation-1947-1964": {
+    "id": "vault/countries/india/eras/republican-foundation-1947-1964",
+    "label": "republican foundation 1947 1964",
+    "summary": "Manifest for republican foundation 1947 1964, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/republican-foundation-1947-1964",
+    "childIds": [
+      "republican-foundation-1947-1964"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      1947,
+      1964
+    ]
+  },
+  "vault/countries/india/concepts/digital-public-infrastructure": {
+    "id": "vault/countries/india/concepts/digital-public-infrastructure",
+    "label": "digital public infrastructure",
+    "summary": "Manifest for digital public infrastructure, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/digital-public-infrastructure",
+    "childIds": [
+      "digital-public-infrastructure"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      2009,
+      2009
+    ]
+  },
+  "vault/countries/india/events/salt-march-1930": {
+    "id": "vault/countries/india/events/salt-march-1930",
+    "label": "salt march 1930",
+    "summary": "Manifest for salt march 1930, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/salt-march-1930",
+    "childIds": [
+      "salt-march-1930"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1930,
+      1930
+    ]
+  },
+  "vault/countries/india/events/congress-founded-1885": {
+    "id": "vault/countries/india/events/congress-founded-1885",
+    "label": "congress founded 1885",
+    "summary": "Manifest for congress founded 1885, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/congress-founded-1885",
+    "childIds": [
+      "congress-founded-1885"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1885,
+      1885
+    ]
+  },
+  "vault/countries/india/events/bangladesh-war-1971": {
+    "id": "vault/countries/india/events/bangladesh-war-1971",
+    "label": "bangladesh war 1971",
+    "summary": "Manifest for bangladesh war 1971, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/bangladesh-war-1971",
+    "childIds": [
+      "bangladesh-war-1971"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1971,
+      1971
+    ]
+  },
+  "vault/countries/india/people/narendra-modi": {
+    "id": "vault/countries/india/people/narendra-modi",
+    "label": "narendra modi",
+    "summary": "Manifest for narendra modi, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/narendra-modi",
+    "childIds": [
+      "narendra-modi"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1950,
+      1950
+    ]
+  },
+  "vault/countries/india/eras/nationalist-formation-1885-1919": {
+    "id": "vault/countries/india/eras/nationalist-formation-1885-1919",
+    "label": "nationalist formation 1885 1919",
+    "summary": "Manifest for nationalist formation 1885 1919, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/nationalist-formation-1885-1919",
+    "childIds": [
+      "nationalist-formation-1885-1919"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      1885,
+      1919
+    ]
+  },
+  "vault/countries/india/events/g20-delhi-2023": {
+    "id": "vault/countries/india/events/g20-delhi-2023",
+    "label": "g20 delhi 2023",
+    "summary": "Manifest for g20 delhi 2023, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/g20-delhi-2023",
+    "childIds": [
+      "g20-delhi-2023"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2023,
+      2023
+    ]
+  },
+  "vault/countries/india/concepts/federalism": {
+    "id": "vault/countries/india/concepts/federalism",
+    "label": "federalism",
+    "summary": "Manifest for federalism, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/federalism",
+    "childIds": [
+      "federalism"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1950,
+      1950
+    ]
+  },
+  "vault/countries/india/people/jawaharlal-nehru": {
+    "id": "vault/countries/india/people/jawaharlal-nehru",
+    "label": "jawaharlal nehru",
+    "summary": "Manifest for jawaharlal nehru, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/jawaharlal-nehru",
+    "childIds": [
+      "jawaharlal-nehru"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1889,
+      1964
+    ]
+  },
+  "vault/countries/india/orgs/bharatiya-janata-party": {
+    "id": "vault/countries/india/orgs/bharatiya-janata-party",
+    "label": "bharatiya janata party",
+    "summary": "Manifest for bharatiya janata party, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/bharatiya-janata-party",
+    "childIds": [
+      "bharatiya-janata-party"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1980,
+      1980
+    ]
+  },
+  "vault/countries/india/eras/colonial-crisis-1857-1885": {
+    "id": "vault/countries/india/eras/colonial-crisis-1857-1885",
+    "label": "colonial crisis 1857 1885",
+    "summary": "Manifest for colonial crisis 1857 1885, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/colonial-crisis-1857-1885",
+    "childIds": [
+      "colonial-crisis-1857-1885"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      1857,
+      1885
+    ]
+  },
+  "vault/countries/india/events/article-370-abrogation-2019": {
+    "id": "vault/countries/india/events/article-370-abrogation-2019",
+    "label": "article 370 abrogation 2019",
+    "summary": "Manifest for article 370 abrogation 2019, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/article-370-abrogation-2019",
+    "childIds": [
+      "article-370-abrogation-2019"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2019,
+      2019
+    ]
+  },
+  "vault/countries/india/orgs/isro": {
+    "id": "vault/countries/india/orgs/isro",
+    "label": "isro",
+    "summary": "Manifest for isro, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/isro",
+    "childIds": [
+      "isro"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1969,
+      1969
+    ]
+  },
+  "vault/countries/india/events/demonetization-2016": {
+    "id": "vault/countries/india/events/demonetization-2016",
+    "label": "demonetization 2016",
+    "summary": "Manifest for demonetization 2016, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/demonetization-2016",
+    "childIds": [
+      "demonetization-2016"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2016,
+      2016
+    ]
+  },
+  "vault/countries/india/events/farm-protests-2020": {
+    "id": "vault/countries/india/events/farm-protests-2020",
+    "label": "farm protests 2020",
+    "summary": "Manifest for farm protests 2020, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/farm-protests-2020",
+    "childIds": [
+      "farm-protests-2020"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2020,
+      2021
+    ]
+  },
+  "vault/countries/india/events/caa-protests-2019": {
+    "id": "vault/countries/india/events/caa-protests-2019",
+    "label": "caa protests 2019",
+    "summary": "Manifest for caa protests 2019, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/caa-protests-2019",
+    "childIds": [
+      "caa-protests-2019"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2019,
+      2020
+    ]
+  },
+  "vault/countries/india/people/manmohan-singh": {
+    "id": "vault/countries/india/people/manmohan-singh",
+    "label": "manmohan singh",
+    "summary": "Manifest for manmohan singh, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/manmohan-singh",
+    "childIds": [
+      "manmohan-singh"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1932,
+      1932
+    ]
+  },
+  "vault/countries/india/events/general-election-2024": {
+    "id": "vault/countries/india/events/general-election-2024",
+    "label": "general election 2024",
+    "summary": "Manifest for general election 2024, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/general-election-2024",
+    "childIds": [
+      "general-election-2024"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2024,
+      2024
+    ]
+  },
+  "vault/countries/india/people/mahatma-gandhi": {
+    "id": "vault/countries/india/people/mahatma-gandhi",
+    "label": "mahatma gandhi",
+    "summary": "Manifest for mahatma gandhi, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/mahatma-gandhi",
+    "childIds": [
+      "mahatma-gandhi"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1869,
+      1948
+    ]
+  },
+  "vault/countries/india/people/indira-gandhi": {
+    "id": "vault/countries/india/people/indira-gandhi",
+    "label": "indira gandhi",
+    "summary": "Manifest for indira gandhi, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/indira-gandhi",
+    "childIds": [
+      "indira-gandhi"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1917,
+      1984
+    ]
+  },
+  "vault/countries/india/concepts/anti-colonialism": {
+    "id": "vault/countries/india/concepts/anti-colonialism",
+    "label": "anti colonialism",
+    "summary": "Manifest for anti colonialism, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/anti-colonialism",
+    "childIds": [
+      "anti-colonialism"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1857,
+      1857
+    ]
+  },
+  "vault/countries/india/events/gst-rollout-2017": {
+    "id": "vault/countries/india/events/gst-rollout-2017",
+    "label": "gst rollout 2017",
+    "summary": "Manifest for gst rollout 2017, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/gst-rollout-2017",
+    "childIds": [
+      "gst-rollout-2017"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2017,
+      2017
+    ]
+  },
+  "vault/countries/india/events/upi-launch-2016": {
+    "id": "vault/countries/india/events/upi-launch-2016",
+    "label": "upi launch 2016",
+    "summary": "Manifest for upi launch 2016, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/upi-launch-2016",
+    "childIds": [
+      "upi-launch-2016"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2016,
+      2016
+    ]
+  },
+  "vault/countries/india/places/punjab": {
+    "id": "vault/countries/india/places/punjab",
+    "label": "punjab",
+    "summary": "Manifest for punjab, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/punjab",
+    "childIds": [
+      "punjab"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1849,
+      1849
+    ]
+  },
+  "vault/countries/india/people/br-ambedkar": {
+    "id": "vault/countries/india/people/br-ambedkar",
+    "label": "br ambedkar",
+    "summary": "Manifest for br ambedkar, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/br-ambedkar",
+    "childIds": [
+      "br-ambedkar"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1891,
+      1956
+    ]
+  },
+  "vault/countries/india/people/sonia-gandhi": {
+    "id": "vault/countries/india/people/sonia-gandhi",
+    "label": "sonia gandhi",
+    "summary": "Manifest for sonia gandhi, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/sonia-gandhi",
+    "childIds": [
+      "sonia-gandhi"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1946,
+      1946
+    ]
+  },
+  "vault/countries/india/orgs/upi-network": {
+    "id": "vault/countries/india/orgs/upi-network",
+    "label": "upi network",
+    "summary": "Manifest for upi network, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/upi-network",
+    "childIds": [
+      "upi-network"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      2016,
+      2016
+    ]
+  },
+  "vault/countries/india/people/muhammad-ali-jinnah": {
+    "id": "vault/countries/india/people/muhammad-ali-jinnah",
+    "label": "muhammad ali jinnah",
+    "summary": "Manifest for muhammad ali jinnah, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/muhammad-ali-jinnah",
+    "childIds": [
+      "muhammad-ali-jinnah"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1876,
+      1948
+    ]
+  },
+  "vault/countries/india/orgs/election-commission-of-india": {
+    "id": "vault/countries/india/orgs/election-commission-of-india",
+    "label": "election commission of india",
+    "summary": "Manifest for election commission of india, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/election-commission-of-india",
+    "childIds": [
+      "election-commission-of-india"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1950,
+      1950
+    ]
+  },
+  "vault/countries/india/events/non-cooperation-1920": {
+    "id": "vault/countries/india/events/non-cooperation-1920",
+    "label": "non cooperation 1920",
+    "summary": "Manifest for non cooperation 1920, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/non-cooperation-1920",
+    "childIds": [
+      "non-cooperation-1920"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1920,
+      1922
+    ]
+  },
+  "vault/countries/india/people/atal-bihari-vajpayee": {
+    "id": "vault/countries/india/people/atal-bihari-vajpayee",
+    "label": "atal bihari vajpayee",
+    "summary": "Manifest for atal bihari vajpayee, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/atal-bihari-vajpayee",
+    "childIds": [
+      "atal-bihari-vajpayee"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1924,
+      2018
+    ]
+  },
+  "vault/countries/india/eras/platform-state-2004-2014": {
+    "id": "vault/countries/india/eras/platform-state-2004-2014",
+    "label": "platform state 2004 2014",
+    "summary": "Manifest for platform state 2004 2014, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/platform-state-2004-2014",
+    "childIds": [
+      "platform-state-2004-2014"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      2004,
+      2014
+    ]
+  },
+  "vault/countries/india/orgs/aadhaar-ecosystem": {
+    "id": "vault/countries/india/orgs/aadhaar-ecosystem",
+    "label": "aadhaar ecosystem",
+    "summary": "Manifest for aadhaar ecosystem, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/aadhaar-ecosystem",
+    "childIds": [
+      "aadhaar-ecosystem"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      2009,
+      2009
+    ]
+  },
+  "vault/countries/india/events/chandrayaan-3-2023": {
+    "id": "vault/countries/india/events/chandrayaan-3-2023",
+    "label": "chandrayaan 3 2023",
+    "summary": "Manifest for chandrayaan 3 2023, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/chandrayaan-3-2023",
+    "childIds": [
+      "chandrayaan-3-2023"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2023,
+      2023
+    ]
+  },
+  "vault/countries/india/events/covid-india-2020": {
+    "id": "vault/countries/india/events/covid-india-2020",
+    "label": "covid india 2020",
+    "summary": "Manifest for covid india 2020, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/covid-india-2020",
+    "childIds": [
+      "covid-india-2020"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2020,
+      2022
+    ]
+  },
+  "vault/countries/india/events/aadhaar-act-2016": {
+    "id": "vault/countries/india/events/aadhaar-act-2016",
+    "label": "aadhaar act 2016",
+    "summary": "Manifest for aadhaar act 2016, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/aadhaar-act-2016",
+    "childIds": [
+      "aadhaar-act-2016"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2016,
+      2016
+    ]
+  },
+  "vault/countries/india/years/year-1947": {
+    "id": "vault/countries/india/years/year-1947",
+    "label": "year 1947",
+    "summary": "Manifest for year 1947, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1947",
+    "childIds": [
+      "year-1947"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1947,
+      1947
+    ]
+  },
+  "vault/countries/india/people/nandan-nilekani": {
+    "id": "vault/countries/india/people/nandan-nilekani",
+    "label": "nandan nilekani",
+    "summary": "Manifest for nandan nilekani, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/nandan-nilekani",
+    "childIds": [
+      "nandan-nilekani"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1955,
+      1955
+    ]
+  },
+  "vault/countries/india/concepts/nonalignment": {
+    "id": "vault/countries/india/concepts/nonalignment",
+    "label": "nonalignment",
+    "summary": "Manifest for nonalignment, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/nonalignment",
+    "childIds": [
+      "nonalignment"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1947,
+      1947
+    ]
+  },
+  "vault/countries/india/events/pokhran-ii-1998": {
+    "id": "vault/countries/india/events/pokhran-ii-1998",
+    "label": "pokhran ii 1998",
+    "summary": "Manifest for pokhran ii 1998, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/pokhran-ii-1998",
+    "childIds": [
+      "pokhran-ii-1998"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1998,
+      1998
+    ]
+  },
+  "vault/countries/india/orgs/niti-aayog": {
+    "id": "vault/countries/india/orgs/niti-aayog",
+    "label": "niti aayog",
+    "summary": "Manifest for niti aayog, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/niti-aayog",
+    "childIds": [
+      "niti-aayog"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      2015,
+      2015
+    ]
+  },
+  "vault/countries/india/events/quit-india-1942": {
+    "id": "vault/countries/india/events/quit-india-1942",
+    "label": "quit india 1942",
+    "summary": "Manifest for quit india 1942, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/quit-india-1942",
+    "childIds": [
+      "quit-india-1942"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1942,
+      1942
+    ]
+  },
+  "vault/countries/india/orgs/gst-council": {
+    "id": "vault/countries/india/orgs/gst-council",
+    "label": "gst council",
+    "summary": "Manifest for gst council, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/gst-council",
+    "childIds": [
+      "gst-council"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      2016,
+      2016
+    ]
+  },
+  "vault/countries/india/concepts/hindu-nationalism": {
+    "id": "vault/countries/india/concepts/hindu-nationalism",
+    "label": "hindu nationalism",
+    "summary": "Manifest for hindu nationalism, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/hindu-nationalism",
+    "childIds": [
+      "hindu-nationalism"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1925,
+      1925
+    ]
+  },
+  "vault/countries/india/events/janata-victory-1977": {
+    "id": "vault/countries/india/events/janata-victory-1977",
+    "label": "janata victory 1977",
+    "summary": "Manifest for janata victory 1977, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/janata-victory-1977",
+    "childIds": [
+      "janata-victory-1977"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1977,
+      1977
+    ]
+  },
+  "vault/countries/india/orgs/reserve-bank-of-india": {
+    "id": "vault/countries/india/orgs/reserve-bank-of-india",
+    "label": "reserve bank of india",
+    "summary": "Manifest for reserve bank of india, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/reserve-bank-of-india",
+    "childIds": [
+      "reserve-bank-of-india"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1935,
+      1935
+    ]
+  },
+  "vault/countries/india/years/year-2016": {
+    "id": "vault/countries/india/years/year-2016",
+    "label": "year 2016",
+    "summary": "Manifest for year 2016, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2016",
+    "childIds": [
+      "year-2016"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2016,
+      2016
+    ]
+  },
+  "vault/countries/india/orgs/rss": {
+    "id": "vault/countries/india/orgs/rss",
+    "label": "rss",
+    "summary": "Manifest for rss, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/rss",
+    "childIds": [
+      "rss"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1925,
+      1925
+    ]
+  },
+  "vault/countries/india/events/lucknow-pact-1916": {
+    "id": "vault/countries/india/events/lucknow-pact-1916",
+    "label": "lucknow pact 1916",
+    "summary": "Manifest for lucknow pact 1916, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/lucknow-pact-1916",
+    "childIds": [
+      "lucknow-pact-1916"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1916,
+      1916
+    ]
+  },
+  "vault/countries/india/places/delhi": {
+    "id": "vault/countries/india/places/delhi",
+    "label": "delhi",
+    "summary": "Manifest for delhi, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/delhi",
+    "childIds": [
+      "delhi"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1803,
+      1803
+    ]
+  },
+  "vault/countries/india/concepts/green-revolution": {
+    "id": "vault/countries/india/concepts/green-revolution",
+    "label": "green revolution",
+    "summary": "Manifest for green revolution, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/green-revolution",
+    "childIds": [
+      "green-revolution"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1965,
+      1985
+    ]
+  },
+  "vault/countries/india/orgs/constituent-assembly": {
+    "id": "vault/countries/india/orgs/constituent-assembly",
+    "label": "constituent assembly",
+    "summary": "Manifest for constituent assembly, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/constituent-assembly",
+    "childIds": [
+      "constituent-assembly"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1946,
+      1950
+    ]
+  },
+  "vault/countries/india/places/bengal": {
+    "id": "vault/countries/india/places/bengal",
+    "label": "bengal",
+    "summary": "Manifest for bengal, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/bengal",
+    "childIds": [
+      "bengal"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1757,
+      1757
+    ]
+  },
+  "vault/countries/india/orgs/all-india-muslim-league": {
+    "id": "vault/countries/india/orgs/all-india-muslim-league",
+    "label": "all india muslim league",
+    "summary": "Manifest for all india muslim league, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/all-india-muslim-league",
+    "childIds": [
+      "all-india-muslim-league"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1906,
+      1947
+    ]
+  },
+  "vault/countries/india/orgs/planning-commission": {
+    "id": "vault/countries/india/orgs/planning-commission",
+    "label": "planning commission",
+    "summary": "Manifest for planning commission, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/planning-commission",
+    "childIds": [
+      "planning-commission"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1950,
+      2014
+    ]
+  },
+  "vault/countries/india/years/year-1950": {
+    "id": "vault/countries/india/years/year-1950",
+    "label": "year 1950",
+    "summary": "Manifest for year 1950, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1950",
+    "childIds": [
+      "year-1950"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1950,
+      1950
+    ]
+  },
+  "vault/countries/india/concepts/nuclear-deterrence": {
+    "id": "vault/countries/india/concepts/nuclear-deterrence",
+    "label": "nuclear deterrence",
+    "summary": "Manifest for nuclear deterrence, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/nuclear-deterrence",
+    "childIds": [
+      "nuclear-deterrence"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1974,
+      1974
+    ]
+  },
+  "vault/countries/india/events/transfer-to-crown-1858": {
+    "id": "vault/countries/india/events/transfer-to-crown-1858",
+    "label": "transfer to crown 1858",
+    "summary": "Manifest for transfer to crown 1858, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/transfer-to-crown-1858",
+    "childIds": [
+      "transfer-to-crown-1858"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1858,
+      1858
+    ]
+  },
+  "vault/countries/india/events/first-general-election-1951": {
+    "id": "vault/countries/india/events/first-general-election-1951",
+    "label": "first general election 1951",
+    "summary": "Manifest for first general election 1951, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/first-general-election-1951",
+    "childIds": [
+      "first-general-election-1951"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1951,
+      1952
+    ]
+  },
+  "vault/countries/india/concepts/secularism": {
+    "id": "vault/countries/india/concepts/secularism",
+    "label": "secularism",
+    "summary": "Manifest for secularism, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/secularism",
+    "childIds": [
+      "secularism"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1947,
+      1947
+    ]
+  },
+  "vault/countries/india/concepts/coalition-politics": {
+    "id": "vault/countries/india/concepts/coalition-politics",
+    "label": "coalition politics",
+    "summary": "Manifest for coalition politics, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/coalition-politics",
+    "childIds": [
+      "coalition-politics"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1977,
+      1977
+    ]
+  },
+  "vault/countries/india/events/green-revolution-rollout-1965": {
+    "id": "vault/countries/india/events/green-revolution-rollout-1965",
+    "label": "green revolution rollout 1965",
+    "summary": "Manifest for green revolution rollout 1965, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/green-revolution-rollout-1965",
+    "childIds": [
+      "green-revolution-rollout-1965"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1965,
+      1980
+    ]
+  },
+  "vault/countries/india/years/year-2014": {
+    "id": "vault/countries/india/years/year-2014",
+    "label": "year 2014",
+    "summary": "Manifest for year 2014, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2014",
+    "childIds": [
+      "year-2014"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2014,
+      2014
+    ]
+  },
+  "vault/countries/india/events/princely-state-integration-1948": {
+    "id": "vault/countries/india/events/princely-state-integration-1948",
+    "label": "princely state integration 1948",
+    "summary": "Manifest for princely state integration 1948, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/princely-state-integration-1948",
+    "childIds": [
+      "princely-state-integration-1948"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1948,
+      1948
+    ]
+  },
+  "vault/countries/india/people/s-jaishankar": {
+    "id": "vault/countries/india/people/s-jaishankar",
+    "label": "s jaishankar",
+    "summary": "Manifest for s jaishankar, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/s-jaishankar",
+    "childIds": [
+      "s-jaishankar"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1955,
+      1955
+    ]
+  },
+  "vault/countries/india/events/telecom-modernization-1980s": {
+    "id": "vault/countries/india/events/telecom-modernization-1980s",
+    "label": "telecom modernization 1980s",
+    "summary": "Manifest for telecom modernization 1980s, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/telecom-modernization-1980s",
+    "childIds": [
+      "telecom-modernization-1980s"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1985,
+      1990
+    ]
+  },
+  "vault/countries/india/concepts/swaraj": {
+    "id": "vault/countries/india/concepts/swaraj",
+    "label": "swaraj",
+    "summary": "Manifest for swaraj, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/swaraj",
+    "childIds": [
+      "swaraj"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1906,
+      1906
+    ]
+  },
+  "vault/countries/india/places/amritsar": {
+    "id": "vault/countries/india/places/amritsar",
+    "label": "amritsar",
+    "summary": "Manifest for amritsar, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/amritsar",
+    "childIds": [
+      "amritsar"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1577,
+      1577
+    ]
+  },
+  "vault/countries/india/orgs/british-raj": {
+    "id": "vault/countries/india/orgs/british-raj",
+    "label": "british raj",
+    "summary": "Manifest for british raj, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/british-raj",
+    "childIds": [
+      "british-raj"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1858,
+      1947
+    ]
+  },
+  "vault/countries/india/orgs/janata-party": {
+    "id": "vault/countries/india/orgs/janata-party",
+    "label": "janata party",
+    "summary": "Manifest for janata party, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/janata-party",
+    "childIds": [
+      "janata-party"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1977,
+      1988
+    ]
+  },
+  "vault/countries/india/places/chandigarh": {
+    "id": "vault/countries/india/places/chandigarh",
+    "label": "chandigarh",
+    "summary": "Manifest for chandigarh, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/chandigarh",
+    "childIds": [
+      "chandigarh"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1953,
+      1953
+    ]
+  },
+  "vault/countries/india/concepts/liberalization": {
+    "id": "vault/countries/india/concepts/liberalization",
+    "label": "liberalization",
+    "summary": "Manifest for liberalization, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/liberalization",
+    "childIds": [
+      "liberalization"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1991,
+      1991
+    ]
+  },
+  "vault/countries/india/events/jallianwala-bagh-1919": {
+    "id": "vault/countries/india/events/jallianwala-bagh-1919",
+    "label": "jallianwala bagh 1919",
+    "summary": "Manifest for jallianwala bagh 1919, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/jallianwala-bagh-1919",
+    "childIds": [
+      "jallianwala-bagh-1919"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1919,
+      1919
+    ]
+  },
+  "vault/countries/india/eras/liberalization-1991-2004": {
+    "id": "vault/countries/india/eras/liberalization-1991-2004",
+    "label": "liberalization 1991 2004",
+    "summary": "Manifest for liberalization 1991 2004, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/eras/liberalization-1991-2004",
+    "childIds": [
+      "liberalization-1991-2004"
+    ],
+    "typeCounts": {
+      "era": 1
+    },
+    "yearRange": [
+      1991,
+      2004
+    ]
+  },
+  "vault/countries/india/people/sardar-patel": {
+    "id": "vault/countries/india/people/sardar-patel",
+    "label": "sardar patel",
+    "summary": "Manifest for sardar patel, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/sardar-patel",
+    "childIds": [
+      "sardar-patel"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1875,
+      1950
+    ]
+  },
+  "vault/countries/india/events/states-reorganisation-1956": {
+    "id": "vault/countries/india/events/states-reorganisation-1956",
+    "label": "states reorganisation 1956",
+    "summary": "Manifest for states reorganisation 1956, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/states-reorganisation-1956",
+    "childIds": [
+      "states-reorganisation-1956"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1956,
+      1956
+    ]
+  },
+  "vault/countries/india/people/pv-narasimha-rao": {
+    "id": "vault/countries/india/people/pv-narasimha-rao",
+    "label": "pv narasimha rao",
+    "summary": "Manifest for pv narasimha rao, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/pv-narasimha-rao",
+    "childIds": [
+      "pv-narasimha-rao"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1921,
+      2004
+    ]
+  },
+  "vault/countries/india/events/partition-of-bengal-1905": {
+    "id": "vault/countries/india/events/partition-of-bengal-1905",
+    "label": "partition of bengal 1905",
+    "summary": "Manifest for partition of bengal 1905, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/partition-of-bengal-1905",
+    "childIds": [
+      "partition-of-bengal-1905"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1905,
+      1905
+    ]
+  },
+  "vault/countries/india/years/year-2020": {
+    "id": "vault/countries/india/years/year-2020",
+    "label": "year 2020",
+    "summary": "Manifest for year 2020, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2020",
+    "childIds": [
+      "year-2020"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2020,
+      2020
+    ]
+  },
+  "vault/countries/india/events/operation-blue-star-1984": {
+    "id": "vault/countries/india/events/operation-blue-star-1984",
+    "label": "operation blue star 1984",
+    "summary": "Manifest for operation blue star 1984, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/operation-blue-star-1984",
+    "childIds": [
+      "operation-blue-star-1984"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1984,
+      1984
+    ]
+  },
+  "vault/countries/india/events/upa-victory-2004": {
+    "id": "vault/countries/india/events/upa-victory-2004",
+    "label": "upa victory 2004",
+    "summary": "Manifest for upa victory 2004, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/upa-victory-2004",
+    "childIds": [
+      "upa-victory-2004"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2004,
+      2004
+    ]
+  },
+  "vault/countries/india/events/government-of-india-act-1935": {
+    "id": "vault/countries/india/events/government-of-india-act-1935",
+    "label": "government of india act 1935",
+    "summary": "Manifest for government of india act 1935, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/government-of-india-act-1935",
+    "childIds": [
+      "government-of-india-act-1935"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1935,
+      1935
+    ]
+  },
+  "vault/countries/india/orgs/non-aligned-movement": {
+    "id": "vault/countries/india/orgs/non-aligned-movement",
+    "label": "non aligned movement",
+    "summary": "Manifest for non aligned movement, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/non-aligned-movement",
+    "childIds": [
+      "non-aligned-movement"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      1961,
+      1961
+    ]
+  },
+  "vault/countries/india/events/rti-act-2005": {
+    "id": "vault/countries/india/events/rti-act-2005",
+    "label": "rti act 2005",
+    "summary": "Manifest for rti act 2005, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/rti-act-2005",
+    "childIds": [
+      "rti-act-2005"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2005,
+      2005
+    ]
+  },
+  "vault/countries/india/people/vikram-sarabhai": {
+    "id": "vault/countries/india/people/vikram-sarabhai",
+    "label": "vikram sarabhai",
+    "summary": "Manifest for vikram sarabhai, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/vikram-sarabhai",
+    "childIds": [
+      "vikram-sarabhai"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1919,
+      1971
+    ]
+  },
+  "vault/countries/india/people/apj-abdul-kalam": {
+    "id": "vault/countries/india/people/apj-abdul-kalam",
+    "label": "apj abdul kalam",
+    "summary": "Manifest for apj abdul kalam, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/apj-abdul-kalam",
+    "childIds": [
+      "apj-abdul-kalam"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1931,
+      2015
+    ]
+  },
+  "vault/countries/india/people/lal-bahadur-shastri": {
+    "id": "vault/countries/india/people/lal-bahadur-shastri",
+    "label": "lal bahadur shastri",
+    "summary": "Manifest for lal bahadur shastri, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/lal-bahadur-shastri",
+    "childIds": [
+      "lal-bahadur-shastri"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1904,
+      1966
+    ]
+  },
+  "vault/countries/india/events/golden-quadrilateral-2001": {
+    "id": "vault/countries/india/events/golden-quadrilateral-2001",
+    "label": "golden quadrilateral 2001",
+    "summary": "Manifest for golden quadrilateral 2001, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/golden-quadrilateral-2001",
+    "childIds": [
+      "golden-quadrilateral-2001"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2001,
+      2001
+    ]
+  },
+  "vault/countries/india/people/rajiv-gandhi": {
+    "id": "vault/countries/india/people/rajiv-gandhi",
+    "label": "rajiv gandhi",
+    "summary": "Manifest for rajiv gandhi, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/rajiv-gandhi",
+    "childIds": [
+      "rajiv-gandhi"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1944,
+      1991
+    ]
+  },
+  "vault/countries/india/orgs/brics": {
+    "id": "vault/countries/india/orgs/brics",
+    "label": "brics",
+    "summary": "Manifest for brics, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/orgs/brics",
+    "childIds": [
+      "brics"
+    ],
+    "typeCounts": {
+      "org": 1
+    },
+    "yearRange": [
+      2009,
+      2009
+    ]
+  },
+  "vault/countries/india/places/kashmir": {
+    "id": "vault/countries/india/places/kashmir",
+    "label": "kashmir",
+    "summary": "Manifest for kashmir, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/kashmir",
+    "childIds": [
+      "kashmir"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1846,
+      1846
+    ]
+  },
+  "vault/countries/india/places/hyderabad": {
+    "id": "vault/countries/india/places/hyderabad",
+    "label": "hyderabad",
+    "summary": "Manifest for hyderabad, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/hyderabad",
+    "childIds": [
+      "hyderabad"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1591,
+      1591
+    ]
+  },
+  "vault/countries/india/years/year-1991": {
+    "id": "vault/countries/india/years/year-1991",
+    "label": "year 1991",
+    "summary": "Manifest for year 1991, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1991",
+    "childIds": [
+      "year-1991"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1991,
+      1991
+    ]
+  },
+  "vault/countries/india/concepts/linguistic-states": {
+    "id": "vault/countries/india/concepts/linguistic-states",
+    "label": "linguistic states",
+    "summary": "Manifest for linguistic states, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/linguistic-states",
+    "childIds": [
+      "linguistic-states"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1956,
+      1956
+    ]
+  },
+  "vault/countries/india/concepts/partition-memory": {
+    "id": "vault/countries/india/concepts/partition-memory",
+    "label": "partition memory",
+    "summary": "Manifest for partition memory, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/partition-memory",
+    "childIds": [
+      "partition-memory"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1947,
+      1947
+    ]
+  },
+  "vault/countries/india/events/babri-demolition-1992": {
+    "id": "vault/countries/india/events/babri-demolition-1992",
+    "label": "babri demolition 1992",
+    "summary": "Manifest for babri demolition 1992, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/babri-demolition-1992",
+    "childIds": [
+      "babri-demolition-1992"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1992,
+      1992
+    ]
+  },
+  "vault/countries/india/years/year-2015": {
+    "id": "vault/countries/india/years/year-2015",
+    "label": "year 2015",
+    "summary": "Manifest for year 2015, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2015",
+    "childIds": [
+      "year-2015"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2015,
+      2015
+    ]
+  },
+  "vault/countries/india/years/year-2019": {
+    "id": "vault/countries/india/years/year-2019",
+    "label": "year 2019",
+    "summary": "Manifest for year 2019, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2019",
+    "childIds": [
+      "year-2019"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2019,
+      2019
+    ]
+  },
+  "vault/countries/india/years/year-2023": {
+    "id": "vault/countries/india/years/year-2023",
+    "label": "year 2023",
+    "summary": "Manifest for year 2023, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2023",
+    "childIds": [
+      "year-2023"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2023,
+      2023
+    ]
+  },
+  "vault/countries/india/years/year-2025": {
+    "id": "vault/countries/india/years/year-2025",
+    "label": "year 2025",
+    "summary": "Manifest for year 2025, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2025",
+    "childIds": [
+      "year-2025"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2025,
+      2025
+    ]
+  },
+  "vault/countries/india/events/isro-founded-1969": {
+    "id": "vault/countries/india/events/isro-founded-1969",
+    "label": "isro founded 1969",
+    "summary": "Manifest for isro founded 1969, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/isro-founded-1969",
+    "childIds": [
+      "isro-founded-1969"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1969,
+      1969
+    ]
+  },
+  "vault/countries/india/events/rss-founded-1925": {
+    "id": "vault/countries/india/events/rss-founded-1925",
+    "label": "rss founded 1925",
+    "summary": "Manifest for rss founded 1925, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/rss-founded-1925",
+    "childIds": [
+      "rss-founded-1925"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1925,
+      1925
+    ]
+  },
+  "vault/countries/india/events/indo-china-war-1962": {
+    "id": "vault/countries/india/events/indo-china-war-1962",
+    "label": "indo china war 1962",
+    "summary": "Manifest for indo china war 1962, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/indo-china-war-1962",
+    "childIds": [
+      "indo-china-war-1962"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1962,
+      1962
+    ]
+  },
+  "vault/countries/india/events/bjp-founded-1980": {
+    "id": "vault/countries/india/events/bjp-founded-1980",
+    "label": "bjp founded 1980",
+    "summary": "Manifest for bjp founded 1980, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/bjp-founded-1980",
+    "childIds": [
+      "bjp-founded-1980"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1980,
+      1980
+    ]
+  },
+  "vault/countries/india/people/bhagat-singh": {
+    "id": "vault/countries/india/people/bhagat-singh",
+    "label": "bhagat singh",
+    "summary": "Manifest for bhagat singh, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/bhagat-singh",
+    "childIds": [
+      "bhagat-singh"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1907,
+      1931
+    ]
+  },
+  "vault/countries/india/events/indo-pak-war-1965": {
+    "id": "vault/countries/india/events/indo-pak-war-1965",
+    "label": "indo pak war 1965",
+    "summary": "Manifest for indo pak war 1965, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/indo-pak-war-1965",
+    "childIds": [
+      "indo-pak-war-1965"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1965,
+      1965
+    ]
+  },
+  "vault/countries/india/people/subhas-chandra-bose": {
+    "id": "vault/countries/india/people/subhas-chandra-bose",
+    "label": "subhas chandra bose",
+    "summary": "Manifest for subhas chandra bose, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/subhas-chandra-bose",
+    "childIds": [
+      "subhas-chandra-bose"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1897,
+      1945
+    ]
+  },
+  "vault/countries/india/events/nrega-2005": {
+    "id": "vault/countries/india/events/nrega-2005",
+    "label": "nrega 2005",
+    "summary": "Manifest for nrega 2005, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/nrega-2005",
+    "childIds": [
+      "nrega-2005"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      2005,
+      2005
+    ]
+  },
+  "vault/countries/india/people/sarojini-naidu": {
+    "id": "vault/countries/india/people/sarojini-naidu",
+    "label": "sarojini naidu",
+    "summary": "Manifest for sarojini naidu, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/sarojini-naidu",
+    "childIds": [
+      "sarojini-naidu"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1879,
+      1949
+    ]
+  },
+  "vault/countries/india/places/kolkata": {
+    "id": "vault/countries/india/places/kolkata",
+    "label": "kolkata",
+    "summary": "Manifest for kolkata, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/kolkata",
+    "childIds": [
+      "kolkata"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1690,
+      1690
+    ]
+  },
+  "vault/countries/india/places/mumbai": {
+    "id": "vault/countries/india/places/mumbai",
+    "label": "mumbai",
+    "summary": "Manifest for mumbai, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/mumbai",
+    "childIds": [
+      "mumbai"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1661,
+      1661
+    ]
+  },
+  "vault/countries/india/places/lahore": {
+    "id": "vault/countries/india/places/lahore",
+    "label": "lahore",
+    "summary": "Manifest for lahore, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/lahore",
+    "childIds": [
+      "lahore"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1000,
+      1000
+    ]
+  },
+  "vault/countries/india/places/dhaka": {
+    "id": "vault/countries/india/places/dhaka",
+    "label": "dhaka",
+    "summary": "Manifest for dhaka, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/places/dhaka",
+    "childIds": [
+      "dhaka"
+    ],
+    "typeCounts": {
+      "place": 1
+    },
+    "yearRange": [
+      1608,
+      1608
+    ]
+  },
+  "vault/countries/india/people/rani-lakshmibai": {
+    "id": "vault/countries/india/people/rani-lakshmibai",
+    "label": "rani lakshmibai",
+    "summary": "Manifest for rani lakshmibai, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/rani-lakshmibai",
+    "childIds": [
+      "rani-lakshmibai"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1828,
+      1858
+    ]
+  },
+  "vault/countries/india/people/bahadur-shah-zafar": {
+    "id": "vault/countries/india/people/bahadur-shah-zafar",
+    "label": "bahadur shah zafar",
+    "summary": "Manifest for bahadur shah zafar, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/bahadur-shah-zafar",
+    "childIds": [
+      "bahadur-shah-zafar"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1775,
+      1862
+    ]
+  },
+  "vault/countries/india/people/bal-gangadhar-tilak": {
+    "id": "vault/countries/india/people/bal-gangadhar-tilak",
+    "label": "bal gangadhar tilak",
+    "summary": "Manifest for bal gangadhar tilak, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/bal-gangadhar-tilak",
+    "childIds": [
+      "bal-gangadhar-tilak"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1856,
+      1920
+    ]
+  },
+  "vault/countries/india/people/dadabhai-naoroji": {
+    "id": "vault/countries/india/people/dadabhai-naoroji",
+    "label": "dadabhai naoroji",
+    "summary": "Manifest for dadabhai naoroji, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/dadabhai-naoroji",
+    "childIds": [
+      "dadabhai-naoroji"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1825,
+      1917
+    ]
+  },
+  "vault/countries/india/years/year-2017": {
+    "id": "vault/countries/india/years/year-2017",
+    "label": "year 2017",
+    "summary": "Manifest for year 2017, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2017",
+    "childIds": [
+      "year-2017"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2017,
+      2017
+    ]
+  },
+  "vault/countries/india/years/year-2018": {
+    "id": "vault/countries/india/years/year-2018",
+    "label": "year 2018",
+    "summary": "Manifest for year 2018, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2018",
+    "childIds": [
+      "year-2018"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2018,
+      2018
+    ]
+  },
+  "vault/countries/india/years/year-2021": {
+    "id": "vault/countries/india/years/year-2021",
+    "label": "year 2021",
+    "summary": "Manifest for year 2021, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2021",
+    "childIds": [
+      "year-2021"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2021,
+      2021
+    ]
+  },
+  "vault/countries/india/years/year-2022": {
+    "id": "vault/countries/india/years/year-2022",
+    "label": "year 2022",
+    "summary": "Manifest for year 2022, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2022",
+    "childIds": [
+      "year-2022"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2022,
+      2022
+    ]
+  },
+  "vault/countries/india/years/year-2024": {
+    "id": "vault/countries/india/years/year-2024",
+    "label": "year 2024",
+    "summary": "Manifest for year 2024, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2024",
+    "childIds": [
+      "year-2024"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2024,
+      2024
+    ]
+  },
+  "vault/countries/india/events/pokhran-i-1974": {
+    "id": "vault/countries/india/events/pokhran-i-1974",
+    "label": "pokhran i 1974",
+    "summary": "Manifest for pokhran i 1974, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/pokhran-i-1974",
+    "childIds": [
+      "pokhran-i-1974"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1974,
+      1974
+    ]
+  },
+  "vault/countries/india/people/gopal-krishna-gokhale": {
+    "id": "vault/countries/india/people/gopal-krishna-gokhale",
+    "label": "gopal krishna gokhale",
+    "summary": "Manifest for gopal krishna gokhale, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/gopal-krishna-gokhale",
+    "childIds": [
+      "gopal-krishna-gokhale"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1866,
+      1915
+    ]
+  },
+  "vault/countries/india/people/homi-bhabha": {
+    "id": "vault/countries/india/people/homi-bhabha",
+    "label": "homi bhabha",
+    "summary": "Manifest for homi bhabha, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/homi-bhabha",
+    "childIds": [
+      "homi-bhabha"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1909,
+      1966
+    ]
+  },
+  "vault/countries/india/concepts/planned-economy": {
+    "id": "vault/countries/india/concepts/planned-economy",
+    "label": "planned economy",
+    "summary": "Manifest for planned economy, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/planned-economy",
+    "childIds": [
+      "planned-economy"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1950,
+      1991
+    ]
+  },
+  "vault/countries/india/people/verghese-kurien": {
+    "id": "vault/countries/india/people/verghese-kurien",
+    "label": "verghese kurien",
+    "summary": "Manifest for verghese kurien, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/people/verghese-kurien",
+    "childIds": [
+      "verghese-kurien"
+    ],
+    "typeCounts": {
+      "person": 1
+    },
+    "yearRange": [
+      1921,
+      2012
+    ]
+  },
+  "vault/countries/india/years/year-1858": {
+    "id": "vault/countries/india/years/year-1858",
+    "label": "year 1858",
+    "summary": "Manifest for year 1858, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1858",
+    "childIds": [
+      "year-1858"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1858,
+      1858
+    ]
+  },
+  "vault/countries/india/years/year-1885": {
+    "id": "vault/countries/india/years/year-1885",
+    "label": "year 1885",
+    "summary": "Manifest for year 1885, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1885",
+    "childIds": [
+      "year-1885"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1885,
+      1885
+    ]
+  },
+  "vault/countries/india/years/year-1919": {
+    "id": "vault/countries/india/years/year-1919",
+    "label": "year 1919",
+    "summary": "Manifest for year 1919, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1919",
+    "childIds": [
+      "year-1919"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1919,
+      1919
+    ]
+  },
+  "vault/countries/india/years/year-1948": {
+    "id": "vault/countries/india/years/year-1948",
+    "label": "year 1948",
+    "summary": "Manifest for year 1948, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1948",
+    "childIds": [
+      "year-1948"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1948,
+      1948
+    ]
+  },
+  "vault/countries/india/years/year-1977": {
+    "id": "vault/countries/india/years/year-1977",
+    "label": "year 1977",
+    "summary": "Manifest for year 1977, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1977",
+    "childIds": [
+      "year-1977"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1977,
+      1977
+    ]
+  },
+  "vault/countries/india/years/year-2004": {
+    "id": "vault/countries/india/years/year-2004",
+    "label": "year 2004",
+    "summary": "Manifest for year 2004, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2004",
+    "childIds": [
+      "year-2004"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2004,
+      2004
+    ]
+  },
+  "vault/countries/india/years/year-2009": {
+    "id": "vault/countries/india/years/year-2009",
+    "label": "year 2009",
+    "summary": "Manifest for year 2009, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2009",
+    "childIds": [
+      "year-2009"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2009,
+      2009
+    ]
+  },
+  "vault/countries/india/events/bhopal-disaster-1984": {
+    "id": "vault/countries/india/events/bhopal-disaster-1984",
+    "label": "bhopal disaster 1984",
+    "summary": "Manifest for bhopal disaster 1984, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/events/bhopal-disaster-1984",
+    "childIds": [
+      "bhopal-disaster-1984"
+    ],
+    "typeCounts": {
+      "event": 1
+    },
+    "yearRange": [
+      1984,
+      1984
+    ]
+  },
+  "vault/countries/india/concepts/emergency-rule": {
+    "id": "vault/countries/india/concepts/emergency-rule",
+    "label": "emergency rule",
+    "summary": "Manifest for emergency rule, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/concepts/emergency-rule",
+    "childIds": [
+      "emergency-rule"
+    ],
+    "typeCounts": {
+      "concept": 1
+    },
+    "yearRange": [
+      1975,
+      1975
+    ]
+  },
+  "vault/countries/india/years/year-1857": {
+    "id": "vault/countries/india/years/year-1857",
+    "label": "year 1857",
+    "summary": "Manifest for year 1857, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1857",
+    "childIds": [
+      "year-1857"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1857,
+      1857
+    ]
+  },
+  "vault/countries/india/years/year-1925": {
+    "id": "vault/countries/india/years/year-1925",
+    "label": "year 1925",
+    "summary": "Manifest for year 1925, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1925",
+    "childIds": [
+      "year-1925"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1925,
+      1925
+    ]
+  },
+  "vault/countries/india/years/year-1956": {
+    "id": "vault/countries/india/years/year-1956",
+    "label": "year 1956",
+    "summary": "Manifest for year 1956, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1956",
+    "childIds": [
+      "year-1956"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1956,
+      1956
+    ]
+  },
+  "vault/countries/india/years/year-1964": {
+    "id": "vault/countries/india/years/year-1964",
+    "label": "year 1964",
+    "summary": "Manifest for year 1964, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1964",
+    "childIds": [
+      "year-1964"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1964,
+      1964
+    ]
+  },
+  "vault/countries/india/years/year-1965": {
+    "id": "vault/countries/india/years/year-1965",
+    "label": "year 1965",
+    "summary": "Manifest for year 1965, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1965",
+    "childIds": [
+      "year-1965"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1965,
+      1965
+    ]
+  },
+  "vault/countries/india/years/year-1980": {
+    "id": "vault/countries/india/years/year-1980",
+    "label": "year 1980",
+    "summary": "Manifest for year 1980, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1980",
+    "childIds": [
+      "year-1980"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1980,
+      1980
+    ]
+  },
+  "vault/countries/india/years/year-1984": {
+    "id": "vault/countries/india/years/year-1984",
+    "label": "year 1984",
+    "summary": "Manifest for year 1984, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1984",
+    "childIds": [
+      "year-1984"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1984,
+      1984
+    ]
+  },
+  "vault/countries/india/years/year-1906": {
+    "id": "vault/countries/india/years/year-1906",
+    "label": "year 1906",
+    "summary": "Manifest for year 1906, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1906",
+    "childIds": [
+      "year-1906"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1906,
+      1906
+    ]
+  },
+  "vault/countries/india/years/year-1917": {
+    "id": "vault/countries/india/years/year-1917",
+    "label": "year 1917",
+    "summary": "Manifest for year 1917, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1917",
+    "childIds": [
+      "year-1917"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1917,
+      1917
+    ]
+  },
+  "vault/countries/india/years/year-1920": {
+    "id": "vault/countries/india/years/year-1920",
+    "label": "year 1920",
+    "summary": "Manifest for year 1920, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1920",
+    "childIds": [
+      "year-1920"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1920,
+      1920
+    ]
+  },
+  "vault/countries/india/years/year-1921": {
+    "id": "vault/countries/india/years/year-1921",
+    "label": "year 1921",
+    "summary": "Manifest for year 1921, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1921",
+    "childIds": [
+      "year-1921"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1921,
+      1921
+    ]
+  },
+  "vault/countries/india/years/year-1931": {
+    "id": "vault/countries/india/years/year-1931",
+    "label": "year 1931",
+    "summary": "Manifest for year 1931, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1931",
+    "childIds": [
+      "year-1931"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1931,
+      1931
+    ]
+  },
+  "vault/countries/india/years/year-1935": {
+    "id": "vault/countries/india/years/year-1935",
+    "label": "year 1935",
+    "summary": "Manifest for year 1935, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1935",
+    "childIds": [
+      "year-1935"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1935,
+      1935
+    ]
+  },
+  "vault/countries/india/years/year-1946": {
+    "id": "vault/countries/india/years/year-1946",
+    "label": "year 1946",
+    "summary": "Manifest for year 1946, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1946",
+    "childIds": [
+      "year-1946"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1946,
+      1946
+    ]
+  },
+  "vault/countries/india/years/year-1955": {
+    "id": "vault/countries/india/years/year-1955",
+    "label": "year 1955",
+    "summary": "Manifest for year 1955, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1955",
+    "childIds": [
+      "year-1955"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1955,
+      1955
+    ]
+  },
+  "vault/countries/india/years/year-1966": {
+    "id": "vault/countries/india/years/year-1966",
+    "label": "year 1966",
+    "summary": "Manifest for year 1966, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1966",
+    "childIds": [
+      "year-1966"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1966,
+      1966
+    ]
+  },
+  "vault/countries/india/years/year-1969": {
+    "id": "vault/countries/india/years/year-1969",
+    "label": "year 1969",
+    "summary": "Manifest for year 1969, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1969",
+    "childIds": [
+      "year-1969"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1969,
+      1969
+    ]
+  },
+  "vault/countries/india/years/year-1971": {
+    "id": "vault/countries/india/years/year-1971",
+    "label": "year 1971",
+    "summary": "Manifest for year 1971, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1971",
+    "childIds": [
+      "year-1971"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1971,
+      1971
+    ]
+  },
+  "vault/countries/india/years/year-1974": {
+    "id": "vault/countries/india/years/year-1974",
+    "label": "year 1974",
+    "summary": "Manifest for year 1974, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1974",
+    "childIds": [
+      "year-1974"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1974,
+      1974
+    ]
+  },
+  "vault/countries/india/years/year-1975": {
+    "id": "vault/countries/india/years/year-1975",
+    "label": "year 1975",
+    "summary": "Manifest for year 1975, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1975",
+    "childIds": [
+      "year-1975"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1975,
+      1975
+    ]
+  },
+  "vault/countries/india/years/year-1985": {
+    "id": "vault/countries/india/years/year-1985",
+    "label": "year 1985",
+    "summary": "Manifest for year 1985, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1985",
+    "childIds": [
+      "year-1985"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1985,
+      1985
+    ]
+  },
+  "vault/countries/india/years/year-2005": {
+    "id": "vault/countries/india/years/year-2005",
+    "label": "year 2005",
+    "summary": "Manifest for year 2005, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2005",
+    "childIds": [
+      "year-2005"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2005,
+      2005
+    ]
+  },
+  "vault/countries/india/years/year-1000": {
+    "id": "vault/countries/india/years/year-1000",
+    "label": "year 1000",
+    "summary": "Manifest for year 1000, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1000",
+    "childIds": [
+      "year-1000"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1000,
+      1000
+    ]
+  },
+  "vault/countries/india/years/year-1577": {
+    "id": "vault/countries/india/years/year-1577",
+    "label": "year 1577",
+    "summary": "Manifest for year 1577, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1577",
+    "childIds": [
+      "year-1577"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1577,
+      1577
+    ]
+  },
+  "vault/countries/india/years/year-1591": {
+    "id": "vault/countries/india/years/year-1591",
+    "label": "year 1591",
+    "summary": "Manifest for year 1591, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1591",
+    "childIds": [
+      "year-1591"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1591,
+      1591
+    ]
+  },
+  "vault/countries/india/years/year-1608": {
+    "id": "vault/countries/india/years/year-1608",
+    "label": "year 1608",
+    "summary": "Manifest for year 1608, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1608",
+    "childIds": [
+      "year-1608"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1608,
+      1608
+    ]
+  },
+  "vault/countries/india/years/year-1661": {
+    "id": "vault/countries/india/years/year-1661",
+    "label": "year 1661",
+    "summary": "Manifest for year 1661, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1661",
+    "childIds": [
+      "year-1661"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1661,
+      1661
+    ]
+  },
+  "vault/countries/india/years/year-1690": {
+    "id": "vault/countries/india/years/year-1690",
+    "label": "year 1690",
+    "summary": "Manifest for year 1690, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1690",
+    "childIds": [
+      "year-1690"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1690,
+      1690
+    ]
+  },
+  "vault/countries/india/years/year-1757": {
+    "id": "vault/countries/india/years/year-1757",
+    "label": "year 1757",
+    "summary": "Manifest for year 1757, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1757",
+    "childIds": [
+      "year-1757"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1757,
+      1757
+    ]
+  },
+  "vault/countries/india/years/year-1775": {
+    "id": "vault/countries/india/years/year-1775",
+    "label": "year 1775",
+    "summary": "Manifest for year 1775, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1775",
+    "childIds": [
+      "year-1775"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1775,
+      1775
+    ]
+  },
+  "vault/countries/india/years/year-1803": {
+    "id": "vault/countries/india/years/year-1803",
+    "label": "year 1803",
+    "summary": "Manifest for year 1803, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1803",
+    "childIds": [
+      "year-1803"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1803,
+      1803
+    ]
+  },
+  "vault/countries/india/years/year-1825": {
+    "id": "vault/countries/india/years/year-1825",
+    "label": "year 1825",
+    "summary": "Manifest for year 1825, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1825",
+    "childIds": [
+      "year-1825"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1825,
+      1825
+    ]
+  },
+  "vault/countries/india/years/year-1828": {
+    "id": "vault/countries/india/years/year-1828",
+    "label": "year 1828",
+    "summary": "Manifest for year 1828, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1828",
+    "childIds": [
+      "year-1828"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1828,
+      1828
+    ]
+  },
+  "vault/countries/india/years/year-1846": {
+    "id": "vault/countries/india/years/year-1846",
+    "label": "year 1846",
+    "summary": "Manifest for year 1846, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1846",
+    "childIds": [
+      "year-1846"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1846,
+      1846
+    ]
+  },
+  "vault/countries/india/years/year-1849": {
+    "id": "vault/countries/india/years/year-1849",
+    "label": "year 1849",
+    "summary": "Manifest for year 1849, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1849",
+    "childIds": [
+      "year-1849"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1849,
+      1849
+    ]
+  },
+  "vault/countries/india/years/year-1856": {
+    "id": "vault/countries/india/years/year-1856",
+    "label": "year 1856",
+    "summary": "Manifest for year 1856, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1856",
+    "childIds": [
+      "year-1856"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1856,
+      1856
+    ]
+  },
+  "vault/countries/india/years/year-1862": {
+    "id": "vault/countries/india/years/year-1862",
+    "label": "year 1862",
+    "summary": "Manifest for year 1862, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1862",
+    "childIds": [
+      "year-1862"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1862,
+      1862
+    ]
+  },
+  "vault/countries/india/years/year-1866": {
+    "id": "vault/countries/india/years/year-1866",
+    "label": "year 1866",
+    "summary": "Manifest for year 1866, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1866",
+    "childIds": [
+      "year-1866"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1866,
+      1866
+    ]
+  },
+  "vault/countries/india/years/year-1869": {
+    "id": "vault/countries/india/years/year-1869",
+    "label": "year 1869",
+    "summary": "Manifest for year 1869, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1869",
+    "childIds": [
+      "year-1869"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1869,
+      1869
+    ]
+  },
+  "vault/countries/india/years/year-1875": {
+    "id": "vault/countries/india/years/year-1875",
+    "label": "year 1875",
+    "summary": "Manifest for year 1875, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1875",
+    "childIds": [
+      "year-1875"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1875,
+      1875
+    ]
+  },
+  "vault/countries/india/years/year-1876": {
+    "id": "vault/countries/india/years/year-1876",
+    "label": "year 1876",
+    "summary": "Manifest for year 1876, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1876",
+    "childIds": [
+      "year-1876"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1876,
+      1876
+    ]
+  },
+  "vault/countries/india/years/year-1879": {
+    "id": "vault/countries/india/years/year-1879",
+    "label": "year 1879",
+    "summary": "Manifest for year 1879, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1879",
+    "childIds": [
+      "year-1879"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1879,
+      1879
+    ]
+  },
+  "vault/countries/india/years/year-1889": {
+    "id": "vault/countries/india/years/year-1889",
+    "label": "year 1889",
+    "summary": "Manifest for year 1889, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1889",
+    "childIds": [
+      "year-1889"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1889,
+      1889
+    ]
+  },
+  "vault/countries/india/years/year-1891": {
+    "id": "vault/countries/india/years/year-1891",
+    "label": "year 1891",
+    "summary": "Manifest for year 1891, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1891",
+    "childIds": [
+      "year-1891"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1891,
+      1891
+    ]
+  },
+  "vault/countries/india/years/year-1897": {
+    "id": "vault/countries/india/years/year-1897",
+    "label": "year 1897",
+    "summary": "Manifest for year 1897, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1897",
+    "childIds": [
+      "year-1897"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1897,
+      1897
+    ]
+  },
+  "vault/countries/india/years/year-1904": {
+    "id": "vault/countries/india/years/year-1904",
+    "label": "year 1904",
+    "summary": "Manifest for year 1904, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1904",
+    "childIds": [
+      "year-1904"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1904,
+      1904
+    ]
+  },
+  "vault/countries/india/years/year-1905": {
+    "id": "vault/countries/india/years/year-1905",
+    "label": "year 1905",
+    "summary": "Manifest for year 1905, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1905",
+    "childIds": [
+      "year-1905"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1905,
+      1905
+    ]
+  },
+  "vault/countries/india/years/year-1907": {
+    "id": "vault/countries/india/years/year-1907",
+    "label": "year 1907",
+    "summary": "Manifest for year 1907, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1907",
+    "childIds": [
+      "year-1907"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1907,
+      1907
+    ]
+  },
+  "vault/countries/india/years/year-1909": {
+    "id": "vault/countries/india/years/year-1909",
+    "label": "year 1909",
+    "summary": "Manifest for year 1909, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1909",
+    "childIds": [
+      "year-1909"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1909,
+      1909
+    ]
+  },
+  "vault/countries/india/years/year-1915": {
+    "id": "vault/countries/india/years/year-1915",
+    "label": "year 1915",
+    "summary": "Manifest for year 1915, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1915",
+    "childIds": [
+      "year-1915"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1915,
+      1915
+    ]
+  },
+  "vault/countries/india/years/year-1916": {
+    "id": "vault/countries/india/years/year-1916",
+    "label": "year 1916",
+    "summary": "Manifest for year 1916, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1916",
+    "childIds": [
+      "year-1916"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1916,
+      1916
+    ]
+  },
+  "vault/countries/india/years/year-1922": {
+    "id": "vault/countries/india/years/year-1922",
+    "label": "year 1922",
+    "summary": "Manifest for year 1922, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1922",
+    "childIds": [
+      "year-1922"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1922,
+      1922
+    ]
+  },
+  "vault/countries/india/years/year-1924": {
+    "id": "vault/countries/india/years/year-1924",
+    "label": "year 1924",
+    "summary": "Manifest for year 1924, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1924",
+    "childIds": [
+      "year-1924"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1924,
+      1924
+    ]
+  },
+  "vault/countries/india/years/year-1930": {
+    "id": "vault/countries/india/years/year-1930",
+    "label": "year 1930",
+    "summary": "Manifest for year 1930, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1930",
+    "childIds": [
+      "year-1930"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1930,
+      1930
+    ]
+  },
+  "vault/countries/india/years/year-1932": {
+    "id": "vault/countries/india/years/year-1932",
+    "label": "year 1932",
+    "summary": "Manifest for year 1932, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1932",
+    "childIds": [
+      "year-1932"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1932,
+      1932
+    ]
+  },
+  "vault/countries/india/years/year-1942": {
+    "id": "vault/countries/india/years/year-1942",
+    "label": "year 1942",
+    "summary": "Manifest for year 1942, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1942",
+    "childIds": [
+      "year-1942"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1942,
+      1942
+    ]
+  },
+  "vault/countries/india/years/year-1944": {
+    "id": "vault/countries/india/years/year-1944",
+    "label": "year 1944",
+    "summary": "Manifest for year 1944, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1944",
+    "childIds": [
+      "year-1944"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1944,
+      1944
+    ]
+  },
+  "vault/countries/india/years/year-1945": {
+    "id": "vault/countries/india/years/year-1945",
+    "label": "year 1945",
+    "summary": "Manifest for year 1945, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1945",
+    "childIds": [
+      "year-1945"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1945,
+      1945
+    ]
+  },
+  "vault/countries/india/years/year-1949": {
+    "id": "vault/countries/india/years/year-1949",
+    "label": "year 1949",
+    "summary": "Manifest for year 1949, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1949",
+    "childIds": [
+      "year-1949"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1949,
+      1949
+    ]
+  },
+  "vault/countries/india/years/year-1951": {
+    "id": "vault/countries/india/years/year-1951",
+    "label": "year 1951",
+    "summary": "Manifest for year 1951, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1951",
+    "childIds": [
+      "year-1951"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1951,
+      1951
+    ]
+  },
+  "vault/countries/india/years/year-1952": {
+    "id": "vault/countries/india/years/year-1952",
+    "label": "year 1952",
+    "summary": "Manifest for year 1952, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1952",
+    "childIds": [
+      "year-1952"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1952,
+      1952
+    ]
+  },
+  "vault/countries/india/years/year-1953": {
+    "id": "vault/countries/india/years/year-1953",
+    "label": "year 1953",
+    "summary": "Manifest for year 1953, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1953",
+    "childIds": [
+      "year-1953"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1953,
+      1953
+    ]
+  },
+  "vault/countries/india/years/year-1961": {
+    "id": "vault/countries/india/years/year-1961",
+    "label": "year 1961",
+    "summary": "Manifest for year 1961, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1961",
+    "childIds": [
+      "year-1961"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1961,
+      1961
+    ]
+  },
+  "vault/countries/india/years/year-1962": {
+    "id": "vault/countries/india/years/year-1962",
+    "label": "year 1962",
+    "summary": "Manifest for year 1962, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1962",
+    "childIds": [
+      "year-1962"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1962,
+      1962
+    ]
+  },
+  "vault/countries/india/years/year-1988": {
+    "id": "vault/countries/india/years/year-1988",
+    "label": "year 1988",
+    "summary": "Manifest for year 1988, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1988",
+    "childIds": [
+      "year-1988"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1988,
+      1988
+    ]
+  },
+  "vault/countries/india/years/year-1990": {
+    "id": "vault/countries/india/years/year-1990",
+    "label": "year 1990",
+    "summary": "Manifest for year 1990, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1990",
+    "childIds": [
+      "year-1990"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1990,
+      1990
+    ]
+  },
+  "vault/countries/india/years/year-1992": {
+    "id": "vault/countries/india/years/year-1992",
+    "label": "year 1992",
+    "summary": "Manifest for year 1992, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1992",
+    "childIds": [
+      "year-1992"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1992,
+      1992
+    ]
+  },
+  "vault/countries/india/years/year-1998": {
+    "id": "vault/countries/india/years/year-1998",
+    "label": "year 1998",
+    "summary": "Manifest for year 1998, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-1998",
+    "childIds": [
+      "year-1998"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      1998,
+      1998
+    ]
+  },
+  "vault/countries/india/years/year-2001": {
+    "id": "vault/countries/india/years/year-2001",
+    "label": "year 2001",
+    "summary": "Manifest for year 2001, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2001",
+    "childIds": [
+      "year-2001"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2001,
+      2001
+    ]
+  },
+  "vault/countries/india/years/year-2012": {
+    "id": "vault/countries/india/years/year-2012",
+    "label": "year 2012",
+    "summary": "Manifest for year 2012, summarizing local nodes before deeper file reads.",
+    "path": "vault/countries/india/years/year-2012",
+    "childIds": [
+      "year-2012"
+    ],
+    "typeCounts": {
+      "year": 1
+    },
+    "yearRange": [
+      2012,
+      2012
+    ]
+  }
+}

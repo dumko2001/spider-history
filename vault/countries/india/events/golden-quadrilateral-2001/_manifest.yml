@@ -1,0 +1,12 @@
+id: vault/countries/india/events/golden-quadrilateral-2001
+label: golden quadrilateral 2001
+summary: Manifest for golden quadrilateral 2001, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/golden-quadrilateral-2001
+childIds:
+  - golden-quadrilateral-2001
+typeCounts:
+  event: 1
+yearRange:
+  - 2001
+  - 2001

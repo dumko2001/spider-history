@@ -1,0 +1,27 @@
+id: year-1916
+type: year
+label: "1916"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1916
+  display: "1916"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1916 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1916
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1916 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1916
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

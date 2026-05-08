@@ -1,0 +1,37 @@
+id: hyderabad
+type: place
+label: Hyderabad
+summary: A princely and later technological center that connects integration,
+  linguistic politics, and the rise of digital India.
+time:
+  start: 1591
+  display: 1591-present
+  ongoing: true
+geo:
+  country: india
+  city: Hyderabad
+  coordinates:
+    - 17.385
+    - 78.4867
+parents:
+  - india
+links:
+  - to: hyderabad
+    relation: occurred_in
+  - to: year-1591
+    relation: preceded
+sources:
+  - title: Hyderabad - Wikipedia
+    url: https://en.wikipedia.org/wiki/Hyderabad
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Hyderabad - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Hyderabad
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - technology
+  - city
+updated_at: 2026-05-08
+confidence: 0.95

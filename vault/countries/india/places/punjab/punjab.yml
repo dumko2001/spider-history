@@ -1,0 +1,33 @@
+id: punjab
+type: place
+label: Punjab
+summary: A frontier and agrarian region whose history ties empire, militancy,
+  partition, green revolution, and religious politics together.
+time:
+  start: 1849
+  display: 1849-present
+  ongoing: true
+geo:
+  region: Punjab
+parents:
+  - india
+links:
+  - to: punjab
+    relation: occurred_in
+  - to: year-1849
+    relation: preceded
+sources:
+  - title: Punjab - Wikipedia
+    url: https://en.wikipedia.org/wiki/Punjab
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Punjab - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Punjab
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - region
+  - agrarian
+updated_at: 2026-05-08
+confidence: 0.95

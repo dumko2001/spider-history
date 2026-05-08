@@ -1,0 +1,12 @@
+id: vault/countries/india/events/general-election-2024
+label: general election 2024
+summary: Manifest for general election 2024, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/general-election-2024
+childIds:
+  - general-election-2024
+typeCounts:
+  event: 1
+yearRange:
+  - 2024
+  - 2024

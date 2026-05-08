@@ -1,0 +1,11 @@
+id: vault/countries/india/people/apj-abdul-kalam
+label: apj abdul kalam
+summary: Manifest for apj abdul kalam, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/apj-abdul-kalam
+childIds:
+  - apj-abdul-kalam
+typeCounts:
+  person: 1
+yearRange:
+  - 1931
+  - 2015

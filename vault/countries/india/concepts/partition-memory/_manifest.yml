@@ -1,0 +1,12 @@
+id: vault/countries/india/concepts/partition-memory
+label: partition memory
+summary: Manifest for partition memory, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/concepts/partition-memory
+childIds:
+  - partition-memory
+typeCounts:
+  concept: 1
+yearRange:
+  - 1947
+  - 1947

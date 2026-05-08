@@ -1,0 +1,11 @@
+id: vault/countries/india/people/s-jaishankar
+label: s jaishankar
+summary: Manifest for s jaishankar, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/s-jaishankar
+childIds:
+  - s-jaishankar
+typeCounts:
+  person: 1
+yearRange:
+  - 1955
+  - 1955

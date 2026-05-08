@@ -1,0 +1,32 @@
+id: nationalist-formation-1885-1919
+type: era
+label: Nationalist Formation
+summary: A phase of institution-building, regional agitation, and constitutional
+  bargaining that gave Indian nationalism a durable organizational form.
+time:
+  start: 1885
+  end: 1919
+  display: 1885-1919
+parents:
+  - india
+links:
+  - to: year-1885
+    relation: preceded
+  - to: year-1919
+    relation: preceded
+sources:
+  - title: Nationalist Formation - Wikipedia
+    url: https://en.wikipedia.org/wiki/Nationalist_Formation
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Nationalist Formation - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Nationalist%20Formation
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Early Congress era
+tags:
+  - era
+  - nationalism
+updated_at: 2026-05-08
+confidence: 0.95

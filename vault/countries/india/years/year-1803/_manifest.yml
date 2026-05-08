@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1803
+label: year 1803
+summary: Manifest for year 1803, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1803
+childIds:
+  - year-1803
+typeCounts:
+  year: 1
+yearRange:
+  - 1803
+  - 1803

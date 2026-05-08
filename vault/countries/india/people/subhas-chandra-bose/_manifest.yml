@@ -1,0 +1,12 @@
+id: vault/countries/india/people/subhas-chandra-bose
+label: subhas chandra bose
+summary: Manifest for subhas chandra bose, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/people/subhas-chandra-bose
+childIds:
+  - subhas-chandra-bose
+typeCounts:
+  person: 1
+yearRange:
+  - 1897
+  - 1945

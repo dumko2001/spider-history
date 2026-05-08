@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/reserve-bank-of-india
+label: reserve bank of india
+summary: Manifest for reserve bank of india, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/orgs/reserve-bank-of-india
+childIds:
+  - reserve-bank-of-india
+typeCounts:
+  org: 1
+yearRange:
+  - 1935
+  - 1935

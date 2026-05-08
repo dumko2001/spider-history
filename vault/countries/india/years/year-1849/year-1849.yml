@@ -1,0 +1,27 @@
+id: year-1849
+type: year
+label: "1849"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1849
+  display: "1849"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1849 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1849
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1849 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1849
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

@@ -1,0 +1,11 @@
+id: vault/countries/india/places/lahore
+label: lahore
+summary: Manifest for lahore, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/lahore
+childIds:
+  - lahore
+typeCounts:
+  place: 1
+yearRange:
+  - 1000
+  - 1000

@@ -1,0 +1,11 @@
+id: vault/countries/india/concepts/federalism
+label: federalism
+summary: Manifest for federalism, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts/federalism
+childIds:
+  - federalism
+typeCounts:
+  concept: 1
+yearRange:
+  - 1950
+  - 1950

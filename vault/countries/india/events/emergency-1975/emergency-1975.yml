@@ -1,0 +1,40 @@
+id: emergency-1975
+type: event
+label: Emergency
+summary: The 1975-77 Emergency suspended civil liberties, centralized power, and
+  permanently altered democratic memory.
+time:
+  start: 1975
+  end: 1977
+  display: 1975-1977
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: indira-gandhi
+    relation: centered_on
+  - to: emergency-rule
+    relation: caused
+  - to: janata-victory-1977
+    relation: triggered
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1975
+    relation: preceded
+  - to: year-1977
+    relation: preceded
+sources:
+  - title: Emergency - Wikipedia
+    url: https://en.wikipedia.org/wiki/Emergency
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Emergency - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Emergency
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.98

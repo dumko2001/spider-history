@@ -1,0 +1,35 @@
+id: planned-economy
+type: concept
+label: Planned Economy
+summary: An approach to development that prioritized state coordination,
+  industrial targets, and long-range national capacity building.
+time:
+  start: 1950
+  end: 1991
+  display: 1950-1991
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1950
+    relation: preceded
+  - to: year-1991
+    relation: preceded
+sources:
+  - title: Planned Economy - Wikipedia
+    url: https://en.wikipedia.org/wiki/Planned_Economy
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Planned Economy - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Planned%20Economy
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - planning
+tags:
+  - concept
+  - economy
+updated_at: 2026-05-08
+confidence: 0.95

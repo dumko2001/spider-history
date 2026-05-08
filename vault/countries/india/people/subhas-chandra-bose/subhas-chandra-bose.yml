@@ -1,0 +1,39 @@
+id: subhas-chandra-bose
+type: person
+label: Subhas Chandra Bose
+summary: A nationalist leader whose break with Congress orthodoxy and wartime
+  strategy widened the repertoire of anti-colonial action.
+time:
+  start: 1897
+  end: 1945
+  display: 1897-1945
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: quit-india-1942
+    relation: responded_to
+  - to: anti-colonialism
+    relation: shaped
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1897
+    relation: preceded
+  - to: year-1945
+    relation: preceded
+sources:
+  - title: Subhas Chandra Bose - Wikipedia
+    url: https://en.wikipedia.org/wiki/Subhas_Chandra_Bose
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Subhas Chandra Bose - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Subhas%20Chandra%20Bose
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Netaji
+tags:
+  - person
+  - freedom struggle
+updated_at: 2026-05-08
+confidence: 0.88

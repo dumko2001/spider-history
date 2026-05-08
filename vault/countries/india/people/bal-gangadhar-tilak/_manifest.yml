@@ -1,0 +1,12 @@
+id: vault/countries/india/people/bal-gangadhar-tilak
+label: bal gangadhar tilak
+summary: Manifest for bal gangadhar tilak, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/people/bal-gangadhar-tilak
+childIds:
+  - bal-gangadhar-tilak
+typeCounts:
+  person: 1
+yearRange:
+  - 1856
+  - 1920

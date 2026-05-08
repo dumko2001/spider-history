@@ -1,0 +1,12 @@
+id: vault/countries/india/events/indo-china-war-1962
+label: indo china war 1962
+summary: Manifest for indo china war 1962, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/indo-china-war-1962
+childIds:
+  - indo-china-war-1962
+typeCounts:
+  event: 1
+yearRange:
+  - 1962
+  - 1962

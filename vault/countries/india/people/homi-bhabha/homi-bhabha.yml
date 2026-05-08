@@ -1,0 +1,36 @@
+id: homi-bhabha
+type: person
+label: Homi Bhabha
+summary: A foundational figure in Indian atomic strategy and scientific
+  institution-building.
+time:
+  start: 1909
+  end: 1966
+  display: 1909-1966
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: nuclear-deterrence
+    relation: shaped
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1909
+    relation: preceded
+  - to: year-1966
+    relation: preceded
+sources:
+  - title: Homi Bhabha - Wikipedia
+    url: https://en.wikipedia.org/wiki/Homi_Bhabha
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Homi Bhabha - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Homi%20Bhabha
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - science
+updated_at: 2026-05-08
+confidence: 0.84

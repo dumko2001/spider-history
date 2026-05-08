@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/bharatiya-janata-party
+label: bharatiya janata party
+summary: Manifest for bharatiya janata party, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/orgs/bharatiya-janata-party
+childIds:
+  - bharatiya-janata-party
+typeCounts:
+  org: 1
+yearRange:
+  - 1980
+  - 1980

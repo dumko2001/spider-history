@@ -1,0 +1,29 @@
+id: india
+type: country
+label: India
+summary: A long twentieth-century and contemporary political field whose modern
+  history can be explored as overlapping webs of events, institutions, ideas,
+  and contested futures.
+time:
+  start: 1857
+  display: 1857-2025
+  ongoing: true
+parents: []
+links: []
+sources:
+  - title: India - Wikipedia
+    url: https://en.wikipedia.org/wiki/India
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: India - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=India
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Republic of India
+  - India 1857-2025
+tags:
+  - country
+  - root
+updated_at: 2026-05-08
+confidence: 1

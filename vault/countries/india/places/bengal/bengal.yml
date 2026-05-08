@@ -1,0 +1,34 @@
+id: bengal
+type: place
+label: Bengal
+summary: A region central to colonial governance, partition politics, and some
+  of the most influential intellectual and revolutionary currents in South Asia.
+time:
+  start: 1757
+  display: 1757-present
+  ongoing: true
+geo:
+  region: Bengal
+parents:
+  - india
+links:
+  - to: bengal
+    relation: occurred_in
+  - to: year-1757
+    relation: preceded
+sources:
+  - title: Bengal - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bengal
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Bengal - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Bengal
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Bengal Presidency
+tags:
+  - region
+  - partition
+updated_at: 2026-05-08
+confidence: 0.95

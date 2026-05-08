@@ -1,0 +1,43 @@
+id: mahatma-gandhi
+type: person
+label: Mahatma Gandhi
+summary: The key architect of nonviolent mass politics whose strategies reshaped
+  anti-colonial mobilization and political ethics.
+time:
+  start: 1869
+  end: 1948
+  display: 1869-1948
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: non-cooperation-1920
+    relation: organized
+  - to: salt-march-1930
+    relation: organized
+  - to: quit-india-1942
+    relation: organized
+  - to: swaraj
+    relation: shaped
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1869
+    relation: preceded
+  - to: year-1948
+    relation: preceded
+sources:
+  - title: Mahatma Gandhi - Wikipedia
+    url: https://en.wikipedia.org/wiki/Mahatma_Gandhi
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Mahatma Gandhi - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Mahatma%20Gandhi
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Mohandas Gandhi
+tags:
+  - person
+  - mass politics
+updated_at: 2026-05-08
+confidence: 0.99

@@ -1,0 +1,38 @@
+id: sonia-gandhi
+type: person
+label: Sonia Gandhi
+summary: A central Congress leader in the coalition and rights-based era whose
+  influence bridged party continuity and welfare architecture.
+time:
+  start: 1946
+  display: 1946-present
+  ongoing: true
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: upa-victory-2004
+    relation: centered_on
+  - to: rti-act-2005
+    relation: implemented
+  - to: nrega-2005
+    relation: implemented
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1946
+    relation: preceded
+sources:
+  - title: Sonia Gandhi - Wikipedia
+    url: https://en.wikipedia.org/wiki/Sonia_Gandhi
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Sonia Gandhi - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Sonia%20Gandhi
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - party
+updated_at: 2026-05-08
+confidence: 0.83

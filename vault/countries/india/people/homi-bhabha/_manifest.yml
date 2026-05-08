@@ -1,0 +1,11 @@
+id: vault/countries/india/people/homi-bhabha
+label: homi bhabha
+summary: Manifest for homi bhabha, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/homi-bhabha
+childIds:
+  - homi-bhabha
+typeCounts:
+  person: 1
+yearRange:
+  - 1909
+  - 1966

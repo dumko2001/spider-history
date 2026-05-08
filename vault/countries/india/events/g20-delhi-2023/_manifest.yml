@@ -1,0 +1,11 @@
+id: vault/countries/india/events/g20-delhi-2023
+label: g20 delhi 2023
+summary: Manifest for g20 delhi 2023, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events/g20-delhi-2023
+childIds:
+  - g20-delhi-2023
+typeCounts:
+  event: 1
+yearRange:
+  - 2023
+  - 2023

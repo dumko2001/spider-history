@@ -1,0 +1,12 @@
+id: vault/countries/india/people/lal-bahadur-shastri
+label: lal bahadur shastri
+summary: Manifest for lal bahadur shastri, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/people/lal-bahadur-shastri
+childIds:
+  - lal-bahadur-shastri
+typeCounts:
+  person: 1
+yearRange:
+  - 1904
+  - 1966

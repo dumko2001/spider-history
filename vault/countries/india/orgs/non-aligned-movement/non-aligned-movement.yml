@@ -1,0 +1,37 @@
+id: non-aligned-movement
+type: org
+label: Non-Aligned Movement
+summary: A Cold War diplomatic grouping through which India sought strategic
+  room and moral leadership without formal bloc alignment.
+time:
+  start: 1961
+  display: 1961-present
+  ongoing: true
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: nonalignment
+    relation: implemented
+  - to: jawaharlal-nehru
+    relation: led_by
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1961
+    relation: preceded
+sources:
+  - title: Non-Aligned Movement - Wikipedia
+    url: https://en.wikipedia.org/wiki/Non-Aligned_Movement
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Non-Aligned Movement - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Non-Aligned%20Movement
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - NAM
+tags:
+  - foreign policy
+  - cold war
+updated_at: 2026-05-08
+confidence: 0.91

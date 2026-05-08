@@ -1,0 +1,11 @@
+id: vault/countries/india/events/nrega-2005
+label: nrega 2005
+summary: Manifest for nrega 2005, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events/nrega-2005
+childIds:
+  - nrega-2005
+typeCounts:
+  event: 1
+yearRange:
+  - 2005
+  - 2005

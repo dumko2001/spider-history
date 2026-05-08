@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/election-commission-of-india
+label: election commission of india
+summary: Manifest for election commission of india, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/orgs/election-commission-of-india
+childIds:
+  - election-commission-of-india
+typeCounts:
+  org: 1
+yearRange:
+  - 1950
+  - 1950

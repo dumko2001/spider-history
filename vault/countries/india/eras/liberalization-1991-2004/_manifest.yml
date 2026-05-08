@@ -1,0 +1,12 @@
+id: vault/countries/india/eras/liberalization-1991-2004
+label: liberalization 1991 2004
+summary: Manifest for liberalization 1991 2004, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/eras/liberalization-1991-2004
+childIds:
+  - liberalization-1991-2004
+typeCounts:
+  era: 1
+yearRange:
+  - 1991
+  - 2004

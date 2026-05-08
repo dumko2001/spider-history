@@ -1,0 +1,12 @@
+id: vault/countries/india/events/gst-rollout-2017
+label: gst rollout 2017
+summary: Manifest for gst rollout 2017, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/gst-rollout-2017
+childIds:
+  - gst-rollout-2017
+typeCounts:
+  event: 1
+yearRange:
+  - 2017
+  - 2017

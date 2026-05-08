@@ -1,0 +1,18 @@
+id: vault/countries/india/eras
+label: eras
+summary: Manifest for eras, summarizing local nodes before deeper file reads.
+path: vault/countries/india/eras
+childIds:
+  - colonial-crisis-1857-1885
+  - liberalization-1991-2004
+  - majoritarian-digital-india-2014-2025
+  - mass-mobilization-1919-1947
+  - nationalist-formation-1885-1919
+  - platform-state-2004-2014
+  - republican-foundation-1947-1964
+  - state-strain-1964-1991
+typeCounts:
+  era: 8
+yearRange:
+  - 1857
+  - 2025

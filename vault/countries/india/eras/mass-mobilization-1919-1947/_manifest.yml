@@ -1,0 +1,12 @@
+id: vault/countries/india/eras/mass-mobilization-1919-1947
+label: mass mobilization 1919 1947
+summary: Manifest for mass mobilization 1919 1947, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/eras/mass-mobilization-1919-1947
+childIds:
+  - mass-mobilization-1919-1947
+typeCounts:
+  era: 1
+yearRange:
+  - 1919
+  - 1947

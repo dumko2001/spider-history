@@ -1,0 +1,33 @@
+id: platform-state-2004-2014
+type: era
+label: Platform State
+summary: A decade of welfare rights, identity infrastructure, and networked
+  governance that made digital rails part of state capacity.
+time:
+  start: 2004
+  end: 2014
+  display: 2004-2014
+parents:
+  - india
+links:
+  - to: year-2004
+    relation: preceded
+  - to: year-2014
+    relation: preceded
+sources:
+  - title: Platform State - Wikipedia
+    url: https://en.wikipedia.org/wiki/Platform_State
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Platform State - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Platform%20State
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Rights and rails era
+tags:
+  - era
+  - welfare
+  - digital
+updated_at: 2026-05-08
+confidence: 0.91

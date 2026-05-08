@@ -1,0 +1,33 @@
+id: lahore
+type: place
+label: Lahore
+summary: A historic Punjabi city whose political and cultural significance cuts
+  across anti-colonial struggle and partition history.
+time:
+  start: 1000
+  display: historic-present
+  ongoing: true
+geo:
+  region: Punjab
+parents:
+  - india
+links:
+  - to: punjab
+    relation: occurred_in
+  - to: year-1000
+    relation: preceded
+sources:
+  - title: Lahore - Wikipedia
+    url: https://en.wikipedia.org/wiki/Lahore
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Lahore - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Lahore
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - partition
+  - city
+updated_at: 2026-05-08
+confidence: 0.93

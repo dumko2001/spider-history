@@ -1,0 +1,41 @@
+id: farm-protests-2020
+type: event
+label: Farm Protests
+summary: A mass farmers' mobilization that exposed the limits of centralized
+  reform and reactivated rural bargaining power.
+time:
+  start: 2020
+  end: 2021
+  display: 2020-2021
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: punjab
+    relation: occurred_in
+  - to: delhi
+    relation: occurred_in
+  - to: green-revolution
+    relation: references
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2020
+    relation: preceded
+  - to: year-2021
+    relation: preceded
+sources:
+  - title: Farm Protests - Wikipedia
+    url: https://en.wikipedia.org/wiki/Farm_Protests
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Farm Protests - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Farm%20Protests
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - recent
+  - protest
+updated_at: 2026-05-08
+confidence: 0.88

@@ -1,0 +1,36 @@
+id: indo-china-war-1962
+type: event
+label: Sino-Indian War
+summary: The 1962 war damaged Nehruvian confidence and reoriented security
+  thinking, military planning, and foreign-policy realism.
+time:
+  start: 1962
+  display: "1962"
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: jawaharlal-nehru
+    relation: centered_on
+  - to: nonalignment
+    relation: contested
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1962
+    relation: preceded
+sources:
+  - title: Sino-Indian War - Wikipedia
+    url: https://en.wikipedia.org/wiki/Sino-Indian_War
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Sino-Indian War - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Sino-Indian%20War
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Sino-Indian War
+tags:
+  - event
+  - security
+updated_at: 2026-05-08
+confidence: 0.91

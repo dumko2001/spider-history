@@ -1,0 +1,1814 @@
+{
+  "milestones": [
+    {
+      "id": "lahore",
+      "year": 1000,
+      "label": "Lahore",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 8.53
+    },
+    {
+      "id": "year-1000",
+      "year": 1000,
+      "label": "1000",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "amritsar",
+      "year": 1577,
+      "label": "Amritsar",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 10.23
+    },
+    {
+      "id": "year-1577",
+      "year": 1577,
+      "label": "1577",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "hyderabad",
+      "year": 1591,
+      "label": "Hyderabad",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 9.38
+    },
+    {
+      "id": "year-1591",
+      "year": 1591,
+      "label": "1591",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "dhaka",
+      "year": 1608,
+      "label": "Dhaka",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 8.47
+    },
+    {
+      "id": "year-1608",
+      "year": 1608,
+      "label": "1608",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "mumbai",
+      "year": 1661,
+      "label": "Mumbai",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 8.65
+    },
+    {
+      "id": "year-1661",
+      "year": 1661,
+      "label": "1661",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "kolkata",
+      "year": 1690,
+      "label": "Kolkata",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 8.65
+    },
+    {
+      "id": "year-1690",
+      "year": 1690,
+      "label": "1690",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "bengal",
+      "year": 1757,
+      "label": "Bengal",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 10.98
+    },
+    {
+      "id": "year-1757",
+      "year": 1757,
+      "label": "1757",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "bahadur-shah-zafar",
+      "year": 1775,
+      "label": "Bahadur Shah Zafar",
+      "type": "person",
+      "status": "historical",
+      "importance": 8.2
+    },
+    {
+      "id": "year-1775",
+      "year": 1775,
+      "label": "1775",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "delhi",
+      "year": 1803,
+      "label": "Delhi",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 11.08
+    },
+    {
+      "id": "year-1803",
+      "year": 1803,
+      "label": "1803",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "dadabhai-naoroji",
+      "year": 1825,
+      "label": "Dadabhai Naoroji",
+      "type": "person",
+      "status": "historical",
+      "importance": 8.15
+    },
+    {
+      "id": "year-1825",
+      "year": 1825,
+      "label": "1825",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "rani-lakshmibai",
+      "year": 1828,
+      "label": "Rani Lakshmibai",
+      "type": "person",
+      "status": "historical",
+      "importance": 8.22
+    },
+    {
+      "id": "year-1828",
+      "year": 1828,
+      "label": "1828",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "kashmir",
+      "year": 1846,
+      "label": "Kashmir",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 9.4
+    },
+    {
+      "id": "year-1846",
+      "year": 1846,
+      "label": "1846",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "punjab",
+      "year": 1849,
+      "label": "Punjab",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 12.57
+    },
+    {
+      "id": "year-1849",
+      "year": 1849,
+      "label": "1849",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "bal-gangadhar-tilak",
+      "year": 1856,
+      "label": "Bal Gangadhar Tilak",
+      "type": "person",
+      "status": "historical",
+      "importance": 8.15
+    },
+    {
+      "id": "year-1856",
+      "year": 1856,
+      "label": "1856",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "revolt-1857",
+      "year": 1857,
+      "label": "Revolt of 1857",
+      "type": "event",
+      "status": "historical",
+      "importance": 20.88
+    },
+    {
+      "id": "colonial-crisis-1857-1885",
+      "year": 1857,
+      "label": "Colonial Crisis",
+      "type": "era",
+      "status": "historical",
+      "importance": 14.55
+    },
+    {
+      "id": "anti-colonialism",
+      "year": 1857,
+      "label": "Anti-Colonialism",
+      "type": "concept",
+      "status": "historical",
+      "importance": 12.78
+    },
+    {
+      "id": "year-1857",
+      "year": 1857,
+      "label": "1857",
+      "type": "year",
+      "status": "historical",
+      "importance": 6.7
+    },
+    {
+      "id": "transfer-to-crown-1858",
+      "year": 1858,
+      "label": "Transfer to Crown Rule",
+      "type": "event",
+      "status": "historical",
+      "importance": 10.63
+    },
+    {
+      "id": "british-raj",
+      "year": 1858,
+      "label": "British Raj",
+      "type": "org",
+      "status": "historical",
+      "importance": 10.2
+    },
+    {
+      "id": "year-1858",
+      "year": 1858,
+      "label": "1858",
+      "type": "year",
+      "status": "historical",
+      "importance": 7.5
+    },
+    {
+      "id": "year-1862",
+      "year": 1862,
+      "label": "1862",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "gopal-krishna-gokhale",
+      "year": 1866,
+      "label": "Gopal Krishna Gokhale",
+      "type": "person",
+      "status": "historical",
+      "importance": 8
+    },
+    {
+      "id": "year-1866",
+      "year": 1866,
+      "label": "1866",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "mahatma-gandhi",
+      "year": 1869,
+      "label": "Mahatma Gandhi",
+      "type": "person",
+      "status": "historical",
+      "importance": 13.08
+    },
+    {
+      "id": "year-1869",
+      "year": 1869,
+      "label": "1869",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "sardar-patel",
+      "year": 1875,
+      "label": "Sardar Patel",
+      "type": "person",
+      "status": "historical",
+      "importance": 9.78
+    },
+    {
+      "id": "year-1875",
+      "year": 1875,
+      "label": "1875",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "muhammad-ali-jinnah",
+      "year": 1876,
+      "label": "Muhammad Ali Jinnah",
+      "type": "person",
+      "status": "historical",
+      "importance": 12.23
+    },
+    {
+      "id": "year-1876",
+      "year": 1876,
+      "label": "1876",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "sarojini-naidu",
+      "year": 1879,
+      "label": "Sarojini Naidu",
+      "type": "person",
+      "status": "historical",
+      "importance": 8.7
+    },
+    {
+      "id": "year-1879",
+      "year": 1879,
+      "label": "1879",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "indian-national-congress",
+      "year": 1885,
+      "label": "Indian National Congress",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 18.63
+    },
+    {
+      "id": "congress-founded-1885",
+      "year": 1885,
+      "label": "Congress Founded",
+      "type": "event",
+      "status": "historical",
+      "importance": 17.65
+    },
+    {
+      "id": "nationalist-formation-1885-1919",
+      "year": 1885,
+      "label": "Nationalist Formation",
+      "type": "era",
+      "status": "historical",
+      "importance": 16.98
+    },
+    {
+      "id": "year-1885",
+      "year": 1885,
+      "label": "1885",
+      "type": "year",
+      "status": "historical",
+      "importance": 7.5
+    },
+    {
+      "id": "jawaharlal-nehru",
+      "year": 1889,
+      "label": "Jawaharlal Nehru",
+      "type": "person",
+      "status": "historical",
+      "importance": 14.65
+    },
+    {
+      "id": "year-1889",
+      "year": 1889,
+      "label": "1889",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "br-ambedkar",
+      "year": 1891,
+      "label": "B. R. Ambedkar",
+      "type": "person",
+      "status": "historical",
+      "importance": 12.28
+    },
+    {
+      "id": "year-1891",
+      "year": 1891,
+      "label": "1891",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "subhas-chandra-bose",
+      "year": 1897,
+      "label": "Subhas Chandra Bose",
+      "type": "person",
+      "status": "historical",
+      "importance": 8.8
+    },
+    {
+      "id": "year-1897",
+      "year": 1897,
+      "label": "1897",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "lal-bahadur-shastri",
+      "year": 1904,
+      "label": "Lal Bahadur Shastri",
+      "type": "person",
+      "status": "historical",
+      "importance": 9.57
+    },
+    {
+      "id": "year-1904",
+      "year": 1904,
+      "label": "1904",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "partition-of-bengal-1905",
+      "year": 1905,
+      "label": "Partition of Bengal",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.75
+    },
+    {
+      "id": "year-1905",
+      "year": 1905,
+      "label": "1905",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "all-india-muslim-league",
+      "year": 1906,
+      "label": "All-India Muslim League",
+      "type": "org",
+      "status": "historical",
+      "importance": 10.95
+    },
+    {
+      "id": "swaraj",
+      "year": 1906,
+      "label": "Swaraj",
+      "type": "concept",
+      "status": "historical",
+      "importance": 10.3
+    },
+    {
+      "id": "year-1906",
+      "year": 1906,
+      "label": "1906",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "bhagat-singh",
+      "year": 1907,
+      "label": "Bhagat Singh",
+      "type": "person",
+      "status": "historical",
+      "importance": 8.8
+    },
+    {
+      "id": "year-1907",
+      "year": 1907,
+      "label": "1907",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "homi-bhabha",
+      "year": 1909,
+      "label": "Homi Bhabha",
+      "type": "person",
+      "status": "historical",
+      "importance": 7.9
+    },
+    {
+      "id": "year-1909",
+      "year": 1909,
+      "label": "1909",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "year-1915",
+      "year": 1915,
+      "label": "1915",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "lucknow-pact-1916",
+      "year": 1916,
+      "label": "Lucknow Pact",
+      "type": "event",
+      "status": "historical",
+      "importance": 11.25
+    },
+    {
+      "id": "year-1916",
+      "year": 1916,
+      "label": "1916",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "indira-gandhi",
+      "year": 1917,
+      "label": "Indira Gandhi",
+      "type": "person",
+      "status": "historical",
+      "importance": 13.03
+    },
+    {
+      "id": "year-1917",
+      "year": 1917,
+      "label": "1917",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "mass-mobilization-1919-1947",
+      "year": 1919,
+      "label": "Mass Mobilization",
+      "type": "era",
+      "status": "historical",
+      "importance": 23.43
+    },
+    {
+      "id": "jallianwala-bagh-1919",
+      "year": 1919,
+      "label": "Jallianwala Bagh Massacre",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.85
+    },
+    {
+      "id": "vikram-sarabhai",
+      "year": 1919,
+      "label": "Vikram Sarabhai",
+      "type": "person",
+      "status": "historical",
+      "importance": 9.63
+    },
+    {
+      "id": "year-1919",
+      "year": 1919,
+      "label": "1919",
+      "type": "year",
+      "status": "historical",
+      "importance": 7.5
+    },
+    {
+      "id": "non-cooperation-1920",
+      "year": 1920,
+      "label": "Non-Cooperation Movement",
+      "type": "event",
+      "status": "historical",
+      "importance": 12.2
+    },
+    {
+      "id": "year-1920",
+      "year": 1920,
+      "label": "1920",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "pv-narasimha-rao",
+      "year": 1921,
+      "label": "P. V. Narasimha Rao",
+      "type": "person",
+      "status": "historical",
+      "importance": 9.75
+    },
+    {
+      "id": "verghese-kurien",
+      "year": 1921,
+      "label": "Verghese Kurien",
+      "type": "person",
+      "status": "historical",
+      "importance": 7.83
+    },
+    {
+      "id": "year-1921",
+      "year": 1921,
+      "label": "1921",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "year-1922",
+      "year": 1922,
+      "label": "1922",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "atal-bihari-vajpayee",
+      "year": 1924,
+      "label": "Atal Bihari Vajpayee",
+      "type": "person",
+      "status": "historical",
+      "importance": 12.15
+    },
+    {
+      "id": "year-1924",
+      "year": 1924,
+      "label": "1924",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "hindu-nationalism",
+      "year": 1925,
+      "label": "Hindu Nationalism",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 11.35
+    },
+    {
+      "id": "rss",
+      "year": 1925,
+      "label": "Rashtriya Swayamsevak Sangh",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 11.28
+    },
+    {
+      "id": "rss-founded-1925",
+      "year": 1925,
+      "label": "RSS Founded",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.88
+    },
+    {
+      "id": "year-1925",
+      "year": 1925,
+      "label": "1925",
+      "type": "year",
+      "status": "historical",
+      "importance": 6.7
+    },
+    {
+      "id": "salt-march-1930",
+      "year": 1930,
+      "label": "Salt March",
+      "type": "event",
+      "status": "historical",
+      "importance": 18.43
+    },
+    {
+      "id": "year-1930",
+      "year": 1930,
+      "label": "1930",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "apj-abdul-kalam",
+      "year": 1931,
+      "label": "A. P. J. Abdul Kalam",
+      "type": "person",
+      "status": "historical",
+      "importance": 9.6
+    },
+    {
+      "id": "year-1931",
+      "year": 1931,
+      "label": "1931",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "manmohan-singh",
+      "year": 1932,
+      "label": "Manmohan Singh",
+      "type": "person",
+      "status": "ongoing",
+      "importance": 13.38
+    },
+    {
+      "id": "year-1932",
+      "year": 1932,
+      "label": "1932",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "reserve-bank-of-india",
+      "year": 1935,
+      "label": "Reserve Bank of India",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 11.35
+    },
+    {
+      "id": "government-of-india-act-1935",
+      "year": 1935,
+      "label": "Government of India Act",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.63
+    },
+    {
+      "id": "year-1935",
+      "year": 1935,
+      "label": "1935",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "quit-india-1942",
+      "year": 1942,
+      "label": "Quit India Movement",
+      "type": "event",
+      "status": "historical",
+      "importance": 11.38
+    },
+    {
+      "id": "year-1942",
+      "year": 1942,
+      "label": "1942",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "rajiv-gandhi",
+      "year": 1944,
+      "label": "Rajiv Gandhi",
+      "type": "person",
+      "status": "historical",
+      "importance": 9.5
+    },
+    {
+      "id": "year-1944",
+      "year": 1944,
+      "label": "1944",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "year-1945",
+      "year": 1945,
+      "label": "1945",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "sonia-gandhi",
+      "year": 1946,
+      "label": "Sonia Gandhi",
+      "type": "person",
+      "status": "ongoing",
+      "importance": 12.28
+    },
+    {
+      "id": "constituent-assembly",
+      "year": 1946,
+      "label": "Constituent Assembly",
+      "type": "org",
+      "status": "historical",
+      "importance": 11
+    },
+    {
+      "id": "year-1946",
+      "year": 1946,
+      "label": "1946",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "independence-1947",
+      "year": 1947,
+      "label": "Independence",
+      "type": "event",
+      "status": "historical",
+      "importance": 20.88
+    },
+    {
+      "id": "partition-1947",
+      "year": 1947,
+      "label": "Partition",
+      "type": "event",
+      "status": "historical",
+      "importance": 20.88
+    },
+    {
+      "id": "republican-foundation-1947-1964",
+      "year": 1947,
+      "label": "Republican Foundation",
+      "type": "era",
+      "status": "historical",
+      "importance": 18.6
+    },
+    {
+      "id": "year-1947",
+      "year": 1947,
+      "label": "1947",
+      "type": "year",
+      "status": "historical",
+      "importance": 11.5
+    },
+    {
+      "id": "nonalignment",
+      "year": 1947,
+      "label": "Nonalignment",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 11.4
+    },
+    {
+      "id": "secularism",
+      "year": 1947,
+      "label": "Secularism",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 10.6
+    },
+    {
+      "id": "partition-memory",
+      "year": 1947,
+      "label": "Partition Memory",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 9.07
+    },
+    {
+      "id": "princely-state-integration-1948",
+      "year": 1948,
+      "label": "Princely State Integration",
+      "type": "event",
+      "status": "historical",
+      "importance": 10.5
+    },
+    {
+      "id": "year-1948",
+      "year": 1948,
+      "label": "1948",
+      "type": "year",
+      "status": "historical",
+      "importance": 7.5
+    },
+    {
+      "id": "year-1949",
+      "year": 1949,
+      "label": "1949",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "constitution-1950",
+      "year": 1950,
+      "label": "Constitution Comes into Force",
+      "type": "event",
+      "status": "historical",
+      "importance": 24.08
+    },
+    {
+      "id": "narendra-modi",
+      "year": 1950,
+      "label": "Narendra Modi",
+      "type": "person",
+      "status": "ongoing",
+      "importance": 17.25
+    },
+    {
+      "id": "federalism",
+      "year": 1950,
+      "label": "Federalism",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 15.5
+    },
+    {
+      "id": "election-commission-of-india",
+      "year": 1950,
+      "label": "Election Commission of India",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 12.22
+    },
+    {
+      "id": "planning-commission",
+      "year": 1950,
+      "label": "Planning Commission",
+      "type": "org",
+      "status": "historical",
+      "importance": 10.93
+    },
+    {
+      "id": "year-1950",
+      "year": 1950,
+      "label": "1950",
+      "type": "year",
+      "status": "historical",
+      "importance": 10.7
+    },
+    {
+      "id": "planned-economy",
+      "year": 1950,
+      "label": "Planned Economy",
+      "type": "concept",
+      "status": "historical",
+      "importance": 7.88
+    },
+    {
+      "id": "first-general-election-1951",
+      "year": 1951,
+      "label": "First General Election",
+      "type": "event",
+      "status": "historical",
+      "importance": 10.6
+    },
+    {
+      "id": "year-1951",
+      "year": 1951,
+      "label": "1951",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "year-1952",
+      "year": 1952,
+      "label": "1952",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "chandigarh",
+      "year": 1953,
+      "label": "Chandigarh",
+      "type": "place",
+      "status": "ongoing",
+      "importance": 10
+    },
+    {
+      "id": "year-1953",
+      "year": 1953,
+      "label": "1953",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "nandan-nilekani",
+      "year": 1955,
+      "label": "Nandan Nilekani",
+      "type": "person",
+      "status": "ongoing",
+      "importance": 11.47
+    },
+    {
+      "id": "s-jaishankar",
+      "year": 1955,
+      "label": "S. Jaishankar",
+      "type": "person",
+      "status": "ongoing",
+      "importance": 10.5
+    },
+    {
+      "id": "year-1955",
+      "year": 1955,
+      "label": "1955",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "states-reorganisation-1956",
+      "year": 1956,
+      "label": "States Reorganisation",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.78
+    },
+    {
+      "id": "linguistic-states",
+      "year": 1956,
+      "label": "Linguistic States",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 9.07
+    },
+    {
+      "id": "year-1956",
+      "year": 1956,
+      "label": "1956",
+      "type": "year",
+      "status": "historical",
+      "importance": 6.7
+    },
+    {
+      "id": "non-aligned-movement",
+      "year": 1961,
+      "label": "Non-Aligned Movement",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 9.63
+    },
+    {
+      "id": "year-1961",
+      "year": 1961,
+      "label": "1961",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "indo-china-war-1962",
+      "year": 1962,
+      "label": "Sino-Indian War",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.88
+    },
+    {
+      "id": "year-1962",
+      "year": 1962,
+      "label": "1962",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "state-strain-1964-1991",
+      "year": 1964,
+      "label": "State Strain",
+      "type": "era",
+      "status": "historical",
+      "importance": 21.73
+    },
+    {
+      "id": "year-1964",
+      "year": 1964,
+      "label": "1964",
+      "type": "year",
+      "status": "historical",
+      "importance": 6.7
+    },
+    {
+      "id": "green-revolution",
+      "year": 1965,
+      "label": "Green Revolution",
+      "type": "concept",
+      "status": "historical",
+      "importance": 11.05
+    },
+    {
+      "id": "green-revolution-rollout-1965",
+      "year": 1965,
+      "label": "Green Revolution Rollout",
+      "type": "event",
+      "status": "historical",
+      "importance": 10.53
+    },
+    {
+      "id": "indo-pak-war-1965",
+      "year": 1965,
+      "label": "Indo-Pak War",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.8
+    },
+    {
+      "id": "year-1965",
+      "year": 1965,
+      "label": "1965",
+      "type": "year",
+      "status": "historical",
+      "importance": 6.7
+    },
+    {
+      "id": "year-1966",
+      "year": 1966,
+      "label": "1966",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "isro",
+      "year": 1969,
+      "label": "Indian Space Research Organisation",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 13.77
+    },
+    {
+      "id": "isro-founded-1969",
+      "year": 1969,
+      "label": "ISRO Founded",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.9
+    },
+    {
+      "id": "year-1969",
+      "year": 1969,
+      "label": "1969",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "bangladesh-war-1971",
+      "year": 1971,
+      "label": "Bangladesh War",
+      "type": "event",
+      "status": "historical",
+      "importance": 17.55
+    },
+    {
+      "id": "year-1971",
+      "year": 1971,
+      "label": "1971",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "nuclear-deterrence",
+      "year": 1974,
+      "label": "Nuclear Deterrence",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 10.63
+    },
+    {
+      "id": "pokhran-i-1974",
+      "year": 1974,
+      "label": "Pokhran-I",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.05
+    },
+    {
+      "id": "year-1974",
+      "year": 1974,
+      "label": "1974",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "emergency-1975",
+      "year": 1975,
+      "label": "Emergency",
+      "type": "event",
+      "status": "historical",
+      "importance": 20.05
+    },
+    {
+      "id": "emergency-rule",
+      "year": 1975,
+      "label": "Emergency Rule",
+      "type": "concept",
+      "status": "historical",
+      "importance": 7.05
+    },
+    {
+      "id": "year-1975",
+      "year": 1975,
+      "label": "1975",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "janata-victory-1977",
+      "year": 1977,
+      "label": "Janata Victory",
+      "type": "event",
+      "status": "historical",
+      "importance": 11.35
+    },
+    {
+      "id": "coalition-politics",
+      "year": 1977,
+      "label": "Coalition Politics",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 10.58
+    },
+    {
+      "id": "janata-party",
+      "year": 1977,
+      "label": "Janata Party",
+      "type": "org",
+      "status": "historical",
+      "importance": 10.05
+    },
+    {
+      "id": "year-1977",
+      "year": 1977,
+      "label": "1977",
+      "type": "year",
+      "status": "historical",
+      "importance": 7.5
+    },
+    {
+      "id": "bharatiya-janata-party",
+      "year": 1980,
+      "label": "Bharatiya Janata Party",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 14.57
+    },
+    {
+      "id": "bjp-founded-1980",
+      "year": 1980,
+      "label": "BJP Founded",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.82
+    },
+    {
+      "id": "year-1980",
+      "year": 1980,
+      "label": "1980",
+      "type": "year",
+      "status": "historical",
+      "importance": 6.7
+    },
+    {
+      "id": "operation-blue-star-1984",
+      "year": 1984,
+      "label": "Operation Blue Star",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.65
+    },
+    {
+      "id": "bhopal-disaster-1984",
+      "year": 1984,
+      "label": "Bhopal Gas Disaster",
+      "type": "event",
+      "status": "historical",
+      "importance": 7.3
+    },
+    {
+      "id": "year-1984",
+      "year": 1984,
+      "label": "1984",
+      "type": "year",
+      "status": "historical",
+      "importance": 6.7
+    },
+    {
+      "id": "telecom-modernization-1980s",
+      "year": 1985,
+      "label": "Telecom Modernization",
+      "type": "event",
+      "status": "historical",
+      "importance": 10.35
+    },
+    {
+      "id": "year-1985",
+      "year": 1985,
+      "label": "1985",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "year-1988",
+      "year": 1988,
+      "label": "1988",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "year-1990",
+      "year": 1990,
+      "label": "1990",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "economic-liberalization-1991",
+      "year": 1991,
+      "label": "Economic Liberalization",
+      "type": "event",
+      "status": "historical",
+      "importance": 20.88
+    },
+    {
+      "id": "liberalization",
+      "year": 1991,
+      "label": "Liberalization",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 9.93
+    },
+    {
+      "id": "liberalization-1991-2004",
+      "year": 1991,
+      "label": "Liberalization Era",
+      "type": "era",
+      "status": "historical",
+      "importance": 9.78
+    },
+    {
+      "id": "year-1991",
+      "year": 1991,
+      "label": "1991",
+      "type": "year",
+      "status": "historical",
+      "importance": 9.1
+    },
+    {
+      "id": "babri-demolition-1992",
+      "year": 1992,
+      "label": "Babri Masjid Demolition",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.93
+    },
+    {
+      "id": "year-1992",
+      "year": 1992,
+      "label": "1992",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "pokhran-ii-1998",
+      "year": 1998,
+      "label": "Pokhran-II",
+      "type": "event",
+      "status": "historical",
+      "importance": 11.4
+    },
+    {
+      "id": "year-1998",
+      "year": 1998,
+      "label": "1998",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "golden-quadrilateral-2001",
+      "year": 2001,
+      "label": "Golden Quadrilateral",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.53
+    },
+    {
+      "id": "year-2001",
+      "year": 2001,
+      "label": "2001",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "platform-state-2004-2014",
+      "year": 2004,
+      "label": "Platform State",
+      "type": "era",
+      "status": "historical",
+      "importance": 12.08
+    },
+    {
+      "id": "upa-victory-2004",
+      "year": 2004,
+      "label": "UPA Victory",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.65
+    },
+    {
+      "id": "year-2004",
+      "year": 2004,
+      "label": "2004",
+      "type": "year",
+      "status": "historical",
+      "importance": 7.5
+    },
+    {
+      "id": "rti-act-2005",
+      "year": 2005,
+      "label": "Right to Information Act",
+      "type": "event",
+      "status": "historical",
+      "importance": 9.63
+    },
+    {
+      "id": "nrega-2005",
+      "year": 2005,
+      "label": "NREGA Enacted",
+      "type": "event",
+      "status": "historical",
+      "importance": 8.77
+    },
+    {
+      "id": "year-2005",
+      "year": 2005,
+      "label": "2005",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.9
+    },
+    {
+      "id": "aadhaar-launch-2009",
+      "year": 2009,
+      "label": "Aadhaar Launch",
+      "type": "event",
+      "status": "historical",
+      "importance": 19.1
+    },
+    {
+      "id": "digital-public-infrastructure",
+      "year": 2009,
+      "label": "Digital Public Infrastructure",
+      "type": "concept",
+      "status": "ongoing",
+      "importance": 18.53
+    },
+    {
+      "id": "aadhaar-ecosystem",
+      "year": 2009,
+      "label": "Aadhaar Ecosystem",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 12
+    },
+    {
+      "id": "brics",
+      "year": 2009,
+      "label": "BRICS",
+      "type": "org",
+      "status": "ongoing",
+      "importance": 9.4
+    },
+    {
+      "id": "year-2009",
+      "year": 2009,
+      "label": "2009",
+      "type": "year",
+      "status": "historical",
+      "importance": 7.5
+    },
+    {
+      "id": "year-2012",
+      "year": 2012,
+      "label": "2012",
+      "type": "year",
+      "status": "historical",
+      "importance": 5.1
+    },
+    {
+      "id": "majoritarian-digital-india-2014-2025",
+      "year": 2014,
+      "label": "Majoritarian Digital India",
+      "type": "era",
+      "status": "recent",
+      "importance": 22.98
+    },
+    {
+      "id": "general-election-2014",
+      "year": 2014,
+      "label": "General Election 2014",
+      "type": "event",
+      "status": "recent",
+      "importance": 21.43
+    },
+    {
+      "id": "year-2014",
+      "year": 2014,
+      "label": "2014",
+      "type": "year",
+      "status": "recent",
+      "importance": 10.5
+    },
+    {
+      "id": "niti-aayog",
+      "year": 2015,
+      "label": "NITI Aayog",
+      "type": "org",
+      "status": "recent",
+      "importance": 11.38
+    },
+    {
+      "id": "year-2015",
+      "year": 2015,
+      "label": "2015",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.9
+    },
+    {
+      "id": "demonetization-2016",
+      "year": 2016,
+      "label": "Demonetization",
+      "type": "event",
+      "status": "recent",
+      "importance": 13.48
+    },
+    {
+      "id": "upi-launch-2016",
+      "year": 2016,
+      "label": "UPI Launch",
+      "type": "event",
+      "status": "recent",
+      "importance": 12.63
+    },
+    {
+      "id": "upi-network",
+      "year": 2016,
+      "label": "UPI Network",
+      "type": "org",
+      "status": "recent",
+      "importance": 12.25
+    },
+    {
+      "id": "aadhaar-act-2016",
+      "year": 2016,
+      "label": "Aadhaar Act",
+      "type": "event",
+      "status": "recent",
+      "importance": 11.72
+    },
+    {
+      "id": "gst-council",
+      "year": 2016,
+      "label": "GST Council",
+      "type": "org",
+      "status": "recent",
+      "importance": 11.35
+    },
+    {
+      "id": "year-2016",
+      "year": 2016,
+      "label": "2016",
+      "type": "year",
+      "status": "recent",
+      "importance": 11.3
+    },
+    {
+      "id": "gst-rollout-2017",
+      "year": 2017,
+      "label": "GST Rollout",
+      "type": "event",
+      "status": "recent",
+      "importance": 12.65
+    },
+    {
+      "id": "year-2017",
+      "year": 2017,
+      "label": "2017",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.1
+    },
+    {
+      "id": "year-2018",
+      "year": 2018,
+      "label": "2018",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.1
+    },
+    {
+      "id": "article-370-abrogation-2019",
+      "year": 2019,
+      "label": "Article 370 Abrogation",
+      "type": "event",
+      "status": "recent",
+      "importance": 14.35
+    },
+    {
+      "id": "caa-protests-2019",
+      "year": 2019,
+      "label": "CAA Protests",
+      "type": "event",
+      "status": "recent",
+      "importance": 13.38
+    },
+    {
+      "id": "year-2019",
+      "year": 2019,
+      "label": "2019",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.9
+    },
+    {
+      "id": "farm-protests-2020",
+      "year": 2020,
+      "label": "Farm Protests",
+      "type": "event",
+      "status": "recent",
+      "importance": 13.4
+    },
+    {
+      "id": "covid-india-2020",
+      "year": 2020,
+      "label": "COVID-19 in India",
+      "type": "event",
+      "status": "recent",
+      "importance": 11.9
+    },
+    {
+      "id": "year-2020",
+      "year": 2020,
+      "label": "2020",
+      "type": "year",
+      "status": "recent",
+      "importance": 9.7
+    },
+    {
+      "id": "year-2021",
+      "year": 2021,
+      "label": "2021",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.1
+    },
+    {
+      "id": "year-2022",
+      "year": 2022,
+      "label": "2022",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.1
+    },
+    {
+      "id": "g20-delhi-2023",
+      "year": 2023,
+      "label": "G20 Delhi Summit",
+      "type": "event",
+      "status": "recent",
+      "importance": 15.82
+    },
+    {
+      "id": "chandrayaan-3-2023",
+      "year": 2023,
+      "label": "Chandrayaan-3",
+      "type": "event",
+      "status": "recent",
+      "importance": 11.95
+    },
+    {
+      "id": "year-2023",
+      "year": 2023,
+      "label": "2023",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.9
+    },
+    {
+      "id": "general-election-2024",
+      "year": 2024,
+      "label": "General Election 2024",
+      "type": "event",
+      "status": "recent",
+      "importance": 13.25
+    },
+    {
+      "id": "year-2024",
+      "year": 2024,
+      "label": "2024",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.1
+    },
+    {
+      "id": "india-2025-state",
+      "year": 2025,
+      "label": "India in 2025",
+      "type": "event",
+      "status": "recent",
+      "importance": 19.3
+    },
+    {
+      "id": "year-2025",
+      "year": 2025,
+      "label": "2025",
+      "type": "year",
+      "status": "recent",
+      "importance": 8.9
+    }
+  ],
+  "eras": [
+    {
+      "id": "colonial-crisis-1857-1885",
+      "label": "Colonial Crisis",
+      "start": 1857,
+      "end": 1885
+    },
+    {
+      "id": "nationalist-formation-1885-1919",
+      "label": "Nationalist Formation",
+      "start": 1885,
+      "end": 1919
+    },
+    {
+      "id": "mass-mobilization-1919-1947",
+      "label": "Mass Mobilization",
+      "start": 1919,
+      "end": 1947
+    },
+    {
+      "id": "republican-foundation-1947-1964",
+      "label": "Republican Foundation",
+      "start": 1947,
+      "end": 1964
+    },
+    {
+      "id": "state-strain-1964-1991",
+      "label": "State Strain",
+      "start": 1964,
+      "end": 1991
+    },
+    {
+      "id": "liberalization-1991-2004",
+      "label": "Liberalization Era",
+      "start": 1991,
+      "end": 2004
+    },
+    {
+      "id": "platform-state-2004-2014",
+      "label": "Platform State",
+      "start": 2004,
+      "end": 2014
+    },
+    {
+      "id": "majoritarian-digital-india-2014-2025",
+      "label": "Majoritarian Digital India",
+      "start": 2014,
+      "end": 2025
+    }
+  ]
+}

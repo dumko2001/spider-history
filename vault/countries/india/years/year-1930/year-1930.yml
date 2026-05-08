@@ -1,0 +1,27 @@
+id: year-1930
+type: year
+label: "1930"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1930
+  display: "1930"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1930 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1930
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1930 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1930
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

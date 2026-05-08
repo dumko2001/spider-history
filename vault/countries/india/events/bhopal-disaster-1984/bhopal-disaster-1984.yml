@@ -1,0 +1,33 @@
+id: bhopal-disaster-1984
+type: event
+label: Bhopal Gas Disaster
+summary: An industrial catastrophe that exposed regulatory weakness, corporate
+  power, and environmental injustice.
+time:
+  start: 1984
+  display: "1984"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1984
+    relation: preceded
+sources:
+  - title: Bhopal Gas Disaster - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bhopal_Gas_Disaster
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Bhopal Gas Disaster - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Bhopal%20Gas%20Disaster
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - disaster
+updated_at: 2026-05-08
+confidence: 0.92

@@ -1,0 +1,12 @@
+id: vault/countries/india/concepts/green-revolution
+label: green revolution
+summary: Manifest for green revolution, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/concepts/green-revolution
+childIds:
+  - green-revolution
+typeCounts:
+  concept: 1
+yearRange:
+  - 1965
+  - 1985

@@ -1,0 +1,41 @@
+id: partition-of-bengal-1905
+type: event
+label: Partition of Bengal
+summary: The colonial partition of Bengal intensified swadeshi politics and
+  accelerated mass nationalist sentiment.
+time:
+  start: 1905
+  display: "1905"
+geo:
+  region: Bengal
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: bengal
+    relation: occurred_in
+  - to: swaraj
+    relation: accelerated
+  - to: anti-colonialism
+    relation: accelerated
+  - to: bengal
+    relation: occurred_in
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1905
+    relation: preceded
+sources:
+  - title: Partition of Bengal - Wikipedia
+    url: https://en.wikipedia.org/wiki/Partition_of_Bengal
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Partition of Bengal - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Partition%20of%20Bengal
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - bengal
+updated_at: 2026-05-08
+confidence: 0.94

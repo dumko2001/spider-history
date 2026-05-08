@@ -1,0 +1,38 @@
+id: salt-march-1930
+type: event
+label: Salt March
+summary: A carefully staged act of civil disobedience that condensed imperial
+  taxation, mass politics, and global optics into a single march.
+time:
+  start: 1930
+  display: "1930"
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: mahatma-gandhi
+    relation: centered_on
+  - to: swaraj
+    relation: implemented
+  - to: indian-national-congress
+    relation: organized
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1930
+    relation: preceded
+sources:
+  - title: Salt March - Wikipedia
+    url: https://en.wikipedia.org/wiki/Salt_March
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Salt March - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Salt%20March
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Dandi March
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.97

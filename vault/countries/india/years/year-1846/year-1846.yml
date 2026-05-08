@@ -1,0 +1,27 @@
+id: year-1846
+type: year
+label: "1846"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1846
+  display: "1846"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1846 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1846
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1846 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1846
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

@@ -1,0 +1,36 @@
+id: pokhran-i-1974
+type: event
+label: Pokhran-I
+summary: India's 1974 nuclear test announced a new security threshold and a
+  lasting strategic grammar.
+time:
+  start: 1974
+  display: "1974"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: nuclear-deterrence
+    relation: accelerated
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1974
+    relation: preceded
+sources:
+  - title: Pokhran-I - Wikipedia
+    url: https://en.wikipedia.org/wiki/Pokhran-I
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Pokhran-I - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Pokhran-I
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Smiling Buddha
+tags:
+  - event
+  - security
+updated_at: 2026-05-08
+confidence: 0.9

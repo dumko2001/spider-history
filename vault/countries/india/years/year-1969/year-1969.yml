@@ -1,0 +1,27 @@
+id: year-1969
+type: year
+label: "1969"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1969
+  display: "1969"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1969 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1969
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1969 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1969
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

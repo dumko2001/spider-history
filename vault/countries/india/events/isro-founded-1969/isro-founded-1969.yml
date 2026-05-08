@@ -1,0 +1,35 @@
+id: isro-founded-1969
+type: event
+label: ISRO Founded
+summary: The founding of ISRO institutionalized a national commitment to space,
+  science, and developmental technology.
+time:
+  start: 1969
+  display: "1969"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: isro
+    relation: caused
+  - to: vikram-sarabhai
+    relation: centered_on
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1969
+    relation: preceded
+sources:
+  - title: ISRO Founded - Wikipedia
+    url: https://en.wikipedia.org/wiki/ISRO_Founded
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: ISRO Founded - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=ISRO%20Founded
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - science
+updated_at: 2026-05-08
+confidence: 0.92

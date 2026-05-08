@@ -1,0 +1,17 @@
+id: vault
+label: Vault
+summary: Canonical India corpus for the first Spider History demo.
+path: vault
+childIds: []
+typeCounts:
+  country: 1
+  event: 50
+  era: 8
+  org: 17
+  concept: 15
+  person: 27
+  place: 11
+  year: 92
+yearRange:
+  - 1000
+  - 2025

@@ -1,0 +1,35 @@
+id: rti-act-2005
+type: event
+label: Right to Information Act
+summary: A transparency law that widened civic oversight and became a signature
+  of the rights-based governance turn.
+time:
+  start: 2005
+  display: "2005"
+parents:
+  - india
+  - platform-state-2004-2014
+links:
+  - to: manmohan-singh
+    relation: centered_on
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: year-2005
+    relation: preceded
+sources:
+  - title: Right to Information Act - Wikipedia
+    url: https://en.wikipedia.org/wiki/Right_to_Information_Act
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Right to Information Act - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Right%20to%20Information%20Act
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - rights
+updated_at: 2026-05-08
+confidence: 0.89

@@ -1,0 +1,11 @@
+id: vault/countries/india/places/amritsar
+label: amritsar
+summary: Manifest for amritsar, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/amritsar
+childIds:
+  - amritsar
+typeCounts:
+  place: 1
+yearRange:
+  - 1577
+  - 1577

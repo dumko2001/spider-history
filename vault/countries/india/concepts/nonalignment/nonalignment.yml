@@ -1,0 +1,32 @@
+id: nonalignment
+type: concept
+label: Nonalignment
+summary: A diplomatic posture aimed at strategic autonomy in a polarized Cold War world.
+time:
+  start: 1947
+  display: 1947-present
+  ongoing: true
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1947
+    relation: preceded
+sources:
+  - title: Nonalignment - Wikipedia
+    url: https://en.wikipedia.org/wiki/Nonalignment
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Nonalignment - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Nonalignment
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - non-alignment
+tags:
+  - concept
+  - foreign policy
+updated_at: 2026-05-08
+confidence: 0.92

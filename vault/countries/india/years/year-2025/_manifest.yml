@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-2025
+label: year 2025
+summary: Manifest for year 2025, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-2025
+childIds:
+  - year-2025
+typeCounts:
+  year: 1
+yearRange:
+  - 2025
+  - 2025

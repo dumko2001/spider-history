@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/non-aligned-movement
+label: non aligned movement
+summary: Manifest for non aligned movement, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/orgs/non-aligned-movement
+childIds:
+  - non-aligned-movement
+typeCounts:
+  org: 1
+yearRange:
+  - 1961
+  - 1961

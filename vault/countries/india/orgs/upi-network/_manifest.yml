@@ -1,0 +1,11 @@
+id: vault/countries/india/orgs/upi-network
+label: upi network
+summary: Manifest for upi network, summarizing local nodes before deeper file reads.
+path: vault/countries/india/orgs/upi-network
+childIds:
+  - upi-network
+typeCounts:
+  org: 1
+yearRange:
+  - 2016
+  - 2016

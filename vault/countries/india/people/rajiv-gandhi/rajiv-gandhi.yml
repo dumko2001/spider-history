@@ -1,0 +1,38 @@
+id: rajiv-gandhi
+type: person
+label: Rajiv Gandhi
+summary: A prime minister linked to early technological modernization,
+  centralization debates, and the transitional politics of the late 1980s.
+time:
+  start: 1944
+  end: 1991
+  display: 1944-1991
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: telecom-modernization-1980s
+    relation: accelerated
+  - to: economic-liberalization-1991
+    relation: preceded
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1944
+    relation: preceded
+  - to: year-1991
+    relation: preceded
+sources:
+  - title: Rajiv Gandhi - Wikipedia
+    url: https://en.wikipedia.org/wiki/Rajiv_Gandhi
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Rajiv Gandhi - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Rajiv%20Gandhi
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - technology
+updated_at: 2026-05-08
+confidence: 0.84

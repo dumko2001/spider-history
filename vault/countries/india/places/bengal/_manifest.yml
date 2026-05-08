@@ -1,0 +1,11 @@
+id: vault/countries/india/places/bengal
+label: bengal
+summary: Manifest for bengal, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/bengal
+childIds:
+  - bengal
+typeCounts:
+  place: 1
+yearRange:
+  - 1757
+  - 1757

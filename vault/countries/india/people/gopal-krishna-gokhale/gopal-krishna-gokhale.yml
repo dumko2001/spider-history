@@ -1,0 +1,36 @@
+id: gopal-krishna-gokhale
+type: person
+label: Gopal Krishna Gokhale
+summary: A moderate nationalist and mentor figure who linked constitutional
+  reform to disciplined political organization.
+time:
+  start: 1866
+  end: 1915
+  display: 1866-1915
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: indian-national-congress
+    relation: member_of
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1866
+    relation: preceded
+  - to: year-1915
+    relation: preceded
+sources:
+  - title: Gopal Krishna Gokhale - Wikipedia
+    url: https://en.wikipedia.org/wiki/Gopal_Krishna_Gokhale
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Gopal Krishna Gokhale - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Gopal%20Krishna%20Gokhale
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - moderate
+updated_at: 2026-05-08
+confidence: 0.88

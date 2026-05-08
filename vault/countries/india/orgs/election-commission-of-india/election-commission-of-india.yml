@@ -1,0 +1,39 @@
+id: election-commission-of-india
+type: org
+label: Election Commission of India
+summary: The constitutional body that stabilized India's mass electoral
+  democracy through scale, procedure, and legitimacy.
+time:
+  start: 1950
+  display: 1950-present
+  ongoing: true
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: constitution-1950
+    relation: caused
+  - to: first-general-election-1951
+    relation: organized
+  - to: general-election-2024
+    relation: organized
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1950
+    relation: preceded
+sources:
+  - title: Election Commission of India - Wikipedia
+    url: https://en.wikipedia.org/wiki/Election_Commission_of_India
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Election Commission of India - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Election%20Commission%20of%20India
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - ECI
+tags:
+  - elections
+  - institution
+updated_at: 2026-05-08
+confidence: 0.99

@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1946
+label: year 1946
+summary: Manifest for year 1946, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1946
+childIds:
+  - year-1946
+typeCounts:
+  year: 1
+yearRange:
+  - 1946
+  - 1946

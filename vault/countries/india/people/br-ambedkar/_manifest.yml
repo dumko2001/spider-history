@@ -1,0 +1,11 @@
+id: vault/countries/india/people/br-ambedkar
+label: br ambedkar
+summary: Manifest for br ambedkar, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/br-ambedkar
+childIds:
+  - br-ambedkar
+typeCounts:
+  person: 1
+yearRange:
+  - 1891
+  - 1956

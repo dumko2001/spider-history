@@ -1,0 +1,11 @@
+id: vault/countries/india/people/bhagat-singh
+label: bhagat singh
+summary: Manifest for bhagat singh, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/bhagat-singh
+childIds:
+  - bhagat-singh
+typeCounts:
+  person: 1
+yearRange:
+  - 1907
+  - 1931

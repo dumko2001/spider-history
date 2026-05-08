@@ -1,0 +1,11 @@
+id: vault/countries/india/people/sonia-gandhi
+label: sonia gandhi
+summary: Manifest for sonia gandhi, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/sonia-gandhi
+childIds:
+  - sonia-gandhi
+typeCounts:
+  person: 1
+yearRange:
+  - 1946
+  - 1946

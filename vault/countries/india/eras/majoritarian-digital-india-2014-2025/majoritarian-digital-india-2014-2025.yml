@@ -1,0 +1,35 @@
+id: majoritarian-digital-india-2014-2025
+type: era
+label: Majoritarian Digital India
+summary: A recent era marked by central political dominance, intensified
+  cultural contestation, expanded state platforms, and globally visible digital
+  governance.
+time:
+  start: 2014
+  end: 2025
+  display: 2014-2025
+  ongoing: true
+parents:
+  - india
+links:
+  - to: year-2014
+    relation: preceded
+  - to: year-2025
+    relation: preceded
+sources:
+  - title: Majoritarian Digital India - Wikipedia
+    url: https://en.wikipedia.org/wiki/Majoritarian_Digital_India
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Majoritarian Digital India - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Majoritarian%20Digital%20India
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Contemporary India
+tags:
+  - era
+  - digital
+  - recent
+updated_at: 2026-05-08
+confidence: 0.87

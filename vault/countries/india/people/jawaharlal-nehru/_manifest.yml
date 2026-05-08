@@ -1,0 +1,12 @@
+id: vault/countries/india/people/jawaharlal-nehru
+label: jawaharlal nehru
+summary: Manifest for jawaharlal nehru, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/people/jawaharlal-nehru
+childIds:
+  - jawaharlal-nehru
+typeCounts:
+  person: 1
+yearRange:
+  - 1889
+  - 1964

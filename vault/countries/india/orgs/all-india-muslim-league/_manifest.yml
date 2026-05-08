@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/all-india-muslim-league
+label: all india muslim league
+summary: Manifest for all india muslim league, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/orgs/all-india-muslim-league
+childIds:
+  - all-india-muslim-league
+typeCounts:
+  org: 1
+yearRange:
+  - 1906
+  - 1947

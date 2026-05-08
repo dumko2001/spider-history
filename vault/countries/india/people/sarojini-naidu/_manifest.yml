@@ -1,0 +1,11 @@
+id: vault/countries/india/people/sarojini-naidu
+label: sarojini naidu
+summary: Manifest for sarojini naidu, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/sarojini-naidu
+childIds:
+  - sarojini-naidu
+typeCounts:
+  person: 1
+yearRange:
+  - 1879
+  - 1949

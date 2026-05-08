@@ -1,0 +1,40 @@
+id: economic-liberalization-1991
+type: event
+label: Economic Liberalization
+summary: The 1991 reform turn opened markets, reduced licensing controls, and
+  redefined the Indian state's economic posture.
+time:
+  start: 1991
+  display: "1991"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: pv-narasimha-rao
+    relation: centered_on
+  - to: manmohan-singh
+    relation: centered_on
+  - to: liberalization
+    relation: caused
+  - to: liberalization-1991-2004
+    relation: member_of
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1991
+    relation: preceded
+sources:
+  - title: Economic Liberalization - Wikipedia
+    url: https://en.wikipedia.org/wiki/Economic_Liberalization
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Economic Liberalization - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Economic%20Liberalization
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - 1991 reforms
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.99

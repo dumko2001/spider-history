@@ -1,0 +1,12 @@
+id: vault/countries/india/events/article-370-abrogation-2019
+label: article 370 abrogation 2019
+summary: Manifest for article 370 abrogation 2019, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/events/article-370-abrogation-2019
+childIds:
+  - article-370-abrogation-2019
+typeCounts:
+  event: 1
+yearRange:
+  - 2019
+  - 2019

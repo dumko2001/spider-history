@@ -1,0 +1,32 @@
+id: nuclear-deterrence
+type: concept
+label: Nuclear Deterrence
+summary: A security doctrine in which nuclear capability became tied to
+  sovereignty, regional rivalry, and strategic signaling.
+time:
+  start: 1974
+  display: 1974-present
+  ongoing: true
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1974
+    relation: preceded
+sources:
+  - title: Nuclear Deterrence - Wikipedia
+    url: https://en.wikipedia.org/wiki/Nuclear_Deterrence
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Nuclear Deterrence - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Nuclear%20Deterrence
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - concept
+  - security
+updated_at: 2026-05-08
+confidence: 0.93

@@ -1,0 +1,12 @@
+id: vault/countries/india/events/first-general-election-1951
+label: first general election 1951
+summary: Manifest for first general election 1951, summarizing local nodes
+  before deeper file reads.
+path: vault/countries/india/events/first-general-election-1951
+childIds:
+  - first-general-election-1951
+typeCounts:
+  event: 1
+yearRange:
+  - 1951
+  - 1952

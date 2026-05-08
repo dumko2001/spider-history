@@ -1,0 +1,11 @@
+id: vault/countries/india/events/emergency-1975
+label: emergency 1975
+summary: Manifest for emergency 1975, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events/emergency-1975
+childIds:
+  - emergency-1975
+typeCounts:
+  event: 1
+yearRange:
+  - 1975
+  - 1977

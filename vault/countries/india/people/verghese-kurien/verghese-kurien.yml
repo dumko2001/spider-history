@@ -1,0 +1,36 @@
+id: verghese-kurien
+type: person
+label: Verghese Kurien
+summary: An institution-builder whose work on dairy cooperatives expanded the
+  meaning of development beyond heavy industry.
+time:
+  start: 1921
+  end: 2012
+  display: 1921-2012
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: green-revolution
+    relation: influenced
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1921
+    relation: preceded
+  - to: year-2012
+    relation: preceded
+sources:
+  - title: Verghese Kurien - Wikipedia
+    url: https://en.wikipedia.org/wiki/Verghese_Kurien
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Verghese Kurien - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Verghese%20Kurien
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - development
+updated_at: 2026-05-08
+confidence: 0.81

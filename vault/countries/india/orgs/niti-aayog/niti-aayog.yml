@@ -1,0 +1,38 @@
+id: niti-aayog
+type: org
+label: NITI Aayog
+summary: The planning body's successor, signaling a shift from command planning
+  toward coordination, benchmarking, and platform governance.
+time:
+  start: 2015
+  display: 2015-present
+  ongoing: true
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: planning-commission
+    relation: preceded
+  - to: digital-public-infrastructure
+    relation: accelerated
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2015
+    relation: preceded
+sources:
+  - title: NITI Aayog - Wikipedia
+    url: https://en.wikipedia.org/wiki/NITI_Aayog
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: NITI Aayog - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=NITI%20Aayog
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - policy
+  - recent
+updated_at: 2026-05-08
+confidence: 0.89

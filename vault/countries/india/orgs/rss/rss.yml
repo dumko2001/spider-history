@@ -1,0 +1,39 @@
+id: rss
+type: org
+label: Rashtriya Swayamsevak Sangh
+summary: A long-running volunteer organization whose ideological and
+  organizational influence has deeply shaped Hindu nationalist politics.
+time:
+  start: 1925
+  display: 1925-present
+  ongoing: true
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: hindu-nationalism
+    relation: implemented
+  - to: bharatiya-janata-party
+    relation: shaped
+  - to: narendra-modi
+    relation: influenced
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1925
+    relation: preceded
+sources:
+  - title: Rashtriya Swayamsevak Sangh - Wikipedia
+    url: https://en.wikipedia.org/wiki/Rashtriya_Swayamsevak_Sangh
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Rashtriya Swayamsevak Sangh - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Rashtriya%20Swayamsevak%20Sangh
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - RSS
+tags:
+  - ideology
+  - organization
+updated_at: 2026-05-08
+confidence: 0.93

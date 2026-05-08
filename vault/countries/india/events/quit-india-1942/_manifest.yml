@@ -1,0 +1,11 @@
+id: vault/countries/india/events/quit-india-1942
+label: quit india 1942
+summary: Manifest for quit india 1942, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events/quit-india-1942
+childIds:
+  - quit-india-1942
+typeCounts:
+  event: 1
+yearRange:
+  - 1942
+  - 1942

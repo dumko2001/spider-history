@@ -1,0 +1,11 @@
+id: vault/countries/india/orgs/isro
+label: isro
+summary: Manifest for isro, summarizing local nodes before deeper file reads.
+path: vault/countries/india/orgs/isro
+childIds:
+  - isro
+typeCounts:
+  org: 1
+yearRange:
+  - 1969
+  - 1969

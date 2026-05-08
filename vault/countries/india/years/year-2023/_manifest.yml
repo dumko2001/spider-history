@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-2023
+label: year 2023
+summary: Manifest for year 2023, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-2023
+childIds:
+  - year-2023
+typeCounts:
+  year: 1
+yearRange:
+  - 2023
+  - 2023

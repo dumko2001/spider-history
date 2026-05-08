@@ -1,0 +1,11 @@
+id: vault/countries/india/orgs/brics
+label: brics
+summary: Manifest for brics, summarizing local nodes before deeper file reads.
+path: vault/countries/india/orgs/brics
+childIds:
+  - brics
+typeCounts:
+  org: 1
+yearRange:
+  - 2009
+  - 2009

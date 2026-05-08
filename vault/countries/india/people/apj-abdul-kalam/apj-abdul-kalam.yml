@@ -1,0 +1,39 @@
+id: apj-abdul-kalam
+type: person
+label: A. P. J. Abdul Kalam
+summary: A scientist-president who became a widely shared symbol of
+  technological aspiration and national imagination.
+time:
+  start: 1931
+  end: 2015
+  display: 1931-2015
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: pokhran-ii-1998
+    relation: shaped
+  - to: isro
+    relation: influenced
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1931
+    relation: preceded
+  - to: year-2015
+    relation: preceded
+sources:
+  - title: A. P. J. Abdul Kalam - Wikipedia
+    url: https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: A. P. J. Abdul Kalam - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=A.%20P.%20J.%20Abdul%20Kalam
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - A P J Abdul Kalam
+tags:
+  - person
+  - science
+updated_at: 2026-05-08
+confidence: 0.88

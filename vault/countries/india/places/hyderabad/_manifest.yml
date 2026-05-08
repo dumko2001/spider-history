@@ -1,0 +1,11 @@
+id: vault/countries/india/places/hyderabad
+label: hyderabad
+summary: Manifest for hyderabad, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/hyderabad
+childIds:
+  - hyderabad
+typeCounts:
+  place: 1
+yearRange:
+  - 1591
+  - 1591

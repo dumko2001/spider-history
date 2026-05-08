@@ -1,0 +1,42 @@
+id: india-2025-state
+type: event
+label: India in 2025
+summary: A present-tense summary node for the demo that gathers ongoing
+  digital-state, electoral, foreign-policy, and constitutional threads.
+time:
+  start: 2025
+  display: "2025"
+  ongoing: true
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: digital-public-infrastructure
+    relation: references
+  - to: general-election-2024
+    relation: preceded
+  - to: g20-delhi-2023
+    relation: references
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2025
+    relation: preceded
+sources:
+  - title: India in 2025 - Wikipedia
+    url: https://en.wikipedia.org/wiki/India_in_2025
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: India in 2025 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=India%20in%202025
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Present-day India
+tags:
+  - event
+  - recent
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.76

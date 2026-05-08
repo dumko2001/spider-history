@@ -1,0 +1,12 @@
+id: vault/countries/india/orgs/planning-commission
+label: planning commission
+summary: Manifest for planning commission, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/orgs/planning-commission
+childIds:
+  - planning-commission
+typeCounts:
+  org: 1
+yearRange:
+  - 1950
+  - 2014

@@ -1,0 +1,37 @@
+id: janata-victory-1977
+type: event
+label: Janata Victory
+summary: The 1977 election defeat of Congress proved that the Emergency had not
+  eliminated electoral accountability.
+time:
+  start: 1977
+  display: "1977"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: janata-party
+    relation: centered_on
+  - to: coalition-politics
+    relation: accelerated
+  - to: emergency-1975
+    relation: responded_to
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1977
+    relation: preceded
+sources:
+  - title: Janata Victory - Wikipedia
+    url: https://en.wikipedia.org/wiki/Janata_Victory
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Janata Victory - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Janata%20Victory
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - elections
+updated_at: 2026-05-08
+confidence: 0.94

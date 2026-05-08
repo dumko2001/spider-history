@@ -1,0 +1,12 @@
+id: vault/countries/india/concepts/hindu-nationalism
+label: hindu nationalism
+summary: Manifest for hindu nationalism, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/concepts/hindu-nationalism
+childIds:
+  - hindu-nationalism
+typeCounts:
+  concept: 1
+yearRange:
+  - 1925
+  - 1925

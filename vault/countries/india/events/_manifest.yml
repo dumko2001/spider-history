@@ -1,0 +1,60 @@
+id: vault/countries/india/events
+label: events
+summary: Manifest for events, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events
+childIds:
+  - aadhaar-act-2016
+  - aadhaar-launch-2009
+  - article-370-abrogation-2019
+  - babri-demolition-1992
+  - bangladesh-war-1971
+  - bhopal-disaster-1984
+  - bjp-founded-1980
+  - caa-protests-2019
+  - chandrayaan-3-2023
+  - congress-founded-1885
+  - constitution-1950
+  - covid-india-2020
+  - demonetization-2016
+  - economic-liberalization-1991
+  - emergency-1975
+  - farm-protests-2020
+  - first-general-election-1951
+  - g20-delhi-2023
+  - general-election-2014
+  - general-election-2024
+  - golden-quadrilateral-2001
+  - government-of-india-act-1935
+  - green-revolution-rollout-1965
+  - gst-rollout-2017
+  - independence-1947
+  - india-2025-state
+  - indo-china-war-1962
+  - indo-pak-war-1965
+  - isro-founded-1969
+  - jallianwala-bagh-1919
+  - janata-victory-1977
+  - lucknow-pact-1916
+  - non-cooperation-1920
+  - nrega-2005
+  - operation-blue-star-1984
+  - partition-1947
+  - partition-of-bengal-1905
+  - pokhran-i-1974
+  - pokhran-ii-1998
+  - princely-state-integration-1948
+  - quit-india-1942
+  - revolt-1857
+  - rss-founded-1925
+  - rti-act-2005
+  - salt-march-1930
+  - states-reorganisation-1956
+  - telecom-modernization-1980s
+  - transfer-to-crown-1858
+  - upa-victory-2004
+  - upi-launch-2016
+typeCounts:
+  event: 50
+yearRange:
+  - 1857
+  - 2025

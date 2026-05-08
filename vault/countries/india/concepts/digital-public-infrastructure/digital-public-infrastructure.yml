@@ -1,0 +1,34 @@
+id: digital-public-infrastructure
+type: concept
+label: Digital Public Infrastructure
+summary: A framework in which identity, payments, and data-exchange rails become
+  public platforms for state and market coordination.
+time:
+  start: 2009
+  display: 2009-present
+  ongoing: true
+parents:
+  - india
+  - platform-state-2004-2014
+links:
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: year-2009
+    relation: preceded
+sources:
+  - title: Digital Public Infrastructure - Wikipedia
+    url: https://en.wikipedia.org/wiki/Digital_Public_Infrastructure
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Digital Public Infrastructure - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Digital%20Public%20Infrastructure
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - DPI
+tags:
+  - concept
+  - digital
+  - recent
+updated_at: 2026-05-08
+confidence: 0.89

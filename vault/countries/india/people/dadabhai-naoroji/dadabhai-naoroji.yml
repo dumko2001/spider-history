@@ -1,0 +1,35 @@
+id: dadabhai-naoroji
+type: person
+label: Dadabhai Naoroji
+summary: An early nationalist thinker whose drain theory helped translate
+  economic critique into anti-colonial politics.
+time:
+  start: 1825
+  end: 1917
+  display: 1825-1917
+parents:
+  - india
+links:
+  - to: indian-national-congress
+    relation: member_of
+  - to: anti-colonialism
+    relation: shaped
+  - to: year-1825
+    relation: preceded
+  - to: year-1917
+    relation: preceded
+sources:
+  - title: Dadabhai Naoroji - Wikipedia
+    url: https://en.wikipedia.org/wiki/Dadabhai_Naoroji
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Dadabhai Naoroji - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Dadabhai%20Naoroji
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - economy
+updated_at: 2026-05-08
+confidence: 0.94

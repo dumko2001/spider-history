@@ -1,0 +1,40 @@
+id: non-cooperation-1920
+type: event
+label: Non-Cooperation Movement
+summary: The first truly mass anti-colonial campaign under Gandhi, weaving
+  boycott, moral pressure, and broad mobilization together.
+time:
+  start: 1920
+  end: 1922
+  display: 1920-1922
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: mahatma-gandhi
+    relation: centered_on
+  - to: swaraj
+    relation: implemented
+  - to: anti-colonialism
+    relation: accelerated
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1920
+    relation: preceded
+  - to: year-1922
+    relation: preceded
+sources:
+  - title: Non-Cooperation Movement - Wikipedia
+    url: https://en.wikipedia.org/wiki/Non-Cooperation_Movement
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Non-Cooperation Movement - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Non-Cooperation%20Movement
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - mass movement
+updated_at: 2026-05-08
+confidence: 0.96

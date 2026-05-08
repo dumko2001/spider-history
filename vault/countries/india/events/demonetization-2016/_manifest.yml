@@ -1,0 +1,12 @@
+id: vault/countries/india/events/demonetization-2016
+label: demonetization 2016
+summary: Manifest for demonetization 2016, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/demonetization-2016
+childIds:
+  - demonetization-2016
+typeCounts:
+  event: 1
+yearRange:
+  - 2016
+  - 2016

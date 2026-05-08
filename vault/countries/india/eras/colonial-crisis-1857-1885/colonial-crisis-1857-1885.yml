@@ -1,0 +1,33 @@
+id: colonial-crisis-1857-1885
+type: era
+label: Colonial Crisis
+summary: The period from the 1857 revolt to the founding of the Indian National
+  Congress, when the British Raj consolidated power while anti-colonial
+  political memory deepened.
+time:
+  start: 1857
+  end: 1885
+  display: 1857-1885
+parents:
+  - india
+links:
+  - to: year-1857
+    relation: preceded
+  - to: year-1885
+    relation: preceded
+sources:
+  - title: Colonial Crisis - Wikipedia
+    url: https://en.wikipedia.org/wiki/Colonial_Crisis
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Colonial Crisis - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Colonial%20Crisis
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Crisis after 1857
+tags:
+  - era
+  - colonialism
+updated_at: 2026-05-08
+confidence: 0.94

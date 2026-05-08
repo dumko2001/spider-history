@@ -1,0 +1,38 @@
+id: general-election-2014
+type: event
+label: General Election 2014
+summary: The 2014 election produced a decisive parliamentary majority and opened
+  a new era of centralized political branding and governance.
+time:
+  start: 2014
+  display: "2014"
+parents:
+  - india
+  - platform-state-2004-2014
+links:
+  - to: narendra-modi
+    relation: centered_on
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: digital-public-infrastructure
+    relation: accelerated
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: year-2014
+    relation: preceded
+sources:
+  - title: General Election 2014 - Wikipedia
+    url: https://en.wikipedia.org/wiki/General_Election_2014
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: General Election 2014 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=General%20Election%202014
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - anchor
+  - recent
+updated_at: 2026-05-08
+confidence: 0.97

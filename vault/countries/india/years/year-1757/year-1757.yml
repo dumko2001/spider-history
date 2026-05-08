@@ -1,0 +1,27 @@
+id: year-1757
+type: year
+label: "1757"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1757
+  display: "1757"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1757 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1757
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1757 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1757
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

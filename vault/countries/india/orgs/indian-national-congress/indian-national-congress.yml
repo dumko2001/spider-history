@@ -1,0 +1,45 @@
+id: indian-national-congress
+type: org
+label: Indian National Congress
+summary: The most enduring organization of the anti-colonial and postcolonial
+  political center, with roles in mass mobilization, constitution-making, and
+  electoral dominance.
+time:
+  start: 1885
+  display: 1885-present
+  ongoing: true
+parents:
+  - india
+  - colonial-crisis-1857-1885
+links:
+  - to: congress-founded-1885
+    relation: organized
+  - to: gandhi
+    relation: led_by
+  - to: jawaharlal-nehru
+    relation: led_by
+  - to: independence-1947
+    relation: caused
+  - to: constitution-1950
+    relation: shaped
+  - to: colonial-crisis-1857-1885
+    relation: member_of
+  - to: year-1885
+    relation: preceded
+sources:
+  - title: Indian National Congress - Wikipedia
+    url: https://en.wikipedia.org/wiki/Indian_National_Congress
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Indian National Congress - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Indian%20National%20Congress
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Congress
+  - INC
+tags:
+  - party
+  - nationalism
+updated_at: 2026-05-08
+confidence: 0.99

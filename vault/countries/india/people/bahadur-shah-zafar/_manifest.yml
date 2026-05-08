@@ -1,0 +1,12 @@
+id: vault/countries/india/people/bahadur-shah-zafar
+label: bahadur shah zafar
+summary: Manifest for bahadur shah zafar, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/people/bahadur-shah-zafar
+childIds:
+  - bahadur-shah-zafar
+typeCounts:
+  person: 1
+yearRange:
+  - 1775
+  - 1862

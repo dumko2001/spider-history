@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1862
+label: year 1862
+summary: Manifest for year 1862, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1862
+childIds:
+  - year-1862
+typeCounts:
+  year: 1
+yearRange:
+  - 1862
+  - 1862

@@ -1,0 +1,32 @@
+id: mass-mobilization-1919-1947
+type: era
+label: Mass Mobilization
+summary: From Jallianwala Bagh to independence, anti-colonial politics turned
+  into a mass movement shaped by protest, repression, negotiation, and war.
+time:
+  start: 1919
+  end: 1947
+  display: 1919-1947
+parents:
+  - india
+links:
+  - to: year-1919
+    relation: preceded
+  - to: year-1947
+    relation: preceded
+sources:
+  - title: Mass Mobilization - Wikipedia
+    url: https://en.wikipedia.org/wiki/Mass_Mobilization
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Mass Mobilization - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Mass%20Mobilization
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Freedom struggle high tide
+tags:
+  - era
+  - mass politics
+updated_at: 2026-05-08
+confidence: 0.97

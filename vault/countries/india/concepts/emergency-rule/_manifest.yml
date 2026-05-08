@@ -1,0 +1,11 @@
+id: vault/countries/india/concepts/emergency-rule
+label: emergency rule
+summary: Manifest for emergency rule, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts/emergency-rule
+childIds:
+  - emergency-rule
+typeCounts:
+  concept: 1
+yearRange:
+  - 1975
+  - 1975

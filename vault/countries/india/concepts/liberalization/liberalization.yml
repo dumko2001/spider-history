@@ -1,0 +1,33 @@
+id: liberalization
+type: concept
+label: Liberalization
+summary: The shift toward market reforms, deregulation, and global integration
+  that reconfigured the postcolonial state.
+time:
+  start: 1991
+  display: 1991-present
+  ongoing: true
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1991
+    relation: preceded
+sources:
+  - title: Liberalization - Wikipedia
+    url: https://en.wikipedia.org/wiki/Liberalization
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Liberalization - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Liberalization
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - economic reform
+tags:
+  - concept
+  - economy
+updated_at: 2026-05-08
+confidence: 0.97

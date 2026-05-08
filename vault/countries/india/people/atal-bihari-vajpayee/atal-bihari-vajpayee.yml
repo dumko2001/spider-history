@@ -1,0 +1,40 @@
+id: atal-bihari-vajpayee
+type: person
+label: Atal Bihari Vajpayee
+summary: A coalition-era prime minister whose tenure blended nuclear assertion,
+  infrastructure, and a broader conservative mainstreaming.
+time:
+  start: 1924
+  end: 2018
+  display: 1924-2018
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: pokhran-ii-1998
+    relation: organized
+  - to: golden-quadrilateral-2001
+    relation: implemented
+  - to: bharatiya-janata-party
+    relation: member_of
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1924
+    relation: preceded
+  - to: year-2018
+    relation: preceded
+sources:
+  - title: Atal Bihari Vajpayee - Wikipedia
+    url: https://en.wikipedia.org/wiki/Atal_Bihari_Vajpayee
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Atal Bihari Vajpayee - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Atal%20Bihari%20Vajpayee
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - coalition
+updated_at: 2026-05-08
+confidence: 0.94

@@ -1,0 +1,33 @@
+id: liberalization-1991-2004
+type: era
+label: Liberalization Era
+summary: The post-1991 period reoriented India's economy, foreign policy
+  posture, and middle-class political imagination around markets, services, and
+  global integration.
+time:
+  start: 1991
+  end: 2004
+  display: 1991-2004
+parents:
+  - india
+links:
+  - to: year-1991
+    relation: preceded
+  - to: year-2004
+    relation: preceded
+sources:
+  - title: Liberalization Era - Wikipedia
+    url: https://en.wikipedia.org/wiki/Liberalization_Era
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Liberalization Era - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Liberalization%20Era
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Reform era
+tags:
+  - era
+  - markets
+updated_at: 2026-05-08
+confidence: 0.95

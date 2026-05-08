@@ -1,0 +1,35 @@
+id: gst-rollout-2017
+type: event
+label: GST Rollout
+summary: The Goods and Services Tax reconfigured fiscal federalism through a new
+  nationwide indirect tax system.
+time:
+  start: 2017
+  display: "2017"
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: gst-council
+    relation: centered_on
+  - to: federalism
+    relation: shaped
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2017
+    relation: preceded
+sources:
+  - title: GST Rollout - Wikipedia
+    url: https://en.wikipedia.org/wiki/GST_Rollout
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: GST Rollout - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=GST%20Rollout
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - tax
+updated_at: 2026-05-08
+confidence: 0.9

@@ -1,0 +1,36 @@
+id: nrega-2005
+type: event
+label: NREGA Enacted
+summary: The employment guarantee act expanded welfare rights and visibly linked
+  citizenship, labor, and state delivery.
+time:
+  start: 2005
+  display: "2005"
+parents:
+  - india
+  - platform-state-2004-2014
+links:
+  - to: sonia-gandhi
+    relation: centered_on
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: year-2005
+    relation: preceded
+sources:
+  - title: NREGA Enacted - Wikipedia
+    url: https://en.wikipedia.org/wiki/NREGA_Enacted
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: NREGA Enacted - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=NREGA%20Enacted
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - MGNREGA
+tags:
+  - event
+  - welfare
+updated_at: 2026-05-08
+confidence: 0.87

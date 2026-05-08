@@ -1,0 +1,11 @@
+id: vault/countries/india/orgs/gst-council
+label: gst council
+summary: Manifest for gst council, summarizing local nodes before deeper file reads.
+path: vault/countries/india/orgs/gst-council
+childIds:
+  - gst-council
+typeCounts:
+  org: 1
+yearRange:
+  - 2016
+  - 2016

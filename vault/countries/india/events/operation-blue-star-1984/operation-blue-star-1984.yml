@@ -1,0 +1,37 @@
+id: operation-blue-star-1984
+type: event
+label: Operation Blue Star
+summary: A military operation in Amritsar that profoundly affected Sikh
+  politics, state legitimacy, and national security discourse.
+time:
+  start: 1984
+  display: "1984"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: amritsar
+    relation: occurred_in
+  - to: punjab
+    relation: occurred_in
+  - to: indira-gandhi
+    relation: preceded
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1984
+    relation: preceded
+sources:
+  - title: Operation Blue Star - Wikipedia
+    url: https://en.wikipedia.org/wiki/Operation_Blue_Star
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Operation Blue Star - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Operation%20Blue%20Star
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - security
+updated_at: 2026-05-08
+confidence: 0.9

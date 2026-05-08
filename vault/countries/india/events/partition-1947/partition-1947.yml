@@ -1,0 +1,42 @@
+id: partition-1947
+type: event
+label: Partition
+summary: The division of British India into India and Pakistan produced
+  displacement, violence, borders, and durable political memory.
+time:
+  start: 1947
+  end: 1948
+  display: 1947-1948
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: muhammad-ali-jinnah
+    relation: centered_on
+  - to: partition-memory
+    relation: caused
+  - to: punjab
+    relation: occurred_in
+  - to: bengal
+    relation: occurred_in
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1947
+    relation: preceded
+  - to: year-1948
+    relation: preceded
+sources:
+  - title: Partition - Wikipedia
+    url: https://en.wikipedia.org/wiki/Partition
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Partition - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Partition
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.99

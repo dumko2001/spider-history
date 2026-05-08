@@ -1,0 +1,33 @@
+id: state-strain-1964-1991
+type: era
+label: State Strain
+summary: A period of wars, centralization, agrarian transformation, and
+  legitimacy crises that culminated in the Emergency and a search for new
+  economic direction.
+time:
+  start: 1964
+  end: 1991
+  display: 1964-1991
+parents:
+  - india
+links:
+  - to: year-1964
+    relation: preceded
+  - to: year-1991
+    relation: preceded
+sources:
+  - title: State Strain - Wikipedia
+    url: https://en.wikipedia.org/wiki/State_Strain
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: State Strain - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=State%20Strain
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Command state era
+tags:
+  - era
+  - centralization
+updated_at: 2026-05-08
+confidence: 0.93

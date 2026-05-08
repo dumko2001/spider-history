@@ -1,0 +1,11 @@
+id: vault/countries/india/events/pokhran-i-1974
+label: pokhran i 1974
+summary: Manifest for pokhran i 1974, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events/pokhran-i-1974
+childIds:
+  - pokhran-i-1974
+typeCounts:
+  event: 1
+yearRange:
+  - 1974
+  - 1974

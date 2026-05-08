@@ -1,0 +1,31 @@
+id: emergency-rule
+type: concept
+label: Emergency Rule
+summary: The concentration of executive power, civil liberties suspension, and
+  constitutional stress associated most strongly with 1975-77.
+time:
+  start: 1975
+  display: 1975-1977
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1975
+    relation: preceded
+sources:
+  - title: Emergency Rule - Wikipedia
+    url: https://en.wikipedia.org/wiki/Emergency_Rule
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Emergency Rule - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Emergency%20Rule
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - concept
+  - authoritarianism
+updated_at: 2026-05-08
+confidence: 0.94

@@ -1,0 +1,11 @@
+id: vault/countries/india/events/upi-launch-2016
+label: upi launch 2016
+summary: Manifest for upi launch 2016, summarizing local nodes before deeper file reads.
+path: vault/countries/india/events/upi-launch-2016
+childIds:
+  - upi-launch-2016
+typeCounts:
+  event: 1
+yearRange:
+  - 2016
+  - 2016

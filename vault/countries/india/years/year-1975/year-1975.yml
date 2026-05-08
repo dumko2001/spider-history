@@ -1,0 +1,27 @@
+id: year-1975
+type: year
+label: "1975"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1975
+  display: "1975"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1975 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1975
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1975 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1975
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

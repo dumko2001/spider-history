@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-2020
+label: year 2020
+summary: Manifest for year 2020, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-2020
+childIds:
+  - year-2020
+typeCounts:
+  year: 1
+yearRange:
+  - 2020
+  - 2020

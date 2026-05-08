@@ -1,0 +1,18 @@
+id: vault/countries/india
+label: india
+summary: Manifest for india, summarizing local nodes before deeper file reads.
+path: vault/countries/india
+childIds:
+  - india
+typeCounts:
+  country: 1
+  event: 50
+  era: 8
+  org: 17
+  concept: 15
+  person: 27
+  place: 11
+  year: 92
+yearRange:
+  - 1000
+  - 2025

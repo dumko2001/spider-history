@@ -1,0 +1,38 @@
+id: manmohan-singh
+type: person
+label: Manmohan Singh
+summary: An economist and later prime minister who personified both reform-era
+  technocracy and the rights-based platform-state decade.
+time:
+  start: 1932
+  display: 1932-present
+  ongoing: true
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: economic-liberalization-1991
+    relation: organized
+  - to: rti-act-2005
+    relation: implemented
+  - to: aadhaar-launch-2009
+    relation: implemented
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1932
+    relation: preceded
+sources:
+  - title: Manmohan Singh - Wikipedia
+    url: https://en.wikipedia.org/wiki/Manmohan_Singh
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Manmohan Singh - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Manmohan%20Singh
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - economy
+updated_at: 2026-05-08
+confidence: 0.95

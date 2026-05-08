@@ -1,0 +1,12 @@
+id: vault/countries/india/concepts/coalition-politics
+label: coalition politics
+summary: Manifest for coalition politics, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/concepts/coalition-politics
+childIds:
+  - coalition-politics
+typeCounts:
+  concept: 1
+yearRange:
+  - 1977
+  - 1977

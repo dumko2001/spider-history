@@ -1,0 +1,11 @@
+id: vault/countries/india/places/dhaka
+label: dhaka
+summary: Manifest for dhaka, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/dhaka
+childIds:
+  - dhaka
+typeCounts:
+  place: 1
+yearRange:
+  - 1608
+  - 1608

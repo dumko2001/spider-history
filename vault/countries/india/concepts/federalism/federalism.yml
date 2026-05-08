@@ -1,0 +1,32 @@
+id: federalism
+type: concept
+label: Federalism
+summary: The distribution and negotiation of power across union and state
+  levels, repeatedly reshaped by language, security, and taxation.
+time:
+  start: 1950
+  display: 1950-present
+  ongoing: true
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1950
+    relation: preceded
+sources:
+  - title: Federalism - Wikipedia
+    url: https://en.wikipedia.org/wiki/Federalism
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Federalism - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Federalism
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - concept
+  - state
+updated_at: 2026-05-08
+confidence: 0.96

@@ -1,0 +1,27 @@
+id: year-1991
+type: year
+label: "1991"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1991
+  display: "1991"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1991 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1991
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1991 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1991
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

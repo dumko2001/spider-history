@@ -1,0 +1,12 @@
+id: vault/countries/india/events/indo-pak-war-1965
+label: indo pak war 1965
+summary: Manifest for indo pak war 1965, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/indo-pak-war-1965
+childIds:
+  - indo-pak-war-1965
+typeCounts:
+  event: 1
+yearRange:
+  - 1965
+  - 1965

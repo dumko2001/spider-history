@@ -1,0 +1,37 @@
+id: demonetization-2016
+type: event
+label: Demonetization
+summary: The 2016 currency withdrawal disrupted everyday exchange while
+  accelerating debates about state power and digital payments.
+time:
+  start: 2016
+  display: "2016"
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: narendra-modi
+    relation: centered_on
+  - to: upi-network
+    relation: accelerated
+  - to: digital-public-infrastructure
+    relation: accelerated
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2016
+    relation: preceded
+sources:
+  - title: Demonetization - Wikipedia
+    url: https://en.wikipedia.org/wiki/Demonetization
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Demonetization - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Demonetization
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - recent
+updated_at: 2026-05-08
+confidence: 0.91

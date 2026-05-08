@@ -1,0 +1,38 @@
+id: first-general-election-1951
+type: event
+label: First General Election
+summary: India's first national election made mass democracy tangible at
+  extraordinary scale and underwrote the republic's legitimacy.
+time:
+  start: 1951
+  end: 1952
+  display: 1951-1952
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: election-commission-of-india
+    relation: centered_on
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1951
+    relation: preceded
+  - to: year-1952
+    relation: preceded
+sources:
+  - title: First General Election - Wikipedia
+    url: https://en.wikipedia.org/wiki/First_General_Election
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: First General Election - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=First%20General%20Election
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - democracy
+updated_at: 2026-05-08
+confidence: 0.96

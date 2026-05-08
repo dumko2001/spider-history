@@ -1,0 +1,40 @@
+id: green-revolution-rollout-1965
+type: event
+label: Green Revolution Rollout
+summary: The adoption of high-yield agriculture, irrigation, and procurement
+  transformed food politics and regional power.
+time:
+  start: 1965
+  end: 1980
+  display: 1965-1980
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: green-revolution
+    relation: implemented
+  - to: punjab
+    relation: occurred_in
+  - to: indira-gandhi
+    relation: accelerated
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1965
+    relation: preceded
+  - to: year-1980
+    relation: preceded
+sources:
+  - title: Green Revolution Rollout - Wikipedia
+    url: https://en.wikipedia.org/wiki/Green_Revolution_Rollout
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Green Revolution Rollout - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Green%20Revolution%20Rollout
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - agrarian
+updated_at: 2026-05-08
+confidence: 0.93

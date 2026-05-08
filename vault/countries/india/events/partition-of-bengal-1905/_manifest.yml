@@ -1,0 +1,12 @@
+id: vault/countries/india/events/partition-of-bengal-1905
+label: partition of bengal 1905
+summary: Manifest for partition of bengal 1905, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/partition-of-bengal-1905
+childIds:
+  - partition-of-bengal-1905
+typeCounts:
+  event: 1
+yearRange:
+  - 1905
+  - 1905

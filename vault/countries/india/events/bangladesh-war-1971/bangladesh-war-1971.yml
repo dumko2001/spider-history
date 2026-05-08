@@ -1,0 +1,38 @@
+id: bangladesh-war-1971
+type: event
+label: Bangladesh War
+summary: The 1971 war and Bangladesh's creation transformed South Asian
+  geopolitics and elevated Indira Gandhi's authority.
+time:
+  start: 1971
+  display: "1971"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: indira-gandhi
+    relation: centered_on
+  - to: dhaka
+    relation: occurred_in
+  - to: nonalignment
+    relation: contested
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1971
+    relation: preceded
+sources:
+  - title: Bangladesh War - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bangladesh_War
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Bangladesh War - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Bangladesh%20War
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Liberation War of Bangladesh
+tags:
+  - event
+  - anchor
+updated_at: 2026-05-08
+confidence: 0.94

@@ -1,0 +1,11 @@
+id: vault/countries/india/places/chandigarh
+label: chandigarh
+summary: Manifest for chandigarh, summarizing local nodes before deeper file reads.
+path: vault/countries/india/places/chandigarh
+childIds:
+  - chandigarh
+typeCounts:
+  place: 1
+yearRange:
+  - 1953
+  - 1953

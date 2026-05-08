@@ -1,0 +1,35 @@
+id: indo-pak-war-1965
+type: event
+label: Indo-Pak War
+summary: The 1965 war reinforced security nationalism and shaped the political
+  atmosphere of the post-Nehru transition.
+time:
+  start: 1965
+  display: "1965"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: lal-bahadur-shastri
+    relation: centered_on
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1965
+    relation: preceded
+sources:
+  - title: Indo-Pak War - Wikipedia
+    url: https://en.wikipedia.org/wiki/Indo-Pak_War
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Indo-Pak War - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Indo-Pak%20War
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - security
+updated_at: 2026-05-08
+confidence: 0.88

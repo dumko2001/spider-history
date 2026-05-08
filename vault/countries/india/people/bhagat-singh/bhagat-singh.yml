@@ -1,0 +1,38 @@
+id: bhagat-singh
+type: person
+label: Bhagat Singh
+summary: A revolutionary whose symbolism and critique of empire influenced
+  generations far beyond his short life.
+time:
+  start: 1907
+  end: 1931
+  display: 1907-1931
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: anti-colonialism
+    relation: shaped
+  - to: lahore
+    relation: occurred_in
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1907
+    relation: preceded
+  - to: year-1931
+    relation: preceded
+sources:
+  - title: Bhagat Singh - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bhagat_Singh
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Bhagat Singh - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Bhagat%20Singh
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - revolutionary
+updated_at: 2026-05-08
+confidence: 0.88

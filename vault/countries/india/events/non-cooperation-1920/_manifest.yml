@@ -1,0 +1,12 @@
+id: vault/countries/india/events/non-cooperation-1920
+label: non cooperation 1920
+summary: Manifest for non cooperation 1920, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/non-cooperation-1920
+childIds:
+  - non-cooperation-1920
+typeCounts:
+  event: 1
+yearRange:
+  - 1920
+  - 1922

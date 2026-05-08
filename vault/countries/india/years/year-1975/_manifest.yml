@@ -1,0 +1,11 @@
+id: vault/countries/india/years/year-1975
+label: year 1975
+summary: Manifest for year 1975, summarizing local nodes before deeper file reads.
+path: vault/countries/india/years/year-1975
+childIds:
+  - year-1975
+typeCounts:
+  year: 1
+yearRange:
+  - 1975
+  - 1975

@@ -1,0 +1,37 @@
+id: amritsar
+type: place
+label: Amritsar
+summary: A city strongly associated with Sikh religious life, colonial
+  repression, and the memory of Jallianwala Bagh.
+time:
+  start: 1577
+  display: 1577-present
+  ongoing: true
+geo:
+  country: india
+  city: Amritsar
+  coordinates:
+    - 31.634
+    - 74.8723
+parents:
+  - india
+links:
+  - to: amritsar
+    relation: occurred_in
+  - to: year-1577
+    relation: preceded
+sources:
+  - title: Amritsar - Wikipedia
+    url: https://en.wikipedia.org/wiki/Amritsar
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Amritsar - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Amritsar
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - punjab
+  - memory
+updated_at: 2026-05-08
+confidence: 0.97

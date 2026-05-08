@@ -1,0 +1,27 @@
+id: year-1953
+type: year
+label: "1953"
+summary: A chronological anchor year in the India 1857-2025 graph, used to
+  orient causality without forcing the graph into a strict timeline view.
+time:
+  start: 1953
+  display: "1953"
+  ongoing: false
+parents:
+  - india
+links: []
+sources:
+  - title: 1953 - Wikipedia
+    url: https://en.wikipedia.org/wiki/1953
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: 1953 - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=1953
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - year
+  - timeline
+updated_at: 2026-05-08
+confidence: 1

@@ -1,0 +1,12 @@
+id: vault/countries/india/events/jallianwala-bagh-1919
+label: jallianwala bagh 1919
+summary: Manifest for jallianwala bagh 1919, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/jallianwala-bagh-1919
+childIds:
+  - jallianwala-bagh-1919
+typeCounts:
+  event: 1
+yearRange:
+  - 1919
+  - 1919

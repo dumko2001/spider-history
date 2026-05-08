@@ -1,0 +1,12 @@
+id: vault/countries/india/events/general-election-2014
+label: general election 2014
+summary: Manifest for general election 2014, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/general-election-2014
+childIds:
+  - general-election-2014
+typeCounts:
+  event: 1
+yearRange:
+  - 2014
+  - 2014

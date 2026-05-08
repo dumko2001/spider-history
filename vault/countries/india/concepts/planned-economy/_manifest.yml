@@ -1,0 +1,11 @@
+id: vault/countries/india/concepts/planned-economy
+label: planned economy
+summary: Manifest for planned economy, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts/planned-economy
+childIds:
+  - planned-economy
+typeCounts:
+  concept: 1
+yearRange:
+  - 1950
+  - 1991

@@ -1,0 +1,12 @@
+id: vault/countries/india/concepts/linguistic-states
+label: linguistic states
+summary: Manifest for linguistic states, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/concepts/linguistic-states
+childIds:
+  - linguistic-states
+typeCounts:
+  concept: 1
+yearRange:
+  - 1956
+  - 1956

@@ -1,0 +1,37 @@
+id: quit-india-1942
+type: event
+label: Quit India Movement
+summary: The last major nationwide anti-colonial mobilization of the war years,
+  pairing repression with irreversibility.
+time:
+  start: 1942
+  display: "1942"
+parents:
+  - india
+  - mass-mobilization-1919-1947
+links:
+  - to: mahatma-gandhi
+    relation: centered_on
+  - to: indian-national-congress
+    relation: organized
+  - to: independence-1947
+    relation: accelerated
+  - to: mass-mobilization-1919-1947
+    relation: member_of
+  - to: year-1942
+    relation: preceded
+sources:
+  - title: Quit India Movement - Wikipedia
+    url: https://en.wikipedia.org/wiki/Quit_India_Movement
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Quit India Movement - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Quit%20India%20Movement
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - mass movement
+updated_at: 2026-05-08
+confidence: 0.95

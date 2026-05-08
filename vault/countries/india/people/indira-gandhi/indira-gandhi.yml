@@ -1,0 +1,40 @@
+id: indira-gandhi
+type: person
+label: Indira Gandhi
+summary: A dominant post-Nehru leader whose rule fused welfare rhetoric, war
+  victory, centralization, and the trauma of the Emergency.
+time:
+  start: 1917
+  end: 1984
+  display: 1917-1984
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: bangladesh-war-1971
+    relation: organized
+  - to: emergency-1975
+    relation: organized
+  - to: green-revolution
+    relation: accelerated
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1917
+    relation: preceded
+  - to: year-1984
+    relation: preceded
+sources:
+  - title: Indira Gandhi - Wikipedia
+    url: https://en.wikipedia.org/wiki/Indira_Gandhi
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Indira Gandhi - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Indira%20Gandhi
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - centralization
+updated_at: 2026-05-08
+confidence: 0.97

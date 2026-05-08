@@ -1,0 +1,11 @@
+id: vault/countries/india/people/rani-lakshmibai
+label: rani lakshmibai
+summary: Manifest for rani lakshmibai, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/rani-lakshmibai
+childIds:
+  - rani-lakshmibai
+typeCounts:
+  person: 1
+yearRange:
+  - 1828
+  - 1858

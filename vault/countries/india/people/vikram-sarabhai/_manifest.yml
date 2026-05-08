@@ -1,0 +1,11 @@
+id: vault/countries/india/people/vikram-sarabhai
+label: vikram sarabhai
+summary: Manifest for vikram sarabhai, summarizing local nodes before deeper file reads.
+path: vault/countries/india/people/vikram-sarabhai
+childIds:
+  - vikram-sarabhai
+typeCounts:
+  person: 1
+yearRange:
+  - 1919
+  - 1971

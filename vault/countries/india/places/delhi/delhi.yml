@@ -1,0 +1,38 @@
+id: delhi
+type: place
+label: Delhi
+summary: A recurring imperial and national capital where sovereignty, protest,
+  and constitutional power visibly converge.
+time:
+  start: 1803
+  display: 1803-present
+  ongoing: true
+geo:
+  country: india
+  city: Delhi
+  coordinates:
+    - 28.6139
+    - 77.209
+parents:
+  - india
+links:
+  - to: delhi
+    relation: occurred_in
+  - to: year-1803
+    relation: preceded
+sources:
+  - title: Delhi - Wikipedia
+    url: https://en.wikipedia.org/wiki/Delhi
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Delhi - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Delhi
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - New Delhi
+tags:
+  - capital
+  - place
+updated_at: 2026-05-08
+confidence: 0.99

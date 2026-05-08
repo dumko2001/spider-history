@@ -1,0 +1,11 @@
+id: vault/countries/india/concepts/liberalization
+label: liberalization
+summary: Manifest for liberalization, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts/liberalization
+childIds:
+  - liberalization
+typeCounts:
+  concept: 1
+yearRange:
+  - 1991
+  - 1991

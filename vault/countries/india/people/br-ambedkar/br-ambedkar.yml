@@ -1,0 +1,43 @@
+id: br-ambedkar
+type: person
+label: B. R. Ambedkar
+summary: A jurist and social theorist whose work on caste, representation, and
+  constitutionalism remains foundational to the republic.
+time:
+  start: 1891
+  end: 1956
+  display: 1891-1956
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: constitution-1950
+    relation: authored
+  - to: constituent-assembly
+    relation: member_of
+  - to: secularism
+    relation: shaped
+  - to: federalism
+    relation: shaped
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1891
+    relation: preceded
+  - to: year-1956
+    relation: preceded
+sources:
+  - title: B. R. Ambedkar - Wikipedia
+    url: https://en.wikipedia.org/wiki/B._R._Ambedkar
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: B. R. Ambedkar - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=B.%20R.%20Ambedkar
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Bhimrao Ambedkar
+tags:
+  - person
+  - constitution
+updated_at: 2026-05-08
+confidence: 0.99

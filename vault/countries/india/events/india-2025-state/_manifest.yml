@@ -1,0 +1,12 @@
+id: vault/countries/india/events/india-2025-state
+label: india 2025 state
+summary: Manifest for india 2025 state, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/india-2025-state
+childIds:
+  - india-2025-state
+typeCounts:
+  event: 1
+yearRange:
+  - 2025
+  - 2025

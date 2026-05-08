@@ -1,0 +1,37 @@
+id: states-reorganisation-1956
+type: event
+label: States Reorganisation
+summary: The linguistic reorganization of states reordered the federal map and
+  stabilized a key mode of territorial accommodation.
+time:
+  start: 1956
+  display: "1956"
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: linguistic-states
+    relation: caused
+  - to: federalism
+    relation: shaped
+  - to: chandigarh
+    relation: preceded
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1956
+    relation: preceded
+sources:
+  - title: States Reorganisation - Wikipedia
+    url: https://en.wikipedia.org/wiki/States_Reorganisation
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: States Reorganisation - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=States%20Reorganisation
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - federalism
+updated_at: 2026-05-08
+confidence: 0.95

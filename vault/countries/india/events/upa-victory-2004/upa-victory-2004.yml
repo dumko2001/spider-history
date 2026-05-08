@@ -1,0 +1,35 @@
+id: upa-victory-2004
+type: event
+label: UPA Victory
+summary: The 2004 election unexpectedly reset national politics and opened a
+  decade shaped by welfare legislation and digital identity rails.
+time:
+  start: 2004
+  display: "2004"
+parents:
+  - india
+  - liberalization-1991-2004
+links:
+  - to: sonia-gandhi
+    relation: centered_on
+  - to: platform-state-2004-2014
+    relation: member_of
+  - to: liberalization-1991-2004
+    relation: member_of
+  - to: year-2004
+    relation: preceded
+sources:
+  - title: UPA Victory - Wikipedia
+    url: https://en.wikipedia.org/wiki/UPA_Victory
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: UPA Victory - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=UPA%20Victory
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - elections
+updated_at: 2026-05-08
+confidence: 0.9

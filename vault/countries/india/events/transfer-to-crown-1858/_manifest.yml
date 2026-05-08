@@ -1,0 +1,12 @@
+id: vault/countries/india/events/transfer-to-crown-1858
+label: transfer to crown 1858
+summary: Manifest for transfer to crown 1858, summarizing local nodes before
+  deeper file reads.
+path: vault/countries/india/events/transfer-to-crown-1858
+childIds:
+  - transfer-to-crown-1858
+typeCounts:
+  event: 1
+yearRange:
+  - 1858
+  - 1858

@@ -1,0 +1,12 @@
+id: vault/countries/india/eras/majoritarian-digital-india-2014-2025
+label: majoritarian digital india 2014 2025
+summary: Manifest for majoritarian digital india 2014 2025, summarizing local
+  nodes before deeper file reads.
+path: vault/countries/india/eras/majoritarian-digital-india-2014-2025
+childIds:
+  - majoritarian-digital-india-2014-2025
+typeCounts:
+  era: 1
+yearRange:
+  - 2014
+  - 2025

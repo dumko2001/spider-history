@@ -1,0 +1,36 @@
+id: bal-gangadhar-tilak
+type: person
+label: Bal Gangadhar Tilak
+summary: A nationalist leader who pushed agitation, mass symbolism, and a more
+  assertive claim to self-rule.
+time:
+  start: 1856
+  end: 1920
+  display: 1856-1920
+parents:
+  - india
+links:
+  - to: swaraj
+    relation: shaped
+  - to: indian-national-congress
+    relation: member_of
+  - to: year-1856
+    relation: preceded
+  - to: year-1920
+    relation: preceded
+sources:
+  - title: Bal Gangadhar Tilak - Wikipedia
+    url: https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Bal Gangadhar Tilak - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Bal%20Gangadhar%20Tilak
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Lokmanya Tilak
+tags:
+  - person
+  - swaraj
+updated_at: 2026-05-08
+confidence: 0.94

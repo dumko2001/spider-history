@@ -1,0 +1,11 @@
+id: vault/countries/india/concepts/swaraj
+label: swaraj
+summary: Manifest for swaraj, summarizing local nodes before deeper file reads.
+path: vault/countries/india/concepts/swaraj
+childIds:
+  - swaraj
+typeCounts:
+  concept: 1
+yearRange:
+  - 1906
+  - 1906

@@ -1,0 +1,37 @@
+id: s-jaishankar
+type: person
+label: S. Jaishankar
+summary: A recent foreign-policy figure associated with India's more openly
+  multipolar and transactional diplomatic framing.
+time:
+  start: 1955
+  display: 1955-present
+  ongoing: true
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: g20-delhi-2023
+    relation: implemented
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1955
+    relation: preceded
+sources:
+  - title: S. Jaishankar - Wikipedia
+    url: https://en.wikipedia.org/wiki/S._Jaishankar
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: S. Jaishankar - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=S.%20Jaishankar
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Subrahmanyam Jaishankar
+tags:
+  - person
+  - recent
+updated_at: 2026-05-08
+confidence: 0.76

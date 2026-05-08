@@ -1,0 +1,12 @@
+id: vault/countries/india/people/muhammad-ali-jinnah
+label: muhammad ali jinnah
+summary: Manifest for muhammad ali jinnah, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/people/muhammad-ali-jinnah
+childIds:
+  - muhammad-ali-jinnah
+typeCounts:
+  person: 1
+yearRange:
+  - 1876
+  - 1948

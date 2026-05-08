@@ -1,0 +1,38 @@
+id: lal-bahadur-shastri
+type: person
+label: Lal Bahadur Shastri
+summary: A transitional prime minister associated with wartime leadership and
+  early momentum toward agricultural transformation.
+time:
+  start: 1904
+  end: 1966
+  display: 1904-1966
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: indo-pak-war-1965
+    relation: organized
+  - to: green-revolution
+    relation: accelerated
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1904
+    relation: preceded
+  - to: year-1966
+    relation: preceded
+sources:
+  - title: Lal Bahadur Shastri - Wikipedia
+    url: https://en.wikipedia.org/wiki/Lal_Bahadur_Shastri
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Lal Bahadur Shastri - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Lal%20Bahadur%20Shastri
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - person
+  - war
+updated_at: 2026-05-08
+confidence: 0.87

@@ -1,0 +1,12 @@
+id: vault/countries/india/events/aadhaar-launch-2009
+label: aadhaar launch 2009
+summary: Manifest for aadhaar launch 2009, summarizing local nodes before deeper
+  file reads.
+path: vault/countries/india/events/aadhaar-launch-2009
+childIds:
+  - aadhaar-launch-2009
+typeCounts:
+  event: 1
+yearRange:
+  - 2009
+  - 2009

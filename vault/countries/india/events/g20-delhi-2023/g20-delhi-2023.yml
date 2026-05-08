@@ -1,0 +1,42 @@
+id: g20-delhi-2023
+type: event
+label: G20 Delhi Summit
+summary: The 2023 summit staged India's diplomatic ambition, logistical
+  capacity, and global branding in one concentrated moment.
+time:
+  start: 2023
+  display: "2023"
+geo:
+  city: Delhi
+parents:
+  - india
+  - majoritarian-digital-india-2014-2025
+links:
+  - to: delhi
+    relation: occurred_in
+  - to: narendra-modi
+    relation: centered_on
+  - to: s-jaishankar
+    relation: implemented
+  - to: delhi
+    relation: occurred_in
+  - to: majoritarian-digital-india-2014-2025
+    relation: member_of
+  - to: year-2023
+    relation: preceded
+sources:
+  - title: G20 Delhi Summit - Wikipedia
+    url: https://en.wikipedia.org/wiki/G20_Delhi_Summit
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: G20 Delhi Summit - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=G20%20Delhi%20Summit
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - recent
+  - foreign policy
+updated_at: 2026-05-08
+confidence: 0.89

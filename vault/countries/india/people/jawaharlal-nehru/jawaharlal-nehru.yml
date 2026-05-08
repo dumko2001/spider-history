@@ -1,0 +1,43 @@
+id: jawaharlal-nehru
+type: person
+label: Jawaharlal Nehru
+summary: A central architect of the republic whose commitments to parliamentary
+  democracy, planning, and nonalignment shaped the early state.
+time:
+  start: 1889
+  end: 1964
+  display: 1889-1964
+parents:
+  - india
+  - nationalist-formation-1885-1919
+links:
+  - to: independence-1947
+    relation: centered_on
+  - to: constitution-1950
+    relation: shaped
+  - to: planning-commission
+    relation: implemented
+  - to: nonalignment
+    relation: shaped
+  - to: nationalist-formation-1885-1919
+    relation: member_of
+  - to: year-1889
+    relation: preceded
+  - to: year-1964
+    relation: preceded
+sources:
+  - title: Jawaharlal Nehru - Wikipedia
+    url: https://en.wikipedia.org/wiki/Jawaharlal_Nehru
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Jawaharlal Nehru - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Jawaharlal%20Nehru
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases:
+  - Nehru
+tags:
+  - person
+  - state formation
+updated_at: 2026-05-08
+confidence: 0.98

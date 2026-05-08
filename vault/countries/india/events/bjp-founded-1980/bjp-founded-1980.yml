@@ -1,0 +1,35 @@
+id: bjp-founded-1980
+type: event
+label: BJP Founded
+summary: The BJP's founding established the main party vehicle for the later
+  rise of Hindu nationalist majoritarian politics.
+time:
+  start: 1980
+  display: "1980"
+parents:
+  - india
+  - state-strain-1964-1991
+links:
+  - to: bharatiya-janata-party
+    relation: caused
+  - to: hindu-nationalism
+    relation: accelerated
+  - to: state-strain-1964-1991
+    relation: member_of
+  - to: year-1980
+    relation: preceded
+sources:
+  - title: BJP Founded - Wikipedia
+    url: https://en.wikipedia.org/wiki/BJP_Founded
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: BJP Founded - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=BJP%20Founded
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - event
+  - party
+updated_at: 2026-05-08
+confidence: 0.89

@@ -1,0 +1,40 @@
+id: chandigarh
+type: place
+label: Chandigarh
+summary: A planned city that symbolizes postcolonial state design, modernism,
+  and the administration of Punjab and Haryana.
+time:
+  start: 1953
+  display: 1953-present
+  ongoing: true
+geo:
+  country: india
+  city: Chandigarh
+  coordinates:
+    - 30.7333
+    - 76.7794
+parents:
+  - india
+  - republican-foundation-1947-1964
+links:
+  - to: chandigarh
+    relation: occurred_in
+  - to: republican-foundation-1947-1964
+    relation: member_of
+  - to: year-1953
+    relation: preceded
+sources:
+  - title: Chandigarh - Wikipedia
+    url: https://en.wikipedia.org/wiki/Chandigarh
+    publisher: Wikipedia
+    accessed_at: 2026-05-08
+  - title: Chandigarh - Wikidata
+    url: https://www.wikidata.org/wiki/Special:Search?search=Chandigarh
+    publisher: Wikidata
+    accessed_at: 2026-05-08
+aliases: []
+tags:
+  - planning
+  - city
+updated_at: 2026-05-08
+confidence: 0.88
